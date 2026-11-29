@@ -12,9 +12,9 @@ prominence: 0
 featured_image: "/images/projects/escg-beacons-1.webp"
 banner_image: "/images/projects/escg-beacons-banner.webp"
 
-overview: "East Sussex College Group were looking to create a Bluetooth beacon app that alerts the user when they enter a new area of the college and uses an in-built browser to show off the department's website."
+overview: "For East Sussex College Group, we built ESCG Beacons, an iOS and Android app that detects Bluetooth beacons placed around the college, alerts visitors when they enter a new area and opens that department's web page in an in-app browser."
 
-technologies: ["Flutter", "Android", "iOS", "Dart"]
+technologies: ["Flutter", "Dart", "Bluetooth Low Energy", "Eddystone", "Android", "iOS"]
 
 try_it:
   links:
@@ -28,25 +28,70 @@ client:
   website: "https://www.escg.ac.uk/"
 
 overview_video_id: "k6PA73ssIgw"
+
+key_facts:
+  - label: "Who it's for"
+    value: "People moving around East Sussex College Group sites"
+  - label: "Our role"
+    value: "Development of the iOS and Android app"
+  - label: "Platform"
+    value: "Flutter app on the App Store and Google Play"
+  - label: "Hardware"
+    value: "Bluetooth Low Energy beacons using the Eddystone protocol"
+  - label: "Hardest problem"
+    value: "Keeping iOS listening for beacons in the background without draining the battery"
 ---
 
-## Objective
-
-Unusual Technologies created the app for iOS and Android using Flutter and Dart. The major challenge was getting the iOS version to run in the background of the user's phone so it's 'awake' to alert them when it detects a beacon, including when the phone is off. The most common solutions that many third-party apps, such as alarm clocks, seem to implement are also major battery drains.
-
-{{% carousel %}}
+{{% carousel title="The app" %}}
 ![ESCG Beacons app on Android showing the East Sussex College ESC Lewes welcome page in its in-app browser.](/images/projects/escg-beacons-1.webp)
 ![ESCG Beacons side menu with Nearby and Saved tabs, listing East Sussex College web pages from detected beacons.](/images/projects/escg-beacons-2.webp)
 ![Nearby tab of the ESCG Beacons app listing four beacon-linked pages, including Lewes Creative and Digital Technologies.](/images/projects/escg-beacons-3.webp)
 ![ESCG Beacons app loading screen, with the East Sussex College bird logo on a grey-blue background.](/images/projects/escg-beacons-4.webp)
 {{% /carousel %}}
 
-## The Technologies
-
-This project revolved around Bluetooth low-energy beacons. Using the Eddystone protocol, they work by transmitting packets of data containing a URL that is picked up by the app via radio waves. We then read the URL and display the corresponding website.
-
 ![A small white square Bluetooth Low Energy beacon with a twist-off battery cover, marked E81 in pen.](/images/projects/escg-beacons-beacon.jpg "A physical BLE beacon")
 
-## Our Take
+<!-- writeup -->
 
-This was a fairly short project but still entailed difficult challenges. By the end of the project, we had developed a wide range of skills related to Bluetooth, whilst having the chance to delve into some more complex functionality that arises when developing mobile applications.
+## The brief
+
+East Sussex College Group wanted an app that notices when someone walks into a new area of the college, alerts them, and shows off that department's website in a built-in browser. The trigger would be small Bluetooth beacons placed around the campus.
+
+## What we built
+
+We built the app for both iOS and Android from a single Flutter codebase, written in Dart. When the phone detects a beacon, the app alerts the user and opens the matching college web page, such as the ESC Lewes welcome page or Lewes Creative and Digital Technologies.
+
+A side menu has two tabs:
+
+- **Nearby** lists the pages linked to the beacons the phone has detected.
+- **Saved** holds the pages the user has saved.
+
+## Keeping iOS awake
+
+The hardest part was iOS. To alert someone the moment they walk past a beacon, the app has to stay "awake" in the background, including when the phone isn't being used, and iOS strictly limits what background apps can do. The common workarounds, used by many third-party apps such as alarm clocks, are also major battery drains.
+
+## How beacons work
+
+The project centred on Bluetooth Low Energy (BLE) beacons using Google's Eddystone protocol. Each beacon broadcasts small radio packets containing a URL. The app picks up the packet, reads the URL and displays that website.
+
+Although it was a fairly short project, it gave us a wide range of Bluetooth skills and took us into some of the more complex parts of mobile development, such as background behaviour on iOS.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| App | Flutter, Dart, for iOS and Android |
+| Beacons | Bluetooth Low Energy, Eddystone URL packets |
+| Content | College web pages in an in-app browser |
+| Distribution | App Store, Google Play |
+
+## Questions
+
+**What is a Bluetooth beacon?**
+A small battery-powered radio transmitter that repeatedly broadcasts a short message, here a web address, which nearby phones can pick up.
+
+**Does the app work on both iPhone and Android?**
+Yes. It was built once in Flutter and published on the App Store and Google Play.
+
+**Can Unusual Technologies build apps that respond to where people are?**
+Yes. See [Friendly Fox Adventures](/projects/friendly-fox-adventures/), an augmented-reality game played on real nature trails.

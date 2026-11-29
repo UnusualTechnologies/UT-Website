@@ -10,14 +10,14 @@ prominence: 40
 featured_image: "/images/projects/tarot-web.png"
 banner_image: "/images/projects/banners/the-tarot-experience-web-reading.jpg"
 
-overview: "The Tarot Experience Free Reading is an artificial intelligence (AI) powered story-telling website."
+overview: "To bring new players to The Tarot Experience VR, we built Astrolabe Immersive a free AI tarot reading page on its website: GPT-4 writes a personal reading for each visitor's question and emails it with shareable card images, and the page drew 2,500 questions, over 3,000 sessions and 800 to 900 returning users."
 
 try_it:
   links:
     - label: "Try it now"
       url: "https://www.the-tarot-experience-vr.com/free-reading"
 
-technologies: ["WiX", "AI (GPT-4)", "Procedural Generation"]
+technologies: ["GPT-4 Turbo", "Prompt engineering", "JavaScript", "WiX", "HTML Canvas", "Procedural generation", "Email marketing"]
 
 client:
   name: "Astrolabe Immersive"
@@ -25,46 +25,90 @@ client:
 
 overview_image:
   src: "/images/projects/tarot-experience-logo-BIG_tall-v2-irridescent-light-text-r4ry4t3f4110gapnro0cil9nvdixjpgv2mbdjwn8x4.png"
+
+key_facts:
+  - label: "Who it's for"
+    value: "Visitors to The Tarot Experience VR website, and Astrolabe Immersive's marketing"
+  - label: "Our role"
+    value: "Prompt design, AI integration, web development, email and share images"
+  - label: "Platform"
+    value: "A new page on the client's existing WiX site"
+  - label: "Result"
+    value: "2,500 questions asked, over 3,000 sessions, 800 to 900 returning users"
+  - label: "Part of"
+    value: "Our wider work for the client: development, launch and marketing of the VR experience"
 ---
-
-## The Task
-
-The primary goal of this project was to promote and boost the online presence of the [Tarot Experience VR](https://unusualtechnologies.com/projects/the-tarot-experience/). We were tasked with developing a simple web-based tarot reading site to allow users a free sample of the VR experience.
-
-Using the latest AI technology, the app procedurally generates a reading tailored to the users question, creating immersion and adding improved utility to the original VR experience.
-
-## The Results
-
-Since release, our client's site experienced an exceptional surge in activity, with a remarkable 2,500 questions asked. This uptick aligns with an impressive increase in engagement metrics, including over 3,000 site sessions on our Free Reading page alone. Moreover, our client's platform boasts a robust retention rate, with 800 to 900 returning users actively revisiting our site. These figures underscore our success in driving user engagement, highlighting the effectiveness of our strategies in achieving key performance indicators.
 
 <div class="gallery gallery-2col">
 
-![The Tarot Experience free reading page showing The Fool card above a box asking the user to type their question.](/images/projects/Screenshot-2024-03-20-122648.png)
+![The Tarot Experience free reading page showing The Fool card above a box asking the user to type their question.](/images/projects/Screenshot-2024-03-20-122648.png "Ask a question")
 
-![A GPT-4 generated tarot reading interpreting the Wheel of Fortune card for a question about the near future.](/images/projects/Screenshot-2024-03-20-122826.png)
+![A GPT-4 generated tarot reading interpreting the Wheel of Fortune card for a question about the near future.](/images/projects/Screenshot-2024-03-20-122826.png "Receive a personal reading")
 
 </div>
 
-## Using GPT-4
+<div class="gallery gallery-2col">
 
-The main appeal and utility of the site is the personalised readings. This is where OpenAI's GPT-4 comes in, by providing a prompt, ChatGPT can generate a unique and interesting response, which is tailored to the user. By specifying how it acts, we can engineer prompts which produce outputs which most accurately reflect the style of reading wanted.
+![Reading email for The Devil card with three procedurally generated card images for sharing on social media.](/images/projects/Screenshot-2024-03-20-154715.png "The reading by email, with share images")
 
-There are also other LLMs which would be suitable for this task such as Claude and Gemini, but currently ChatGPT outranks them in the generation of creative language. In the future, with the release of Gemini 1.5 and Claude 3 we might look at alternative AI platforms for this task which may be both cheaper and more effective than ChatGPT.
+![JavaScript function streaming a tarot reading from OpenAI's gpt-4-turbo-preview model, with the API key held in WiX Secrets.](/images/projects/Screenshot-2024-03-20-143244.png "Streaming the reading from GPT-4 Turbo")
 
-![JavaScript function streaming a tarot reading from OpenAI's gpt-4-turbo-preview model, with the API key held in WiX Secrets.](/images/projects/Screenshot-2024-03-20-143244.png "Code snippet of AI logic")
+</div>
 
-## WiX
+<!-- writeup -->
 
-This was developed as a new page on an existing website made in WiX. As such, there were a number of limitations to work around as a result of this choice of platform.
+## The brief
 
-It was programmed in JavaScript using a mixture of built-in WiX APIs and NPM modules.
+Alongside our work on [The Tarot Experience VR](/projects/the-tarot-experience/), Astrolabe Immersive wanted to promote the game and raise its online presence.
 
-## Email Marketing
+We were asked to build a simple tarot reading on the client's website, giving visitors a free sample of the VR experience. Using AI, each reading would be generated for the visitor's own question, adding something useful to the original VR experience as well as advertising it.
 
-The other main aspect of the site consisted of generating and sending emails with the user's reading. Not only does this allow the user to easily save and reference it later, but also comes with pre-generated images of their card and reading for sharing.
+## What we built
 
-This also allows the site to collect emails which can be used for marketing in the future. It is important to note that there are some limitations with sharing on social media. Whilst some sites such as X and Facebook make sharing from web browsers easy, some apps such as Instagram and TikTok do not. We kept the design simple so it satisfies and translates to all platforms.
+A free reading page added to the client's existing site. The visitor types a question, a card is drawn, and a reading tailored to their question appears on screen, streamed in as it is written.
 
-The images are created procedurally using an HTML canvas and JavaScript logic.
+- **A personal reading** generated by GPT-4 Turbo for every question, so no two are the same.
+- **The reading by email**, so visitors can save it and come back to it.
+- **Shareable card images** for each reading, generated in the browser and sent with the email, so visitors can post them on social media.
 
-![Reading email for The Devil card with three procedurally generated card images for sharing on social media.](/images/projects/Screenshot-2024-03-20-154715.png "Email snippet")
+## The results
+
+Since release, visitors have asked 2,500 questions. The Free Reading page alone has had over 3,000 site sessions, and 800 to 900 returning users come back to it.
+
+## Beyond the build: lead generation
+
+The page was designed as a marketing tool as much as a product. Every emailed reading collects an address the client can use for future marketing, and every shared card image carries the game to new people.
+
+Sharing needed care. Some platforms, such as X and Facebook, make sharing from a web browser easy; others, such as Instagram and TikTok, do not. We kept the images simple so they work on every platform.
+
+This page was one of several things we did for Astrolabe beyond building the VR experience, alongside [store and social media marketing](/projects/the-tarot-experience-vr-marketing/) and in-headset analytics.
+
+## Writing the readings with GPT-4
+
+The personal reading is the heart of the site. We engineered the prompts that tell GPT-4 how to behave, so its readings match the style the client wanted, and we stream the response so the reading appears as it is written. The API key is held in WiX Secrets.
+
+We compared other large language models, including Claude and Gemini. At the time, GPT-4 produced the strongest creative writing of the three, so we chose it, while keeping the option to switch to a cheaper or better model later.
+
+## Working inside WiX
+
+The page was built as a new page on the client's existing WiX website rather than as a separate app, which brought limits to work around. We programmed it in JavaScript, using a mix of WiX's built-in APIs and NPM modules. The card images are created procedurally with an HTML canvas.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| AI | OpenAI GPT-4 Turbo, streamed; prompt engineering |
+| Website | WiX, JavaScript, WiX APIs, NPM modules, WiX Secrets |
+| Share images | HTML Canvas, procedural generation |
+| Marketing | Emailed readings, email collection, social sharing |
+
+## Questions
+
+**How does the free tarot reading work?**
+You type a question, a card is drawn, and GPT-4 writes a reading for your question. You can have it emailed to you with card images to share.
+
+**Why build a web reading for a VR game?**
+To give anyone a free sample of the VR experience online, raise its profile and collect contacts for future marketing.
+
+**Can Unusual Technologies build AI tools that grow a client's audience?**
+Yes. We build generative-AI features and the marketing around them. See [The Tarot Experience VR Marketing](/projects/the-tarot-experience-vr-marketing/).

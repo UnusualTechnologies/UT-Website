@@ -14,9 +14,9 @@ prominence: 58
 featured_image: "/images/projects/lost-horizon.webp"
 banner_image: "/images/projects/banners/lost-horizon.webp"
 
-overview: "Lost Horizon looks to create a global virtual reality venue as a digital twin to a real life venue located in Bristol."
+overview: "For Lost Horizon, the hybrid culture and digital company from the founders of Shangri-La at Glastonbury Festival, we built a virtual reality digital twin of its Bristol music venue in Unity, where people anywhere in the world can meet as avatars and watch live music."
 
-technologies: ["Unity", "VR", "Digital Twin", "Music", "WebGL"]
+technologies: ["Unity", "VR", "WebGL", "Digital Twin", "Avatars", "Live Music"]
 
 try_it:
   links:
@@ -29,6 +29,17 @@ client:
   website: "https://www.losthorizonlive.com/"
 
 overview_video_id: "6_z3ZQTAle8"
+key_facts:
+  - label: "Who it's for"
+    value: "Music and arts audiences anywhere in the world"
+  - label: "Our role"
+    value: "Product development, 3D environment, avatars, VR and web builds"
+  - label: "Platform"
+    value: "Unity; VR headsets and web browser (WebGL)"
+  - label: "The real venue"
+    value: "A 400-capacity live music space, gallery and rave den in Bristol"
+  - label: "Status"
+    value: "In beta, working towards launch, at the time of the client's testimonial"
 
 testimonial:
   quote: "It's been mega... We couldn't have possibly got as far as we have without having the expertise that you guys have."
@@ -46,38 +57,48 @@ testimonial:
   video_id: "_Bux2vpznQM"
 ---
 
-## A Virtual Reality Clubbing Experience
+{{% carousel title="Inside the virtual club" %}}
+![Avatars at tables and the bar in the main room of Lost Horizon's virtual club, built in Unity, under stage lights and a mirror ball.](/images/projects/Screenshot-2022-12-19-at-15.18.46-min-768x394.png "The main room")
+![A DJ avatar on the Lost Horizon stage between twin speaker stacks, under a pink mountain mural bearing the club's logo.](/images/projects/Screenshot-2022-12-19-at-15.19.18-min-768x408.png "The DJ booth and its psychedelic mural")
+![An avatar walking down a night-time street towards the virtual Lost Horizon venue, with lit tower blocks behind.](/images/projects/Screenshot-2022-12-19-at-15.20.01-min-768x434.png "Approaching the club from the street")
+![The teal Lost Horizon warehouse on a street corner in the virtual city, its windows showing Back to Life posters.](/images/projects/Screenshot-2022-12-19-at-15.18.19-min-768x420.png "The club warehouse in the virtual city")
+{{% /carousel %}}
 
-In the rapidly evolving landscape of entertainment and immersive technology, the team at Unusual Technologies embarked on a unique project: creating a virtual replica of Lost Horizon, the beloved club in Bristol. This virtual club would be accessible to anyone, anywhere, through virtual reality headsets, allowing people to engage in live interactions within its virtual twin. We will explore how this innovative project came to life, the motivations behind it, and the meticulous process undertaken by the team.
+<!-- writeup -->
 
-![Avatars at tables and the bar in the main room of Lost Horizon's virtual club, built in Unity, under stage lights and a mirror ball.](/images/projects/Screenshot-2022-12-19-at-15.18.46-min-768x394.png "A view of the main party space in the virtual reality Lost Horizon club")
+## The brief
 
-## Lost Horizon - A Metaverse Creation
+Lost Horizon is a hybrid culture and digital company from the founders and producers of Shangri-La at Glastonbury Festival. It started life online, with a two-day, four-stage virtual festival featuring virtual versions of Shangri-La stages such as SHITV and the Gas Tower; it reached a reported 4.36 million people. Lost Horizon then opened a physical venue in Bristol: a 400-capacity live music space, gallery and rave den.
 
-Its grand debut came in the form of a two-day, four-stage festival that captivated an astounding 4.36 million individuals. The festival showcased virtual renditions of renowned Shangri-La stages, such as SHITV and the Gas Tower. As the journey progressed, Lost Horizon expanded its horizons by venturing into the realm of physical venues, while retaining its hybrid virtual reality capabilities. Today, it proudly stands as the world's largest virtual reality music and arts venue, seamlessly blending the digital and physical realms.
+The company wanted a digital twin of that Bristol venue that anyone in the world could visit. People would enter as avatars, meet and socialise, and watch live streams and bands, without the cost and distance that stop them going in person. It was also meant to be the first of a network of digital twins of real venues.
 
-## Creating The Digital Twin
+## What we built
 
-We specialise in blending entertainment with immersive technology, and this project presented an exciting opportunity to push the boundaries even further. Leveraging the power of Unity, the team set out to create an entire club within the realm of virtual reality. This standalone platform would not only accommodate guests but also foster a network of digital twins—highly detailed, interactive, and three-dimensional replicas of real-world venues.
+- **A digital twin of the club in Unity.** The main room, bar, tables and stage are rebuilt in 3D, down to the pink mountain mural above the DJ booth.
+- **The street outside.** Visitors arrive in a night-time city and walk up to the teal warehouse before going in, as they would in Bristol.
+- **A 360-degree environment** you can explore with a VR headset, or play in a web browser.
+- **Avatars.** We brought in experienced designers to create avatars and virtual copies of real people, and paid attention to how avatars move and behave in the space. Motion technology adds to the sense of being there.
 
-![A DJ avatar on the Lost Horizon stage between twin speaker stacks, under a pink mountain mural bearing the club's logo.](/images/projects/Screenshot-2022-12-19-at-15.19.18-min-768x408.png "A view of the DJ booth inside the club, with the unique psychedelic decoration.")
+## Turning ideas into a product
 
-## The Vision: Bridging Gaps & Fostering Accessibility
+Lost Horizon arrived with big ambitions. Much of our job was to work through those ideas with the team and turn them into a digital product ready for the public. In the words of co-founder Robin Collings, we helped "crunch them through the real, actual realities" of making something ready for the market. When he recorded his testimonial, the digital twin was in beta and the team was working towards launch.
 
-The driving force behind the creation of the Lost Horizon Virtual Club was to provide people with unprecedented access to live streams and bands from all around the world. By entering the virtual space as avatars, audiences would have the opportunity to socialise, meet new people, and experience live music venues. The ultimate goal was to leverage technology to enhance accessibility to real-world culture, eliminating the barriers of distance and cost that often hinder such experiences.
+## Technology
 
-![An avatar walking down a night-time street towards the virtual Lost Horizon venue, with lit tower blocks behind.](/images/projects/Screenshot-2022-12-19-at-15.20.01-min-768x434.png "The scene as you approach the club from the outside world.")
+| Part | Technology |
+|---|---|
+| Engine | Unity |
+| Access | VR headsets; web browser (WebGL) |
+| Environment | 3D digital twin of the Bristol venue and its street |
+| People | Designed avatars and virtual copies of real people, with motion technology |
 
-## The Collaborative Effort
+## Questions
 
-Unusual Technologies meticulously set up the virtual environment, ensuring a 360-degree view that would awe and immerse the players. The integration of cutting-edge motion technology added an extra layer of realism, allowing users to feel truly present in the digital realm.
+**What is a digital twin of a venue?**
+A 3D copy of a real place that people can visit online. Here, visitors walk into a virtual version of Lost Horizon's Bristol club as avatars and share the space with others.
 
-![The teal Lost Horizon warehouse on a street corner in the virtual city, its windows showing Back to Life posters.](/images/projects/Screenshot-2022-12-19-at-15.18.19-min-768x420.png "A perspective of the club warehouse in the street view.")
+**Do visitors need a VR headset?**
+No. The club is built for VR headsets, and there is also a version you can play in a web browser.
 
-## Crafting Realistic Avatars & Digital Twins
-
-The Unusual Technologies team engaged experienced designers to create avatars and virtual copies of real people, striving for utmost realism. Every detail was carefully considered, from the way avatars moved and interacted with the environment to the nuances of their appearance and behaviour. The result was a digital twin that captured the essence of Lost Horizon and its vibrant atmosphere, inviting visitors to embark on a captivating journey within the virtual club.
-
-## Our Take!
-
-The creation of the Lost Horizon Virtual Club stands as a testament to the power of immersive technology and its potential to reshape the way we experience and interact with the world. In collaboration with talented developers and designers, a virtual space was born, where individuals from all walks of life can come together, enjoy live music, and forge new connections. This project exemplifies the boundless opportunities that lie at the intersection of entertainment and technology, and it paves the way for a future where accessibility knows no bounds. So put on your virtual reality headset and step into the Lost Horizon Virtual Club — your unforgettable adventure awaits!
+**Can Unusual Technologies build VR experiences?**
+Yes. We design and build VR for entertainment, culture and wellbeing, from prototype to store release. See also [The Tarot Experience VR](/projects/the-tarot-experience/).

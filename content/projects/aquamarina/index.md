@@ -11,63 +11,77 @@ prominence: 25
 featured_image: "/images/projects/aquamarina.png"
 banner_image: "/images/projects/banners/aquamarina.png"
 
-overview: "Aquamarina was a demo project designed to explore the various applications of shaders in the development of realistic video games, by attempting to create realistic visual effects."
+overview: "As an in-house R&D project, we built Aquamarina, an underwater game demo in Unity that uses custom shaders for water distortion, fog, caustics and god-rays, and a Boids simulation for shoals of fish, to show realistic visual effects without heavy techniques such as ray-tracing."
 
-technologies: ["Procedural generation", "WebGL", "2D"]
+technologies: ["Unity", "C#", "ShaderLab", "Shaders", "Boids", "VFX"]
 
-overview_video_id: "XiHDn12H3GY"
+key_facts:
+  - label: "Who it's for"
+    value: "Players exploring an underwater scene; a showcase of our shader work"
+  - label: "Our role"
+    value: "In-house design and development: shaders, fish simulation, gameplay"
+  - label: "Platform"
+    value: "Unity, first-person"
+  - label: "Effects"
+    value: "Depth distortion, fog, caustics, water surface, god-rays, swimming animation"
+  - label: "Gameplay"
+    value: "Photo mode, fish bait and 5 hidden collectables"
 ---
 
-## The Goal
+![Finished Aquamarina scene with seaweed, rocks, a sunken boat and a fish shoal, plus controls and a 0/5 pickups counter.](/images/projects/finished1-768x432.png "The finished scene")
 
-The goal was to create a demo environment, mostly focusing on shaders, trying to make it as realistic as possible, from the distortion and fog of the water, to the particles and even the animation of the fish. There was a handful of mechanics to keep the player engaged, including hidden collectables, as well as a camera to take photos, and fish bait that allowed players to attract fish. The concept was kept simple, and the mechanics guided players into interacting with the game environment. The project was developed in Unity, C#, and Unity's ShaderLab language.
+{{% carousel title="Building the underwater scene" %}}
+![Early Aquamarina test scene: blocks and rocks on rippled sand, with blue fog fading the distance to suggest murky water.](/images/projects/week1-768x361.png "Depth distortion and fog")
+![Animated caustic light patterns rippling across the sandy seabed and blocks in the Aquamarina Unity demo.](/images/projects/week3-2.png "Caustics on the seabed")
+![View looking up from underwater at a sailboat hull through the distorted, light-scattering water surface.](/images/projects/week3-1.png "The water surface from below")
+![Boids-driven shoal of fish swimming above the seabed, with on-screen movement controls for exploring underwater.](/images/projects/week4-768x410.png "A Boids shoal of fish")
+![Unity ShaderLab code for Aquamarina's water shader, using camera depth and scrolling noise to offset screen pixels.](/images/projects/shader-768x462.png "Code from the water shader")
+{{% /carousel %}}
 
-![Unity ShaderLab code for Aquamarina's water shader, using camera depth and scrolling noise to offset screen pixels.](/images/projects/shader-768x462.png "Code Snippet From The Water Shader")
+<!-- writeup -->
 
-## Looking Like Water
+## The brief
 
-The first task was to create a scene that – without too much additional content – felt like you were underwater. The very first shader was a post-processing effect that distorted the screen based on depth: the further away something was, the more warped it appeared. This was achieved using the camera's depth texture and different kinds of 2D noise that determined the level of distortion. This scrolled over the screen to give the effect movement.
+Aquamarina was a demo to explore how shaders can make a game look realistic. The aim was a small underwater world that feels real, from the distortion and murk of the water to the light on the seabed and the way fish swim. The game itself stayed simple: a few mechanics lead the player to look around and interact with the scene. We built it in Unity with C# and Unity's ShaderLab shader language.
 
-A simple fog shader was also made that gradually faded the environment to a constant blue colour, representing the murkiness and fogginess of the water.
+## Looking like water
 
-![Early Aquamarina test scene: blocks and rocks on rippled sand, with blue fog fading the distance to suggest murky water.](/images/projects/week1-768x361.png)
+- **Depth distortion.** The first shader was a post-processing effect that warps the screen more the further away something is. It reads the camera's depth texture and scrolls several kinds of 2D noise across the screen, so the distortion moves.
+- **Fog.** A fog shader fades the distance to a constant blue, for the murkiness of real water.
+- **Caustics.** These are the rippling light patterns that sunlight makes through moving water. Rather than ray-tracing the light's reflection and refraction, we used repeating animated textures and light cookies. They follow the sun light's intensity and direction, and anything in the sun's shadow gets no caustics.
+- **The surface.** Seen from below, the surface uses the same scrolling-noise distortion on the light coming through. The player can't pass it, so only the underside had to look right. A sailboat sets the scene.
+- **God-rays.** The beams of scattered sunlight are particles, not volumetric rendering, which was enough for a convincing effect.
 
-The next thing that was worked on were the caustics.
+## Bringing it to life
 
-Caustics are the light patterns that appear on surfaces near or under water and are created by light passing through the rippling water's surface. There are lots of different ways of approaching this: one could calculate caustics using ray-tracing and calculating the reflection and refraction of the paths of light as it moved through the water for true physical accuracy using modern computing systems. However, a simpler effect was chosen using repeating animated textures and light cookies, which allowed it to be adjusted by changing the sun lights intensity and direction, and also meant that areas that were obscured by the sun would not have any caustic lighting.
+The fish use Boids, Craig Reynolds' 1986 simulation of flocking, which follows three rules:
 
-![Animated caustic light patterns rippling across the sandy seabed and blocks in the Aquamarina Unity demo.](/images/projects/week3-2.png)
+1. **Separation:** move away from neighbours that are too close.
+2. **Alignment:** match your neighbours' velocity.
+3. **Cohesion:** move towards your neighbours' centre of mass.
 
-## The Surface
+Together these make natural-looking shoals. A vertex shader offsets each fish's mesh with a sine wave to animate the swimming. A shark uses the same logic, and the seabed is filled with seaweed, rocks and boats.
 
-The next thing the scene needed was the water's surface: especially as it was supposed to feel as though one was in the shallows, looking up and seeing the endless blue expanse did not look right.
+## Things to do
 
-This part was not too difficult, but it was also kept simple, so no big waves or foam. The surface was also impassable for the player so only the appearance from underneath mattered. Using similar techniques to the first part, using scrolling noise and distorting the light coming from the other side, a nice simple effect that did the job well was created.
+The player explores in first person and looks for 5 hidden collectables. A camera takes photos that are saved to the player's computer, with controls for exposure, focal point, tint and temperature. Fish bait draws the shoals to one spot, so the player can see them up close and photograph them.
 
-A sailboat model was also added just to set the scene!
+## Technology
 
-![View looking up from underwater at a sailboat hull through the distorted, light-scattering water surface.](/images/projects/week3-1.png)
+| Part | Technology |
+|---|---|
+| Engine | Unity, C# |
+| Shaders | Unity ShaderLab: post-processing distortion, fog, water surface, vertex animation |
+| Lighting | Animated textures and light cookies for caustics; particles for god-rays |
+| Fish | Boids flocking simulation |
 
-With this done, god-rays were also added – the beams of light that one sees when the light from the sun is scattered by the water. These were also kept simple – again one could approach it using ray-tracing and volumetrics but using particles was enough to provide a satisfying effect in this case.
+## Questions
 
-## Adding Life
+**What are caustics?**
+The moving patterns of light on surfaces under or near water, made by sunlight passing through the rippling surface.
 
-The next things that were added were fish, and they were made to move in a realistic way. In 1986 Craig Reynolds developed a program he called Boids, which was a simulation designed to mimic the flocking behaviour of animals, and it follows these three rules:
+**Why not use ray-tracing for the light?**
+Ray-tracing is physically accurate but costly. Animated textures, light cookies and particles gave a convincing look without that computing cost.
 
-1. Separation: Boids move away from other Boids that are too close.
-2. Alignment: Boids attempt to match the velocities of their neighbours.
-3. Cohesion: Boids move toward the centre of mass of their neighbours.
-
-Doing this resulted in some nice-looking shoals of fish. Another shader was made to animate the fish by offsetting the mesh vertex positions using a sine wave to mimic their swimming motion.
-
-![Boids-driven shoal of fish swimming above the seabed, with on-screen movement controls for exploring underwater.](/images/projects/week4-768x410.png)
-
-A shark was also added using the same logic, and some simple first person movement was enabled so the underwater world could be explored.
-
-Finally, the terrain was populated with all sorts of objects: seaweed, rocks, boats, and finally some collectables to attempt to bring the scene to life.
-
-## Finishing Touches
-
-To finish off the demo, some more features for the player were added. Primarily, this was a camera that could take photos which would then be saved to the user's computer. The camera customisations included adjusting the exposure and focal point of the photo. Additionally, this allows the user to adjust the tint and temperature of the photo. Another feature added to the game was fish bait. This would attract the fish to a single point, allowing one to view them up close easily and gave the player the opportunity to take photos of the fish.
-
-![Finished Aquamarina scene with seaweed, rocks, a sunken boat and a fish shoal, plus controls and a 0/5 pickups counter.](/images/projects/finished1-768x432.png)
+**Can Unusual Technologies create realistic visual effects for games?**
+Yes. We write custom shaders and effects in Unity and other engines. See also our [visual effects](/projects/visual-effects/) work.

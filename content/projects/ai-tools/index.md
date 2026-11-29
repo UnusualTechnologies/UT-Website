@@ -10,107 +10,98 @@ prominence: 20
 featured_image: "/images/projects/ai-tools.webp"
 banner_image: "/images/projects/banners/ai-tools.webp"
 
-overview: "These are some of our findings and thoughts on creatively using AI tools such as ChatGPT and DALL·E 3, after utilising them across several projects."
+overview: "As an in-house R&D project in 2023, we tested generative AI tools (DALL·E 3, ChatGPT, ElevenLabs and Whisper) across our own work and found that AI voice-overs were good enough to fool the testers of our Co-Cog app, while illustration still needs an artist for consistency."
 
-technologies: ["AI", "ChatGPT", "DALL·E3"]
+technologies: ["AI", "ChatGPT", "DALL·E 3", "ElevenLabs", "Whisper", "Prompt engineering", "Fine-tuning"]
+
+key_facts:
+  - label: "Who it's for"
+    value: "Our own team and clients deciding where AI helps"
+  - label: "Our role"
+    value: "In-house R&D across image, voice, speech recognition and language models"
+  - label: "Tools tested"
+    value: "DALL·E 3, ChatGPT, ElevenLabs, OpenAI Whisper"
+  - label: "Used in"
+    value: "AI voice-overs during early development of the Co-Cog app"
+  - label: "When"
+    value: "2023"
 
 overview_image:
   src: "/images/projects/AI_ProjectCard.webp"
 ---
 
-## Image Generation with DALL·E 3
+{{% carousel title="Illustrating survey questions with DALL·E 3" %}}
+![DALL·E 3 illustration of a man in a shirt and tie slipping on a wet floor, made for the question 'Have you had a fall recently?'](/images/projects/AI_Tools_SlippingOver.webp "Have you had a fall recently?")
+![DALL·E 3 attempt at 'Are you satisfied with your life?': a puzzled man surrounded by question marks and thought bubbles.](/images/projects/AI_Tools_Satified.webp "Are you satisfied with your life?")
+{{% /carousel %}}
 
-We experimented with AI image generation to create illustrations, accompanied by questions for enhanced readability. For instance, a question like "Have you had a fall recently?" could be illustrated with a person slipping over. However, challenges arose in illustrating abstract questions like "Are you satisfied with your life?"
-
-Our tool of choice, DALL · E3, produced visually appealing outputs, but they often fell short of effectively complementing the associated questions.
-
-You can see some outputs below:
-
-<div class="gallery gallery-2col">
-
-![DALL·E 3 illustration of a man in a shirt and tie slipping on a wet floor, made for the question 'Have you had a fall recently?'](/images/projects/AI_Tools_SlippingOver.webp)
-
-![DALL·E 3 attempt at 'Are you satisfied with your life?': a puzzled man surrounded by question marks and thought bubbles.](/images/projects/AI_Tools_Satified.webp)
-
-</div>
-
-One of the main issues we found is that although the output might look graphically pleasing, it was not complimenting the question well enough.
-
-Some of this will come down to the prompt that was used to generate the image. There is an art to making good prompts and the more detailed the prompt is the closer a match the output should be.
-
-For example, instead of asking for an image of "someone falling over", the prompt should include information like art style, age and look of the person, colours used, backdrop etc.
-
-To help with this we asked ChatGPT to describe in detail an illustration that would be a good accompaniment to the question. The process identified other areas of detail that could be used to describe the image.
-
-However, there was a problem with consistency. Ensuring a consistent style across over 50 illustrations proved to be too much to ask. This comes naturally if all the images are created by one artist.
-
-The AI image creation tool showcased potential for generating ideas and quick concepts—ideal for brainstorming or initial discussions with artists. Or if you don't need to worry about consistency. A good example is the project card for this page, which was created with AI.
-
-Here are some other outputs that we tried for depicting AI.
-
-<div class="gallery gallery-2col">
-
+{{% carousel title="DALL·E 3 depicting AI" %}}
 ![DALL·E 3 portrait depicting AI: a woman with robotic plates on her face and a mechanical neck, against a green background.](/images/projects/AI_Image_2.webp)
-
 ![DALL·E 3 flat illustration depicting AI: a man working at a computer beside a desktop robot assistant.](/images/projects/AI_Image_3.webp)
+![DALL·E 3's take on the future of AI: a woman on a mountain top overlooking a glowing futuristic city and holographic icons.](/images/projects/AI_Image_1-768x768.webp "DALL·E 3's take on the future")
+{{% /carousel %}}
 
-</div>
+<!-- writeup -->
 
-## AI Voice Overs
+## The brief
 
-One of the great applications of AI that we have discovered is voice generation. This technology has been around for a long time, allowing your PC to read out text. You might recall playing with Microsoft Sam on Windows XP. However, as you can hear from the voice clip below, things have improved significantly since then.
+In 2023 we used generative AI tools across several of our projects and in our own office work. We wanted to know, from real use rather than demos, where they save time and where they fall short: illustration, voice-overs, speech recognition, form and grant writing, and day-to-day research.
+
+## Illustration with DALL·E 3
+
+For one app's questionnaire, we tried illustrating each question to make it easier to read. A concrete question such as "Have you had a fall recently?" worked: a person slipping over. An abstract one such as "Are you satisfied with your life?" did not. The images looked good but often didn't complement the question.
+
+Better prompts helped. A useful prompt sets the art style, the age and look of the person, the colours and the backdrop. We asked ChatGPT to describe an illustration that would suit each question, and used that as the prompt.
+
+Consistency was the real limit. Keeping one style across more than 50 illustrations was too much to ask, where a single artist does it naturally. AI images are useful for quick concepts, briefing an artist, or where consistency doesn't matter: this page's project card was made with AI.
+
+## Voice-overs and speech recognition
+
+Text-to-speech has been around for a long time (Microsoft Sam on Windows XP), but AI voices are far more natural. The best service we found was ElevenLabs, which offers many voice types and can train a model on a recording of your own voice.
 
 {{< audio src="/audio/projects/MicrosoftSamTTS.mp3" >}}
 
 {{< audio src="/audio/projects/AI_Tools_TTSSection.mp3" >}}
 
-We have found that the best online TTS service at the moment is [elevenlabs](https://elevenlabs.io/), which uses AI and Deep Learning to create very realistic speech synthesis. It offers a wide range of voice types, including an option to train one's own voice model using a recording of yourself.
-
 {{< audio src="/audio/projects/Victoria.mp3" >}}
 
 {{< audio src="/audio/projects/Oswald.mp3" >}}
 
-We used this during the early development of our CoCog app. We wanted questions to be read out for better accessibility, and as the questions were constantly changing during development, it was very convenient to rely on AI to assist us. They even tricked our testers who did not realise they were generated.
+The clips above compare Microsoft Sam with AI-generated voices. In the early development of our [Co-Cog](/projects/co-cog/) app, we wanted the questions read aloud for accessibility. The questions kept changing, so generating the audio with AI saved re-recording, and our testers didn't realise the voices were generated. The drawback is delivery: a line can sound too assertive or relaxed, or stress the wrong word, though generating it again often fixes this.
 
-However, there are still some drawbacks. The style in which the generated speech reads the text can sometimes differ from your desired style. For instance, it could say the sentence and sound too assertive/relaxed or perhaps stress the wrong words. But, this can sometimes be solved by simply generating the same output again as the reading varies every time. The fact that it can reproduce different talking styles is impressive compared to the dull robot-sounding voices of old.
+For speech recognition, OpenAI's Whisper is available to developers, and its open-source code has been ported to platforms including Unity.
 
-## Voice Recognition
+## Teaching ChatGPT about our company
 
-AI has also had a huge impact on the performance of speech recognition. Before the emergence of deep learning and neural networks, speech recognition systems depended on pattern matching and rule-based methods. These had difficulties in many situations, such as accent and pronunciation. The household voice recognition you will be familiar with, such as Alexa and Siri, use the more advanced AI versions which can learn to adapt to your accent.
+We tried using ChatGPT for application and grant writing. Given only the application, it wrote generic answers that didn't show our strengths. Feeding it our past projects worked better, but still needed editing and was barely faster than writing ourselves.
 
-For app development, OpenAI has made its impressive voice recognition '[Whisper](https://openai.com/research/whisper)' available for developers to use. It only supports English for now, but it is very advanced and would allow robust speech recognition to be added to projects, including Unity, as many have already ported the open-source code.
+To get past the limits on how much it could take in, we combined prompt engineering and fine-tuning with a system that stored our company information in levels of detail. ChatGPT first knew only that we have, for example, AI, VR and AR projects; when a question was about VR, it loaded the VR detail before answering. We paused the work when OpenAI announced custom GPTs, which offered a no-code way to do much the same.
 
-## Filling Out Forms
+We also found ChatGPT better than a web search for compiling information, such as a list of screen aspect ratios for five iPhone models, though its knowledge stops at a cut-off date. It helps with proofreading too: a few lines it suggested made it into this page.
 
-We spent the summer trying to better utilise ChatGPT, especially for the less exciting jobs like application and grant writing. We tried giving the AI an application and letting it generate our response, but the output was too generic and did not showcase our strengths. We then decided to feed ChatGPT with relevant company information, such as past projects, to get more unique answers based on Unusual Technologies. This worked better, but it still needed editing and was not much faster than writing it ourselves. The ideal solution would be to feed the AI everything about our company and have it remember that information so it can choose what it needs for future applications. This would be possible if we could train the model ourselves, but we did not have access to that in the early stages of summer 2023.
+## What we learned
 
-Prompt engineering is the technique of instructing ChatGPT how to answer, what to include/exclude, and other constraints. You can only tell it so much in one text input, but you can somewhat overcome this by having a conversation with it over a few inputs. This is not perfect, as it tends to forget. Note, this is only a problem with the large amounts of information we wanted to give about our company.
+- Detailed prompts make the difference, and writing them takes trial and error.
+- AI is useful for straightforward, time-consuming tasks.
+- For accurate, consistent illustration, a skilled artist is still needed.
+- AI voices are now convincing and easy to add to an app.
 
-Fine-tuning gives better results than prompt engineering, as it works on a deeper level and allows for more examples that can fit in a prompt. We started using this along with a novel system that stored our data in levels of detail. For instance, we would tell it that we have AI, VR, and AR projects, but not the specifics. If it had to answer a question on VR, it would access that folder of information and learn it all before answering the question. This way, we bypassed the data limits.
+## Technology
 
-The project was put on hold with the announcement of "GPT's". These will enable a no-code solution to training GPT's that will suit our needs well. The project was nevertheless a very valuable endeavour, making us pioneers in knowledge and expertise for this exciting new generation of AI.
+| Part | Technology |
+|---|---|
+| Images | DALL·E 3, with prompts written by ChatGPT |
+| Voice | ElevenLabs |
+| Speech recognition | OpenAI Whisper |
+| Writing | ChatGPT, prompt engineering, fine-tuning, tiered company data |
 
-## Assistant
+## Questions
 
-A lot of people with digital careers will be used to asking Google for help. Perhaps how to perform a certain action in software you are using or getting technical information about different products.
+**Can AI replace an illustrator?**
+Not where consistency matters. In our tests DALL·E 3 couldn't hold one style across more than 50 images, and struggled with abstract ideas.
 
-We found that using ChatGPT can lead to a better experience than using Google on its own. For example, if you needed to find the aspect ratios of 5 specific iPhone models. You could use Google to help you find the correct specification pages for each phone, or you might get lucky and find a site that already has a list which includes this information.
+**Are AI voice-overs good enough for a real app?**
+In our experience, yes. Testers of the Co-Cog app didn't notice the voices were generated.
 
-ChatGPT on the other hand is very adept at using the large knowledge base and creating the list for you, even if it doesn't exist on any websites in a single list. What would previously be many Google searchers and going into tech specs manually, becomes one ChatGPT prompt that creates a nicely formatted list for you in seconds.
-
-However, it's crucial to note that information from large language models has a cutoff point, limiting its real-time relevance. For instance, at the time of writing, ChatGPT did not know the iPhone 15 even existed.
-
-Other time-consuming tasks like proofreading or copy editing can be aided with AI. Perhaps you wondered about this already, but some of this content got fed into ChatGPT with the goal of improving the writing. None of the full interpretations it created were very good. However, some snippets were good enough to make the cut. Can you spot them?
-
-## Key Takeaways
-
-- Prompts are everything: The effectiveness of AI output hinges on well-crafted prompts. Crafting detailed prompts is a learned skill that takes a lot of trial and error.
-- AI for Time-Consuming Tasks: AI proves invaluable for streamlining time-consuming tasks that are relatively straightforward. Efficient use of AI can enhance productivity.
-- Artistic Expertise Matters: While image generation tools are valuable, a skilled artist remains essential for achieving accurate and consistent results, particularly when visual cohesion is needed.
-- Voice generation is now very convincing and easy to use/integrate.
-
-## What's Next?
-
-The discussion around Artificial General Intelligence (AGI) is ongoing, with uncertainties about its impact on our world. As we navigate these technological advancements, it's essential to stay informed and adapt to emerging trends. We don't currently know how this will shape our world, but here is Dall.E3's take on it!
-
-![DALL·E 3's take on the future of AI: a woman on a mountain top overlooking a glowing futuristic city and holographic icons.](/images/projects/AI_Image_1-768x768.webp)
+**Can Unusual Technologies add AI to our product?**
+Yes. We have built AI into client products, for example the clinical note-taking in [Breez Dental](/projects/breez-dental/).

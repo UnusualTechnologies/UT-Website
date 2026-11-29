@@ -15,9 +15,9 @@ featured_image: "/images/projects/synergy.webp"
 banner_image: "/images/projects/banners/synergy.png"
 banner_contain: true
 
-overview: "Synergy is an environmental puzzle/platformer made for WebGL. The project is themed on striking a balance between making use and restoration of the environment so we can keep on using it in the future."
+overview: "As an in-house prototype, we built Synergy, a 2D puzzle-platformer for the web that asks players to balance using the environment with restoring it, with every puzzle designed to fit on one screen so it can be solved just by looking."
 
-technologies: ["Environment", "WebGL", "2D", "Puzzle-Platformer"]
+technologies: ["Unity", "C#", "WebGL", "2D", "Puzzle design", "Serious games"]
 
 try_it:
   links:
@@ -26,17 +26,20 @@ try_it:
 
 overview_video_id: "BStg2utYbx0"
 
+key_facts:
+  - label: "Type"
+    value: "In-house prototype, one of our earliest games"
+  - label: "Our role"
+    value: "Game design, concept art, puzzle design, development"
+  - label: "Platform"
+    value: "WebGL, playable in the browser"
+  - label: "Theme"
+    value: "Using the environment versus restoring it"
+  - label: "Music"
+    value: "Original score by Anastasia Devana"
 ---
 
-## The Goal
-
-The goal was to provide a thought-provoking game that encouraged the player to reflect on the situation. Games that teach, train or encourage contemplation are not new. However, there are very few that do it well and produce a fun game that people want to play. Synergy represents an early attempt from us back in 2012.
-
-## Concept Art
-
-We explored many different art styles. We found a representation of the player to be the hardest challenge. The early idea of a virus (as seen in the below pictures) seemed too aggressive, but we did not want a humanoid as players find it easy to detach humans from nature.
-
-{{% carousel %}}
+{{% carousel title="Finding the look and the player character" %}}
 ![Three early Synergy level mock-ups with vines, red flowers and rocks, annotated with design notes about colours and platforms.](/images/projects/IJM-3Levels.jpg)
 ![Pen sketches of virus and microbe ideas for the Synergy player character, beside a coloured green spotted blob.](/images/projects/IJM-Charcater-ideas-03.jpg)
 ![Colour palette swatches and five painted style studies of the green spotted Synergy player character, one with a face.](/images/projects/IJM-Style-idea.jpg)
@@ -44,20 +47,10 @@ We explored many different art styles. We found a representation of the player t
 ![Pen sketches exploring cell and neuron-like shapes as concepts for the Synergy player character.](/images/projects/IJM-Character-Ideas-01.jpg)
 {{% /carousel %}}
 
-## Early Video Concept
-
-<div class="video-embed">
-<iframe src="https://www.youtube.com/embed/BStg2utYbx0" frameborder="0" allowfullscreen loading="lazy"></iframe>
-</div>
-
-## Design Philosophy
-
-The game was heavily inspired by Jonathan Blows' masterpiece, Braid. We took care to make sure each puzzle could be seen in full at any one time. This meant fitting all the elements onto one screen which ended up being somewhat of a challenge! The end result meant one could theoretically solve each level just by looking at a screenshot. Can you work out how to solve the below?
-
 <div class="gallery gallery-2col">
 <div>
 
-![Synergy level 22 puzzle: floating rock pillars, grassy ledges, flowers and a red mushroom, all visible on one screen.](/images/projects/Level22.png)
+![Synergy level 22 puzzle: floating rock pillars, grassy ledges, flowers and a red mushroom, all visible on one screen.](/images/projects/Level22.png "Level 22: the whole puzzle on one screen")
 
 </div>
 <div class="video-cell">
@@ -67,7 +60,48 @@ The game was heavily inspired by Jonathan Blows' masterpiece, Braid. We took car
 </div>
 </div>
 
-## Collaboration
+<!-- writeup -->
 
-We worked with musician Anastasia Devana to create the audio.
-[hearxr.com](https://www.hearxr.com/)
+## The challenge
+
+Games that teach, train or encourage reflection are not new, but few of them manage to be fun games that people want to play. Too often the message comes first and the enjoyment is lost.
+
+With Synergy we set out to make a game that would leave players thinking about the environment: how we can make use of it and restore it, so that we can keep on using it in the future. It had to be a real puzzle game first, with the theme carried by the mechanics rather than by lectures. Synergy was one of our earliest attempts at this kind of game.
+
+## What we built
+
+Synergy is a 2D puzzle-platformer that runs in a web browser through WebGL. Each level is a self-contained environmental puzzle: the player progresses by striking a balance between using the world around them and restoring it.
+
+- **Single-screen puzzles.** Every element of a puzzle is visible at once, so in theory a level can be solved just by studying a screenshot.
+- **Concept art and a hand-built world** of rock pillars, grassy ledges, vines, flowers and mushrooms.
+- **An original score** by the musician [Anastasia Devana](https://www.hearxr.com/).
+
+The game is still playable online.
+
+## Designing the puzzles
+
+The design was heavily inspired by Jonathan Blow's *Braid*. We made sure each puzzle could be seen in full at any one time, which meant fitting every element onto a single screen. That was a real constraint on level design: there is no scrolling to hide a mechanism off-screen, so each puzzle has to be readable, fair and still hard to crack. Level 22, above, is an example; the whole solution is in the picture.
+
+## Designing the player
+
+We explored many art styles, and the player character was the hardest problem. An early idea was a virus, but it felt too aggressive for a game about balance. We also chose not to use a human, because players find it easy to detach humans from nature. The sketches above follow that search through microbes, cells, neurons and an evolution chart to the final green, spotted character.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Engine | Unity (C#) |
+| Platform | WebGL, in the browser |
+| Art | 2D concept art and level art |
+| Audio | Original score by Anastasia Devana |
+
+## Questions
+
+**What kind of game is Synergy?**
+A 2D puzzle-platformer with an environmental theme, playable free in a web browser.
+
+**Why does every puzzle fit on one screen?**
+So the player can see the whole problem at once. Following *Braid*, each level can in theory be solved just by looking at it.
+
+**Can Unusual Technologies make games that teach or make people think?**
+Yes. We design games where the message is carried by the play itself. See also [Co-Play](/projects/co-play/), an exercise game for people living with dementia.

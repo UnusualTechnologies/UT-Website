@@ -13,9 +13,9 @@ prominence: 52
 featured_image: "/images/projects/abstract-painters.webp"
 banner_image: "/images/projects/banners/abstract-painters.webp"
 
-overview: "University of Hamburg Music and Theater, under the leadership of Dr. Konstantina Orlandatou, were looking to explore the idea of painting with sound."
+overview: "For a University of Hamburg Music and Theater research project led by Dr Konstantina Orlandatou on painting with sound, we took over a buggy student-built VR prototype in Unreal Engine and turned it into a stable VR artwork that talks to external sound systems over Open Sound Control (OSC), so the university could meet its research goals."
 
-technologies: ["Sound", "Art", "OSC", "Blueprints", "Unreal Engine", "VR"]
+technologies: ["Unreal Engine", "C++", "Blueprints", "VR", "HTC Vive Pro", "OSC", "Pure Data", "MIDI"]
 
 client:
   name: "University of Hamburg"
@@ -23,38 +23,81 @@ client:
 
 overview_video_id: "y_7zK5KtHg0"
 
+key_facts:
+  - label: "Who it's for"
+    value: "Music and theatre researchers exploring painting with sound, and the visitors who use the VR artwork"
+  - label: "Our role"
+    value: "Took over a student prototype: bug fixing, Blueprint-to-C++ rework, OSC networking"
+  - label: "Platform"
+    value: "Unreal Engine VR on HTC Vive Pro"
+  - label: "Sound"
+    value: "OSC link to external sound systems, with MIDI and Pure Data"
+  - label: "Date"
+    value: "Work dated March 2019"
+
 testimonial:
   video_id: "f0WeDa1nXAY"
 ---
 
-## The Abstract Painters
+![Inside the Moving Sound Pictures VR experience: robotic virtual hands shaping a yellow semicircle and red grid in a painted space.](/images/projects/part2_0-768x480.jpg "Painting with sound inside the VR artwork")
 
-Unusual Technologies adopted a basic virtual reality (VR) project built by students with Unreal Engine Blueprints. We first fixed some minor bugs in the existing blueprints, then extended the functionality to set up an open sound control (OSC) protocol that allowed the program to network with different sound systems, ensuring it was robust and bug-free.
+<div class="gallery gallery-2col">
 
-![Unreal Engine Blueprint event graph for a grabbable object, with variables for sound on grasp, Z level and gravity on height.](/images/projects/BlueprintGrasp-768x432.webp)
+![A visitor wearing an HTC Vive Pro headset and holding its controllers in front of a framed abstract painting.](/images/projects/SH_1819_klein-768x512.jpg "A visitor in the HTC Vive Pro headset")
 
-## Adding our Special Touch
+![HTC Vive Pro VR kit: headset, two base stations and two motion controllers.](/images/projects/full-kit.webp "The HTC Vive Pro kit")
 
-We didn't just want to create a working VR project – we wanted to create an experience. In doing so, we realised we needed to venture outside the confines of blueprints. This led us to native C++, a powerful tool in our tech arsenal. Utilising C++, we were able to implement more complex logic and design patterns that the blueprint system could not accommodate. This allowed us to take the project to a whole new level, customising it to our specific needs and goals, allowing the client to meet its wider research goals.
+</div>
 
-![A visitor wearing an HTC Vive Pro headset and holding its controllers in front of a framed abstract painting.](/images/projects/SH_1819_klein-768x512.jpg)
+<div class="gallery gallery-2col">
 
-## Open Sound Control Integration
+![Unreal Engine Blueprint event graph for a grabbable object, with variables for sound on grasp, Z level and gravity on height.](/images/projects/BlueprintGrasp-768x432.webp "A grabbable object in Unreal Engine Blueprints")
 
-We successfully set up the OSC protocol, allowing the program to network with different sound systems. The project had now evolved into a multifaceted program, capable of interacting with various sound systems and providing an unparalleled sensory experience.
+![Show-control software patch for the project, with nodes for sounds, modulation, video, MIDI and Pure Data integration.](/images/projects/score-768x432.png "OSC integration with sound, MIDI and Pure Data")
 
-![Show-control software patch for the project, with nodes for sounds, modulation, video, MIDI and Pure Data integration.](/images/projects/score-768x432.png "OSC Integration")
+</div>
 
-## Ultimate Ears (UE)
+<!-- writeup -->
 
-We utilised UE's superior audio quality and the precision of its sound engineering to deliver an immersive VR experience that our users could not only see but hear and feel. The integration of UE allowed our project to bridge the gap between the digital and physical world, creating a seamless and impressive audio-visual experience. Whether it was the heart-thumping bass or the minutest of sounds, the UE tech ensured our project was alive and reactive.
+## The brief
 
-![HTC Vive Pro VR kit: headset, two base stations and two motion controllers.](/images/projects/full-kit.webp)
+Researchers in music and theatre at the University of Hamburg, led by Dr Konstantina Orlandatou, were exploring the idea of painting with sound: a visitor in virtual reality (VR) shapes an abstract painting, and the shapes they handle make sound.
 
-## The Vision: The Driving Force Behind Unusual Technologies
+Students had built a first version in Unreal Engine using Blueprints, the engine's visual scripting system. It was basic and had bugs. The university needed it to become a stable program that could connect to the sound systems used in the research, so that the project could meet its wider research goals.
 
-This project was an exceptional blend of our passion for technology and our commitment to pushing the boundaries of what's possible. It underlines our belief at Unusual Technologies that there is always room for innovation, even in the most basic ideas.
+## What we built
 
-![Inside the Moving Sound Pictures VR experience: robotic virtual hands shaping a yellow semicircle and red grid in a painted space.](/images/projects/part2_0-768x480.jpg)
+- **A stable VR experience.** We adopted the students' project, fixed the bugs in their Blueprints and made the program robust.
+- **Objects you paint with.** In VR, the visitor uses virtual hands to grab and move shapes in a painted space. Each grabbable object has its own settings, such as the sound it plays when grasped and how gravity acts on it at different heights.
+- **A network link to sound systems.** We added Open Sound Control (OSC), a protocol for sending live control data between music software and hardware, so the VR program can drive external sound systems as the visitor works.
+- **VR hardware.** The experience runs on an HTC Vive Pro headset, with two base stations and two motion controllers.
 
-## An Inside Look
+## From Blueprints to C++
+
+Blueprints are quick for simple logic, but the experience we wanted to build needed more complex logic and design patterns than they could handle well. We moved that logic into native C++ inside Unreal Engine.
+
+This let us customise the program to the research, rather than being limited by what the student prototype's tools could express.
+
+## Sound over the network
+
+With OSC in place, the VR program became one part of a larger sound set-up. In the show-control patch used with the project, OSC messages from VR sit alongside sounds, modulation, video, MIDI and Pure Data, an open-source visual programming language for audio. Unreal Engine's own audio plays sound inside the experience, and the external systems receive the same events over the network.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Engine | Unreal Engine (Blueprints and C++) |
+| Headset | HTC Vive Pro, with two base stations and two controllers |
+| Networking | Open Sound Control (OSC) |
+| Sound | Unreal Engine audio, external sound systems, MIDI, Pure Data |
+
+## Questions
+
+**What is Open Sound Control (OSC)?**
+A protocol for sending live control messages over a network between music software, instruments and other programs. Here it lets the VR program trigger and shape sound on external systems.
+
+**Why move from Blueprints to C++?**
+The experience needed more complex logic and design patterns than Blueprints could support well. C++ gave us that control inside the same Unreal Engine project.
+
+**Can Unusual Technologies work with university researchers?**
+Yes. We take on research prototypes, make them reliable and build what the research needs next. See also [Co-Play](/projects/co-play/), built with researchers at the University of Sussex.

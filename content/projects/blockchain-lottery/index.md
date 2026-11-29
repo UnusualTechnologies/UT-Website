@@ -9,32 +9,70 @@ prominence: 2
 featured_image: "/images/projects/blockchain-lottery.png"
 banner_image: "/images/projects/banners/blockchain-lottery.jpg"
 
-overview: "A website using blockchain technology to create a simple cryptocurrency lottery."
+overview: "As an in-house R&D project, we built a demo cryptocurrency lottery in Unity, connected to wallets such as Metamask through Moralis and run by a Solidity smart contract on the Polygon Mumbai testnet, to learn the fundamentals of Web3 without spending real cryptocurrency."
 
-technologies: ["Blockchain", "Unity", "Cryptocurrency"]
+technologies: ["Blockchain", "Unity", "Cryptocurrency", "Solidity", "Moralis", "Polygon", "Metamask"]
+
+key_facts:
+  - label: "Who it's for"
+    value: "Our team, learning Web3 for future client work"
+  - label: "Our role"
+    value: "In-house R&D: Unity app, wallet integration, smart contract"
+  - label: "Network"
+    value: "Polygon Mumbai testnet, targeting Ethereum"
+  - label: "Entry fee"
+    value: "0.01 ether (test currency)"
 
 overview_image:
   src: "/images/projects/blockchain_lottery-1024x638.png"
 ---
 
-## The Goal
+<div class="gallery gallery-2col">
 
-In order to explore the potential of blockchains and cryptocurrency, we made a demo app exploring the fundamental concepts of Web3, from integrating wallets like Metamask into applications to smart contracts that run on blockchains like Ethereum.
+![Unity C# method that calls the lottery's placeBet smart contract function through Moralis, setting the value, gas and gas price.](/images/projects/moralis_code.png "Placing a bet from Unity through Moralis")
 
-The app was developed in Unity using a platform called Moralis, which is a blockchain node provider and also provides APIs and services to facilitate development of Web3-focussed applications.
+![Solidity smart contract code with a placeBet function costing 0.01 ether and a distribute function that sends the whole pot to the winner.](/images/projects/sol-1.png "Sample of code from the smart contract")
 
-In the case of this demo project, the application was made using testnet Polygon Mumbai. This uses the same underlying system as the live blockchain, but is designed for testing, meaning you do not have to spend paid cryptocurrency in transactions and gas fees.
+</div>
 
-![Unity C# method that calls the lottery's placeBet smart contract function through Moralis, setting the value, gas and gas price.](/images/projects/moralis_code.png)
+<!-- writeup -->
 
-## Smart Contracts
+## The brief
 
-Smart contracts are pieces of code which reside on a blockchain and are designed to create contracts between users. This acts like a middleman, ensuring a contract is fulfilled between multiple third parties. Because this code can't be changed once deployed and is visible on the blockchain, users can see exactly what a contract will do before they take part.
+We wanted to understand blockchains and cryptocurrency well enough to build with them. Rather than read about Web3, we made a small working app that covers its fundamentals: connecting a crypto wallet such as Metamask to an application, and running a smart contract on a blockchain such as Ethereum.
 
-In this case, our smart contract lets people pay an entry fee of 0.01 ether into a lottery. When the round closes, the lottery's owner selects the winner from everyone who entered, and the contract transfers the whole pot to that person's wallet.
+A lottery is a good test, because the people taking part normally have to trust whoever runs it.
 
-Every entry and payout is recorded on the blockchain, so anyone can check who entered, how much was in the pot and where the winnings went.
+## What we built
 
-Smart contracts differ slightly per blockchain, but as we were targeting Ethereum, our smart contract was written in Solidity.
+- **A lottery app in Unity.** Players connect their wallet and pay to enter. A C# method in Unity calls the contract's `placeBet` function through Moralis, setting the value, gas and gas price.
+- **Moralis** as the blockchain node provider, with its APIs and services for building Web3 apps.
+- **A smart contract in Solidity** that takes an entry fee of 0.01 ether from each player. When the round closes, the lottery's owner selects the winner from everyone who entered, and the contract's `distribute` function sends the whole pot to the winner's wallet.
+- **A test network.** The app runs on the Polygon Mumbai testnet, which works like the live blockchain but uses test currency, so no real cryptocurrency is spent on entries or gas fees.
 
-![Solidity smart contract code with a placeBet function costing 0.01 ether and a distribute function that sends the whole pot to the winner.](/images/projects/sol-1.png "Sample of code from smart contract")
+## Why a smart contract
+
+A smart contract is code that lives on a blockchain and acts as the middleman in an agreement between people. Once deployed it can't be changed, and anyone can read it, so players can see exactly what it will do before they take part.
+
+Every entry and payout is also recorded on the blockchain. Anyone can check who entered, how much was in the pot and where the winnings went.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| App | Unity, C# |
+| Blockchain access | Moralis (node provider and APIs) |
+| Wallet | Metamask |
+| Smart contract | Solidity |
+| Network | Polygon Mumbai testnet; Ethereum as the target |
+
+## Questions
+
+**Did the lottery use real money?**
+No. It ran on the Polygon Mumbai testnet with test currency.
+
+**Who picks the winner?**
+The lottery's owner selects the winner when the round closes; the smart contract then pays the whole pot to that player, and the payout is recorded on the blockchain.
+
+**Can Unusual Technologies build Web3 or blockchain apps?**
+Yes. This prototype covers wallet integration and smart contracts, the building blocks of most Web3 apps. See also [PopUp View](/projects/popup-view/), an app whose campaigns include NFT art.

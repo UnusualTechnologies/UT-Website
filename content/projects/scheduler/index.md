@@ -8,37 +8,75 @@ prominence: 3
 featured_image: "/images/projects/scheduler.jpg"
 banner_image: "/images/projects/banners/scheduler.jpg"
 
-overview: "Our in-house project management tool, built to match the way we actually work. It handles task management, time tracking, project planning through cycles, AI-assisted design tools, and real-time collaboration across the team."
+overview: "As an in-house project, we built the Scheduler, now UT Hub, the platform we run our studio on: a real-time task sheet with time tracking, projects planned in cycles, AI design and feedback agents that a person approves, and portals for our clients, all in one Laravel app that our team and clients use every day."
 
-technologies: ["Laravel", "AWS", "Databases", "Web", "Vue.js/React.js", "Google APIs", "AI"]
+technologies: ["Laravel", "Filament", "Livewire", "Vue.js", "MySQL", "WebSockets", "NeuronAI", "Google Calendar API", "Discord"]
 
 overview_video_id: "v_J1XmMdTEg"
+key_facts:
+  - label: "Who it's for"
+    value: "Our staff, our clients and the external designers we work with"
+  - label: "Our role"
+    value: "Product design and full-stack development"
+  - label: "Platform"
+    value: "Laravel web app with four panels: staff, client, dashboard and guest"
+  - label: "AI"
+    value: "Design and bug-report agents, with a person approving each change"
+  - label: "In use"
+    value: "Daily, for every UT project"
 ---
 
-## The Objective
+![Scheduler task sheet listing tasks with estimated dates, tags, assignees, projects and estimated versus logged hours.](/images/projects/scheduler-tasks.png "The task sheet: estimates, assignees and logged hours")
 
-In the company's early days, a spreadsheet was enough for managing tasks and projects. As the team grew, we looked for project management tools that could be heavily customised to match our workflows. We were also thinking about future products that would need to hook into a project management system. Building our own gave us maximum flexibility on both fronts.
+<!-- writeup -->
 
-The first version was prototyped with a MERN stack (React.js and MySQL). We later rebuilt it from scratch using Laravel, Livewire, and Filament, which let us iterate on ideas much faster. The application is deployed with Laravel Forge on an AWS Lightsail instance.
+## The challenge
 
-![Scheduler task sheet listing tasks with estimated dates, tags, assignees, projects and estimated versus logged hours.](/images/projects/scheduler-tasks.png)
+In our early days a spreadsheet was enough to manage tasks and projects. As the team grew, project management, time tracking, client feedback and approvals ended up spread across separate tools, with data split between staff and clients. We looked for off-the-shelf tools we could customise to our workflows, and found none that covered multi-client projects, accurate time tracking and joined-up approvals. We also planned future products that would need to connect to a project management system. Building our own gave us the flexibility for both.
 
-## Task Management
+The first version, used in 2022 and 2023, was a React front end with a Node back end. We then rebuilt it from scratch in Laravel, Livewire and Filament, which let us try ideas much faster. It has since grown into UT Hub.
 
-The core of the Scheduler is a custom Vue.js task sheet. Each project's tasks are organised by priority, with drag-and-drop reordering, inline editing, and per-task notes stored as structured JSON. Staff can assign tasks, set time estimates, and track hours worked against each one through a built-in time tracking system that records work periods per user.
+## What we built
 
-Projects are structured around cycles, which act as milestones with defined date ranges and deliverables. This gives the team a clear view of what is being worked on now, what is coming up, and what has been delivered. The client-facing side of cycles and approvals is handled separately through our [Client Portal](/projects/client-portal/).
+One Laravel codebase with four panels:
 
-## Real-Time Collaboration
+- **A staff task sheet** in Vue.js. Each project's tasks are ordered by priority, with drag-and-drop reordering, inline editing, notes on each task, assignees and time estimates. Built-in time tracking records each person's work periods against each task.
+- **Cycles.** Projects are planned in cycles, milestones with set dates and deliverables, so everyone can see what is in progress, what is next and what has been delivered.
+- **Client portals.** Each client sees only their own project, where they accept quotes, approve cycles and report bugs. See the [Client Portal](/projects/client-portal/).
+- **A dashboard and guest access.** External designers who aren't staff open their projects through secure links, without a full account.
 
-The Scheduler uses WebSockets via Laravel Broadcasting to keep all connected users in sync. When someone edits a task, reorders the list, or logs time, the changes are pushed to other users without a page refresh. This reduces the risk of conflicts when multiple people are working in the same project.
+## Real-time collaboration
 
-## AI-Assisted Design
+The task sheet uses WebSockets through Laravel Broadcasting to keep everyone in sync. When someone edits a task, reorders the list or logs time, the change appears for everyone else without a page refresh. That cuts the risk of people overwriting each other's work in the same project.
 
-The Scheduler includes a designer interface with an AI chat feature, powered by NeuronAI agents that can use Gemini, OpenAI, or Anthropic as providers. Designers can upload files, discuss project direction with the AI, and manage attachments, all within the context of a specific project. External designers who are not staff members can access their projects through a guest panel using tokenised links, so they do not need a full account.
+## AI with a person in charge
 
-## Integrations
+A designer interface includes an AI chat, built on NeuronAI agents that can use Gemini, OpenAI or Anthropic models. Designers upload files, discuss a project's direction with the AI and manage attachments, all within that project. Two agents do specific jobs: DesignerAgent edits documents, and FeedbackReviewAgent reviews bug reports so they arrive clear rather than vague. Neither changes anything until a person approves it.
 
-The Scheduler connects to Google Calendar to pull in events, meetings, and holidays. This data feeds into time estimation, so project timelines account for days when team members are unavailable. It also integrates with Discord through a bot that can notify team members when tasks are flagged or completed, keeping communication in the channels the team already uses.
+## Connected to the tools we already use
 
-The backend exposes a REST API, which we use to feed project data into spreadsheets for pricing calculations and reporting. This avoids duplicating information across tools and keeps everything sourced from one place.
+- **Google Calendar.** Events, meetings and holidays feed into time estimates, so timelines allow for days when people are away.
+- **Discord.** A bot tells team members when tasks are flagged or completed.
+- **A REST API** feeds project data into spreadsheets for pricing and reporting, so the same information isn't kept in two places.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Back end | Laravel, Filament, Livewire, MySQL |
+| Task sheet | Vue.js |
+| Real time | Laravel Broadcasting over WebSockets |
+| AI | NeuronAI agents with Gemini, OpenAI or Anthropic models; human approval |
+| Integrations | Google Calendar, Discord bot, REST API |
+| Hosting | Our own server, deployed with Laravel Forge; backups to AWS S3 |
+
+## Questions
+
+**Why build a project management tool instead of buying one?**
+We couldn't find one that matched how we work across many client projects, and we wanted a system our future products could plug into.
+
+**Do clients use it too?**
+Yes. Clients log in to their own project portal, and external designers get guest access through secure links.
+
+**Can Unusual Technologies build custom business software?**
+Yes. We design and build web platforms with real-time collaboration, multi-tenant access and AI agents that people stay in control of. See also [Botsworth](/projects/botsworth/), the AI assistant that helps run our studio.

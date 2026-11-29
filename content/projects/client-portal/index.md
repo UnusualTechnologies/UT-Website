@@ -8,55 +8,73 @@ prominence: 4
 featured_image: "/images/projects/client-portal.jpg"
 banner_image: "/images/projects/client-portal.jpg"
 
-overview: "A client-facing portal built on top of our Scheduler, giving clients a single place to review quotes, track project milestones, approve deliverables, submit bug reports, and complete tasks we need from them."
+overview: "As an in-house project, we built the Client Portal into UT Hub, the platform we run our studio on: each client logs in to one place to accept quotes, approve milestones, confirm or dispute delivered work, supply what we need and report bugs, replacing scattered emails and PDFs, and our clients use it daily."
 
-technologies: ["Laravel", "Vue.js/React.js", "AWS", "Databases", "Web"]
+technologies: ["Laravel", "Filament", "Vue.js", "MySQL", "WebSockets", "Multi-tenant", "AI"]
+
+key_facts:
+  - label: "Who it's for"
+    value: "Our clients and their project teams"
+  - label: "Part of"
+    value: "UT Hub (formerly the Scheduler), our in-house production platform"
+  - label: "Our role"
+    value: "Product design, UX and full-stack development"
+  - label: "Platform"
+    value: "Multi-tenant web app on Laravel, Filament and Vue.js"
+  - label: "In use"
+    value: "Daily, by our team and our clients"
 ---
 
-## Why We Built It
+<!-- writeup -->
 
-Our Scheduler handles internal project management, but the client side of that relationship was still handled through emails, calls, and shared documents. Quotes would go back and forth as PDFs. Approvals happened over email. Bug reports arrived in various formats across various channels. We wanted a single place where clients could see exactly where their project stands and take action on the things that need their attention.
+## The challenge
 
-The Client Portal is a multi-tenant extension of the Scheduler. Each client logs in and sees only their own project, with a dashboard tailored to what needs doing next.
+Our [Scheduler](/projects/scheduler/) ran our internal project management, but the client side of each project still lived in emails, calls and shared documents. Quotes went back and forth as PDFs, approvals happened over email, and bug reports arrived in different formats through different channels. We wanted one place where a client could see exactly where their project stands and act on whatever needs their attention.
 
-## Quotes and Acceptance
+## What we built
 
-When we scope a piece of work, we create a quote containing one or more cycles (milestones) and, optionally, standalone services. The quote includes a price, VAT status, and an expiry date. Clients see pending quotes on their dashboard and can drill into the detail to review what each cycle covers before accepting.
+The Client Portal is the multi-tenant, client-facing side of UT Hub, the platform that grew out of the Scheduler. Each client logs in and sees only their own project, with a dashboard showing what needs doing next.
 
-Once a client accepts a quote, the associated cycles become official and a snapshot of the agreed scope is recorded. This gives both sides a clear reference point for what was agreed, even if the cycle content evolves during delivery.
+- **Quotes.** A quote holds one or more cycles (milestones) and optional standalone services, with a price, VAT status and expiry date. When a client accepts, the cycles become official and a snapshot of the agreed scope is saved.
+- **Work order.** Every cycle has a name, dates and deliverables, laid out as upcoming, in progress and completed.
+- **Requirements.** A tracker lists what we need from the client, such as brand assets, copy, access or sign-off, each with a due date. Overdue items are highlighted.
+- **Change requests and bug reports**, with description, expected behaviour, screenshots and links.
 
-## Cycles and the Work Order
+## Approvals both sides can trust
 
-Cycles are the core unit of delivery. Each one has a name, date range, and a list of deliverables. The work order page shows all cycles for the project, laid out so clients can see what is upcoming, what is currently in progress, and what has been completed.
+Staff and clients approve each cycle's content separately, and the portal tracks both approvals. If the scope changes after both sides have signed off, a new version is created automatically, so there is always an audit trail without extra admin.
 
-Both staff and clients can view and approve the content of each cycle. The portal tracks approvals from both sides independently, and if the scope changes after both parties have signed off, a new version is created automatically. This keeps an audit trail without adding manual overhead.
+Towards the end of each cycle a review week opens. The client either marks the cycle complete, confirming the deliverables match what was agreed, or flags it as disputed. A disputed cycle stays open until it is resolved, and the team is notified as soon as a dispute is raised.
 
-## Review Week and Disputes
+Submitted tickets are triaged by us: approved, declined, sent back for more information or marked as a duplicate, with the status visible to the client throughout. Within UT Hub, an AI agent reviews incoming bug reports, with a person approving its output.
 
-Toward the end of each cycle, a review window opens. During this review week, clients can mark the cycle as completed (confirming the deliverables match what was agreed) or flag it as disputed if something is missing or incorrect. Disputed cycles stay open for review until the issue is resolved. The portal notifies the team when a dispute is raised so it can be addressed quickly.
+## Designed for different stakeholders
 
-## Client Requirements
+Not every client contact needs full control, so each project has three roles:
 
-Some work depends on materials or decisions from the client: brand assets, copy, access credentials, content sign-off. The portal includes a requirements tracker where we list what we need, each with a due date. Clients can mark items as complete when they have provided them, and our team then reviews and accepts each submission.
+- **Approvers** accept quotes, approve cycle content, review deliverables and manage requirements.
+- **Viewers** have read-only access to cycles, quotes and requirements.
+- **Feedback-only users** see a simplified dashboard where they can submit change requests and bug reports.
 
-Overdue items are highlighted, and the dashboard shows a count of outstanding requirements so nothing gets buried.
+A project lead keeps full control, while other stakeholders can follow along or give feedback without learning the whole portal.
 
-## Change Requests and Bug Reports
+## Technology
 
-Clients can submit two types of feedback through the portal: change requests (for scope adjustments or new ideas) and bug reports (for issues with delivered work). Each submission supports a description, expected behaviour, screenshots, and external links.
+| Part | Technology |
+|---|---|
+| Back end | Laravel, MySQL |
+| Interface | Filament panels, Vue.js |
+| Multi-tenancy | Project-scoped tenants with role-based access |
+| Real time | Laravel broadcasting over WebSockets |
+| AI | Bug-report review agent with human approval |
 
-Submitted tickets go through a triage process on our side. We can approve, decline, request more information, or mark as duplicate. The status of each ticket is visible to the client throughout.
+## Questions
 
-## Role-Based Access
+**How does the Client Portal relate to the Scheduler?**
+Both are parts of UT Hub. The Scheduler is the internal task sheet and time tracking; the Client Portal is the side our clients log in to.
 
-Not every client contact needs full access. The portal supports three project-level roles:
+**What happens if a client disagrees that a milestone is finished?**
+During the review week they flag the cycle as disputed. It stays open, and our team is notified, until the issue is resolved.
 
-- Approvers can accept quotes, approve cycle content, review deliverables, and manage requirements.
-- Viewers have read-only access to the project's cycles, quotes, and requirements.
-- Feedback-only users see a simplified dashboard with just the ability to submit change requests and bug reports.
-
-This means a project lead can have full control while other stakeholders can follow along or contribute feedback without needing to navigate the full portal.
-
-## What's Next
-
-The Client Portal already handles the core approval and communication workflows we needed. Future work will focus on richer notifications, more granular permissions, and tighter integration with the Scheduler's time tracking and estimation features.
+**Can Unusual Technologies build a multi-tenant web platform for my organisation?**
+Yes. We designed and built this platform and run our own business on it every day. See also [Breez Dental](/projects/breez-dental/), an AI clinical note-taking platform for dental practices.

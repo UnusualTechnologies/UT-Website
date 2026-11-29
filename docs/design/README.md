@@ -19,7 +19,7 @@
 - [Site shell and navigation](systems/site-shell-and-navigation.md): theme, menus, footer, breadcrumbs, return link.
 - [Editing and publishing](systems/editing-and-publishing.md): CMS, live deploys, staging.
 
-Related working lists (not design pages): [case-study audit](../case-study-audit.md), [artist pass](../artist-pass.md).
+Related working lists (not design pages): [case-study audit](../case-study-audit.md), [artist pass](../artist-pass.md), [case-study questions](../case-study-questions.md).
 
 ## Code-path map
 

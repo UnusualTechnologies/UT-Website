@@ -43,7 +43,7 @@ Planned, agreed and not built yet:
 6. Write-up: the Markdown body below `<!-- writeup -->`, in a narrower reading column.
 7. "Back to Projects" link.
 
-**Provisional rewritten format** (Douglas Kelly, 2026-11-26, pilots: co-cog, oceanx, mere-mortals; to be finalised with an artist). Also applied on 2026-11-28 to lego-playtables, raf-museum, co-play, breez-dental, the-tarot-experience, friendly-fox-adventures, tale-together and seaweeds-scrambled-spell.
+**Provisional rewritten format** (Douglas Kelly, 2026-11-26, pilots: co-cog, oceanx, mere-mortals; to be finalised with an artist). Applied to every case study on `dev` by 2026-11-29; they are iterated there and released to live when good (Douglas Kelly, 2026-11-29). Open fact questions per page are in `docs/case-study-questions.md`.
 - `overview`: one sentence, answer first: who it was for, what we built, the result.
 - `key_facts`: 4–5 label/value pairs, e.g. Partners, Who it's for, Our role, Platform, Timeline, Data shown. Not Client, which the page already shows.
 - Visuals: images grouped into titled carousels or two-column galleries; captions only where they add meaning.
