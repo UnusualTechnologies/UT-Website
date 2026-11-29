@@ -13,39 +13,77 @@ prominence: 100
 featured_image: "/images/projects/lego-playtables.webp"
 banner_image: "/images/projects/banners/lego-playtables.webp"
 
-overview: "An interactive LEGO play table made using multiple projectors, screens, Depth sensors, Specialist alignment software, Speakers, and over 70KG of LEGO! This was an R&D project that got installed on 5 LEGO Discovery Center sites across the world. The table was brought to life with projection-mapped scenes and animals. Users could interact with the table and receive audio/visual feedback."
+overview: "With the creative studio seeper, we wrote the Unity software for five projection-mapped LEGO play tables now installed in LEGO Discovery Centres around the world: depth cameras track children's hands, so touching the real LEGO scene sets off animations and sound projected onto it."
 
-technologies: ["Audio FX", "Projection Mapping", "Motion Sensor", "Lego", "3D Mapping"]
+technologies: ["Unity", "Projection Mapping", "Depth Sensors", "Hand Tracking", "Audio FX", "3D Mapping"]
 
 client:
-  name: "LEGO Discovery Center"
+  name: "LEGO Discovery Centre"
   logo: "/images/projects/LegoDiscoveryCenter_Logo-300x300.webp"
 
 overview_video_id: "LUEJi22K6Co"
+key_facts:
+  - label: "Partner"
+    value: "seeper, creative technology studio"
+  - label: "Installed"
+    value: "5 tables at LEGO Discovery Centres worldwide"
+  - label: "Our role"
+    value: "Unity software, depth-camera hand tracking, projector calibration, sensor and operating-system R&D"
+  - label: "Hardware per table"
+    value: "PC, two projectors, depth camera, speakers, over 70 kg of LEGO"
+  - label: "Themes"
+    value: "Underwater, Dinosaur, Arctic"
 ---
 
-## Objectives
+![Top-down view of the dinosaur LEGO Playtable, with projection-mapped lava flowing down a LEGO volcano.](/images/projects/LegoPlaytable_Image_4.webp "Projected lava on the dinosaur table")
 
-We were approached by seeper to create the Unity software that would drive the LEGO Playtables and handle user interactions with the use of a depth camera. This R&D project was used to assess the capabilities of the Zed depth camera as an alternative to the Microsoft Kinect which was nearing end of life. These cameras were used for hand tracking to enable touch interactions on the table. The project was also used to assess using a Linux environment for the installation for increased stability over Windows.
+<div class="gallery gallery-2col">
 
-## The Result
+![The dinosaur LEGO Playtable modelled in Unity, with its volcano, island scenery and an on-table instruction screen.](/images/projects/LegoPlaytable_Image_2-768x373.webp "The table rebuilt in Unity")
 
-A total of 5 LEGO playtables were created and installed in various locations worldwide. The playtables consisted of 3 different themes; Underwater, Dinosaur and Arctic. The table itself housed most of the tech including the PC, with a raised box above the table that housed the projectors, speakers and depth camera. Kids could come to play on the tables creating LEGO models with the help of digital instructions that Seeper embedded into the table.
+![Entrance to a LEGO Discovery Centre with Chinese and English signage and a LEGO lion sculpture.](/images/projects/LegoPlaytable_Image_3-768x768.webp "One of the Discovery Centre sites")
 
-The projected visuals and sound from the Unity application, including touch interactions, projected animations and a timed volcanic eruption on the dinosaur table, helped draw attention and curiosity towards the table, increasing engagement.
+</div>
 
-![Entrance to a LEGOLAND Discovery Center with Chinese and English signage and a LEGO lion sculpture.](/images/projects/LegoPlaytable_Image_3-768x768.webp "LEGOLAND Discovery Center")
+<!-- writeup -->
 
-## R&D Findings
+## The brief
 
-The Zed camera proved to be useable as a depth camera for tracking, however the older Kinect one cameras proved to be the easier and more impressive tech, with a higher level of support for applications like Unity. Zed utilises a stereographic camera approach to calculate depth, whereas Kinect sensors use a projected matrix of IR dots. This proved to be more reliable and less prone to bad readings due to lighting conditions and projected content on the table.
+seeper asked us to write the software that would bring a physical LEGO table to life. Children build at the table with help from digital instructions; above them, a raised box holds the projectors, speakers and a depth camera. Our software had to turn the camera's view of children's hands into touch interactions, and play projected animations and sound that line up exactly with the LEGO underneath.
 
-At the time of development, Linux proved to be too troublesome to work with due to the support of Unity not being robust enough to develop the software to a high standard. Therefore, the decision was made to pivot to Windows for the development and installation. Reliability was still the focus and the software was thoroughly tested to ensure it would operate correctly all day once installed. This included making sure that the application was not too intensive on the CPU and GPU ensuring longevity.
+It was also an R&D project. The Microsoft Kinect, the usual depth camera for this kind of work, was nearing end of life, so seeper wanted to know whether the Zed stereo camera could replace it, and whether Linux would run the installation more reliably than Windows.
 
-![Top-down view of the dinosaur LEGO Playtable, with projection-mapped lava flowing down a LEGO volcano.](/images/projects/LegoPlaytable_Image_4.webp "Top down view")
+## What we built
 
-## The Backend
+- **A digital twin of each table in Unity.** We modelled the table accurately, then textured and animated it. Two cameras in the scene look down on the model; after calibration, each becomes the output of one of the two projectors, so the animation lands on the right bricks.
+- **Hand tracking.** The depth camera sees children's hands in 3D. We turned those positions into 2D points and mapped them back onto the 3D scene, so a touch on the real table triggers the right animation.
+- **Three themes:** Underwater, Dinosaur and Arctic. Projected animals and scenery react to touch, and on the Dinosaur table a timed volcanic eruption pours lava down the LEGO volcano to draw visitors over.
+- **All-day reliability.** The tables run unattended through opening hours, so we tested the software for long runs and kept CPU and GPU load low to protect the hardware.
 
-The Unity scene contained an accurate model of the LEGO playtable which could then be textured and animated bringing it to life. Two perspective cameras were used to view the table from above. This eventually turned into the output for the two projectors above the table, after calibrating them with the software. The tricky part came from taking the 3D view of the Zed camera and turning it into an interactive input. Hand positions of users in the real world were translated into 2D points which then needed to be mapped onto the 3D scene within Unity.
+## What the R&D found
 
-![The dinosaur LEGO Playtable modelled in Unity, with its volcano, island scenery and an on-table instruction screen.](/images/projects/LegoPlaytable_Image_2-768x373.webp "The Unity Scene")
+**Kinect beat Zed.** The Zed camera worked for tracking, but the Kinect was easier to use and better supported in Unity. The Zed works out depth from two cameras, like human eyes, so changing light and the bright projections on the table confused it. The Kinect projects its own pattern of infrared dots, and was far less affected.
+
+**Windows beat Linux.** At the time, Unity's Linux support wasn't robust enough to build the software to the standard needed, so we moved development and installation to Windows and kept the focus on reliability.
+
+Being able to tell a client which hardware to buy, and why, is part of the job when software and hardware have to work as one.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Engine | Unity |
+| Sensing | Depth cameras: Microsoft Kinect (chosen), Zed stereo camera (tested) |
+| Output | Two calibrated projectors per table, speakers |
+| Operating system | Windows (chosen), Linux (tested) |
+
+## Questions
+
+**What is a projection-mapped play table?**
+A physical table, here built from LEGO, with projectors above it that paint animation onto the exact shapes below. Add a depth camera and the projections react when people touch the table.
+
+**Did the tables reach real visitors?**
+Yes. Five tables were installed at LEGO Discovery Centres in several countries.
+
+**Can Unusual Technologies build installations that combine hardware and software?**
+Yes. We choose and test sensors, projectors and computers, write the real-time software, and calibrate it all on site. See also our [RAF Museum Debate Table](/projects/raf-museum/).

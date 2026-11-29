@@ -43,12 +43,13 @@ Planned, agreed and not built yet:
 6. Write-up: the Markdown body below `<!-- writeup -->`, in a narrower reading column.
 7. "Back to Projects" link.
 
-**Provisional rewritten format** (Douglas Kelly, 2026-11-26, pilots: co-cog, oceanx, mere-mortals; to be finalised with an artist)
+**Provisional rewritten format** (Douglas Kelly, 2026-11-26, pilots: co-cog, oceanx, mere-mortals; to be finalised with an artist). Also applied on 2026-11-28 to lego-playtables, raf-museum, co-play, breez-dental, the-tarot-experience, friendly-fox-adventures, tale-together and seaweeds-scrambled-spell.
 - `overview`: one sentence, answer first: who it was for, what we built, the result.
 - `key_facts`: 4–5 label/value pairs, e.g. Partners, Who it's for, Our role, Platform, Timeline, Data shown. Not Client, which the page already shows.
 - Visuals: images grouped into titled carousels or two-column galleries; captions only where they add meaning.
 - Write-up sections, each about 80–180 words: The challenge (or The brief), What we built, one or two sections on what made it distinctive, How we worked, Learning a new field (where the client's industry was new to us), Technology (a table), Questions (2–3 short Q&As).
 - Points to bring out where true, for future sales (Douglas Kelly, 2026-11-26): co-development with researchers, end users and professionals; in-person work with vulnerable people (the team holds DBS checks); accessibility across cultural norms, mental and physical ability, and non-digital natives.
+- Shared messages every case study carries where the facts allow (Douglas Kelly, 2026-11-28): strong for search and AI; UT as design specialists who learn complex fields in science, technology, medicine, engineering and industry; skilled in UX/UI, visualisation, gamification and pedagogy, including sensitive health apps and data; a highly specialised expert team; a personal touch that goes beyond the build (marketing, analytics, interviewing end users and client teams). Each page stresses what fits its project, e.g. end-user work and regulation for health. Shown through facts, not adjectives like "elite". Where a page can't show one, it is flagged to Douglas rather than claimed.
 - Every claim comes from the page, Cortex or the images; anything unconfirmed is left out.
 
 **Status**

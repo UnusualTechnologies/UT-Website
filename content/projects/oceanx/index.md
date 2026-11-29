@@ -11,7 +11,7 @@ prominence: 95
 featured_image: "/images/projects/oceanx.webp"
 banner_image: "/images/projects/banners/oceanx.webp"
 
-overview: "For OceanX, we built a real-time 3D replay of a deep-sea ROV dive in Unity, turning sonar maps, dive tracks, water readings and species detections from OceanX missions into an environment scientists can explore."
+overview: "For OceanX, the ocean exploration non-profit, we built a real-time 3D replay of a deep-sea ROV dive in Unity, turning sonar maps, dive tracks, water readings and species detections from OceanX missions into an environment scientists can explore."
 
 technologies: ["Digital Twin", "GIS data", "VFX"]
 
@@ -68,11 +68,19 @@ A real-time 3D replay of an ROV dive, built in Unity:
 
 The species identifications come from an AI that analyses the ROV's footage after each dive. The AI belongs to OceanX, and we are building it for them. The replay also shows the model's own statistics, for example 86% species-identification accuracy, chosen from about 100,000 possible species, so viewers can judge how far to trust each detection.
 
+## Making it look like the deep sea
+
+Accuracy alone doesn't hold an audience. We built custom underwater lighting and visual effects so the replay looks and feels like a real dive, while every position, depth and reading on screen still comes from OceanX's data. That combination lets the same tool serve scientists studying a dive and members of the public seeing the deep ocean for the first time.
+
 ## How we built it
 
-We exchanged data with OceanX throughout the project to keep the replay accurate. First we processed the dive path and the sonar data to map the terrain. Then we modelled the ROV from its blueprints, and finally we linked the dive's measurements and species detections to the ROV's position over time, so the data plays back in sequence as the ROV moves.
+We worked closely with OceanX's team and exchanged data with them throughout the project to keep the replay accurate. First we processed the dive path and the sonar data to map the terrain. Then we modelled the ROV from its blueprints, and finally we linked the dive's measurements and species detections to the ROV's position over time, so the data plays back in sequence as the ROV moves.
 
 The work continued as the [OceanX Digital Twin](/projects/oceanx-digital-twin/), which extends the replay to a full interactive globe of OceanX's missions.
+
+## Learning a new field
+
+Ocean science was new to us. To build the replay we learned how sonar bathymetry is captured and processed, how an ROV and its instruments work, and how water readings and species detections are recorded during a dive, from the people at OceanX who collect them. Learning a complex field from its experts, quickly, is how we work in science, health and industry.
 
 ## Technology
 

@@ -1,5 +1,5 @@
 ---
-title: "RAF Debate Table"
+title: "RAF Museum Debate Table"
 type: "projects"
 status: live
 project_type: "Client"
@@ -12,15 +12,27 @@ prominence: 90
 featured_image: "/images/projects/raf-museum.webp"
 banner_image: "/images/projects/banners/raf-museum.webp"
 
-overview: "An interactive debate table made using multiple projectors, 8 touch table foils, Multiple PCs and a Data Server. The table allows for engaging interactive debates for school classes to learn about the pros and cons of different topics in an engaging way."
+overview: "The RAF Museum's interactive Debate Table, a large octagonal touchscreen run by nine projectors and eight touch foils, had lagged and crashed since it was installed in 2018; we found the fault deep in a third-party touch library, rewrote it, and made it a reliable exhibit again."
 
-technologies: ["Unity", "Projection Mapping", "Touch Table", "Multi-Screen", "CMS"]
+technologies: ["Unity", "Multi-touch", "Projection Mapping", "Multi-Screen", "Concurrency", "AV hardware"]
 
 client:
   name: "RAF Museum"
   logo: "/images/projects/Royal_Air_Force_Museum_logo-300x300.webp"
 
 overview_video_id: "BPdT9jE_Ssg"
+
+key_facts:
+  - label: "Venue"
+    value: "Royal Air Force Museum"
+  - label: "Hardware"
+    value: "Octagonal table, 9 projectors, 8 USB touch foils, 2 PCs"
+  - label: "Our role"
+    value: "Diagnosis, rewrite of the touch library, stress testing, hardware advice, on-site AV server replacement"
+  - label: "Load"
+    value: "Over 120 simultaneous touches across 8 displays"
+  - label: "Working together"
+    value: "Several jobs, mid 2024 to March 2026"
 
 testimonial:
   quote: "They just know their stuff and I was really impressed. We will definitely work with Unusual Technologies again."
@@ -41,40 +53,57 @@ testimonial:
 ---
 
 {{% carousel %}}
-![The RAF Museum's octagonal debate table mid-debate, with a 04:20 countdown, argument cards and Send to Speaker buttons.](/images/projects/RAF_Table-1-768x361.webp "Interactive view")
-![The ceiling-mounted rig of nine projectors above the RAF Museum debate table.](/images/projects/RAF_Projectors-768x576.webp "Projector setup")
-![The debate table showing an 89% vote result for Debate 2, on whether robots making battlefield decisions would cost more lives.](/images/projects/RAF_Table-2-768x446.webp "Voting results")
+![The RAF Museum's octagonal debate table mid-debate, with a 04:20 countdown, argument cards and Send to Speaker buttons.](/images/projects/RAF_Table-1-768x361.webp "A debate in progress")
+![The ceiling-mounted rig of nine projectors above the RAF Museum debate table.](/images/projects/RAF_Projectors-768x576.webp "The nine-projector rig")
+![The debate table showing an 89% vote result for Debate 2, on whether robots making battlefield decisions would cost more lives.](/images/projects/RAF_Table-2-768x446.webp "Live voting results")
 {{% /carousel %}}
 
-## Project Demo
+## The table in use
 
 {{< youtube zNL6NsXiEAQ >}}
 
-## Write-Up & Learnings
+<!-- writeup -->
 
-### The Unseen Challenge of Taming the Touchscreen
+## The challenge
 
-When visitors interact with the Royal Air Force Museum's large-scale interactive table, they experience a seamless and responsive display. What they don't see is the significant technical battle fought and won to make that experience possible. The project, which aimed to support over 120 simultaneous touch inputs across eight separate displays, pushed standard technology to its breaking point, forcing a deep and complex re-engineering of its core software.
+The Debate Table is a gallery exhibit where school groups and visitors argue both sides of a question, such as whether robots making battlefield decisions would cost or save lives. Players gather around the octagonal table, pick argument cards, send them to the speaker, and vote, against a countdown. It runs on nine projectors, eight USB touch foils and two PCs, with a Unity game built by another developer. The exhibit is supported by Northrop Grumman.
 
-### The Breaking Point
+From its installation in 2018 the table slowed down, juddered and crashed. The original developers tried and couldn't fix it, then moved on to other work. The museum's Digital Interpretation Manager found a budget and brought us in to pick up someone else's code and make it work.
 
-The initial plan was straightforward: use the popular Unity engine combined with the open-source TouchScript library, a standard choice for multi-touch applications. However, under the immense load of this project, the system buckled. The baseline technology, while capable of handling multi-touch inputs, was not designed for the unprecedented scale and intensity of the RAF installation. The system suffered from progressive performance degradation, lag, and eventual crashing, rendering it completely non-viable for a public exhibit. The team was faced with a critical failure and a significant technological unknown.
+## Finding the fault
 
-### Diagnosing the Ghost in the Machine
+The table was built for over 120 simultaneous touches across eight displays, far more than most touch software is ever asked to handle. The cause could have been almost anything: a memory leak in the game code, the hardware, identical touch devices sending clashing IDs, or a flaw in TouchScript, the open-source touch library underneath.
 
-The primary challenge was identifying the root cause of the instability. A competent professional could not easily deduce the problem. The team faced several technological uncertainties:
+We rebuilt the eight-display setup as a virtual test rig and wrote scripts that fired touches at it for days at a time. Then we tested each idea in turn. Fixing memory leaks and ID clashes helped, but the crashes continued, which pointed at the library itself.
 
-- Was it a memory leak in their custom code?
-- Were the hardware limitations the issue?
-- Could input ID collisions between the identical touch devices be causing the chaos?
-- Or was there a more fundamental, undocumented flaw within the third-party TouchScript library itself?
+## The fix
 
-To solve this, a systematic investigation began. The team created a virtual test environment to replicate the 8-display setup and developed custom scripts for automated, multi-day stress tests, simulating high-frequency touch inputs. Through meticulous logging and debugging, they systematically tested and eliminated each hypothesis. The fixes for memory leaks and ID collisions helped, but the core instability remained. This painstaking process of elimination proved the problem lay deep within the library's core architecture.
+TouchScript turned out not to be thread-safe. Under heavy load from several devices at once, two parts of the code could change the same data at the same moment, corrupting it until the game fell over. Nothing in the library's documentation covered this.
 
-### Rewriting the Rules
+We went through the library's source, found the unsafe sections and rewrote them with locking and other concurrency controls, without breaking the features the game relied on. Back on the test rig, days of simulated play produced no slowdowns and no crashes: the instability was gone.
 
-The investigation revealed that the third-party library was not thread-safe. Under the high load from multiple devices, race conditions were causing data corruption and leading to system failure. The solution was as daring as it was difficult: re-engineer the foundational code of the library itself.
+## Beyond the code
 
-This was a venture into the unknown. The specific race conditions were undocumented, and there was a significant risk that modifying the core code could break its essential functionality entirely. The team performed a deep-dive analysis of the TouchScript source code, identified the non-thread-safe sections, and meticulously re-engineered them. They implemented locking mechanisms and other concurrency controls to manage the chaotic flow of data.
+Fixing the software was the priority, but the museum also had a list of improvements it wanted. We were open about what the budget could cover, advised on the hardware and the wider system, and planned the work around access to the gallery.
 
-This new, thread-safe version of the library was then deployed back into the rigorous stress-testing environment. After days of relentless simulated use, the results were clear: the instability was gone. The team had successfully created a new, robust software architecture capable of reliably processing a massive volume of concurrent touch inputs in real-time—a significant advancement over the baseline technology. They had solved a complex, high-load software challenge where others had hit the limit, delivering the seamless experience museum visitors enjoy today.
+The museum has kept coming back. In a later job we replaced a failing AV server on site: we moved the existing graphics card into the new machine, reused the power, AV and network cabling, and returned the old chassis to the museum rather than scrapping it. The visit followed a written risk assessment and method statement.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Game | Unity |
+| Touch input | TouchScript, rewritten by us to be thread-safe |
+| Hardware | 9 projectors, 8 USB touch foils, 2 PCs |
+| Testing | Virtual eight-display rig, multi-day automated stress tests |
+
+## Questions
+
+**Can you fix interactive exhibits that someone else built?**
+Yes. The RAF Museum's Debate Table had defeated its original developers for years. We read their code, found the real cause and fixed it.
+
+**What was actually wrong with the table?**
+A thread-safety flaw in the open-source TouchScript library. With over 120 touches arriving from eight devices, its data became corrupted and the game crashed.
+
+**Do you work with museum hardware on site?**
+Yes. We advise on hardware, replace failing machines and reuse what is already installed where we can, under a written risk assessment.

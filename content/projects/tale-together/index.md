@@ -12,51 +12,88 @@ prominence: 35
 featured_image: "/images/projects/tale-together.webp"
 banner_image: "/images/projects/banners/tale-together.webp"
 
-overview: "University of Surrey tasked us with developing a platform to bridge the generational gap between children and elderly individuals in retirement homes. We created an online platform that encourages players from both groups to interact and play together."
+overview: "For the University of Surrey, we built Tale Together, an online platform that brings children and older people in retirement homes together over video chat to invent a story out loud, which AI then turns into an illustrated storybook they keep, to ease loneliness and build friendships across generations."
 
-technologies: ["Research", "AI", "Image Generation", "Speech To Text", "Video Call", "Unity", "PHP"]
+technologies: ["Research", "Video Call", "Speech To Text", "AI", "Image Generation", "Unity", "PHP"]
 
 client:
   name: "University of Surrey"
 
 overview_video_id: "BrPFQKEeSKM"
+
+key_facts:
+  - label: "Who it's for"
+    value: "Children, and older people living in retirement homes"
+  - label: "Our role"
+    value: "Game and learning design, accessible UX, video calling, speech-to-text and AI integration"
+  - label: "First game"
+    value: "FlashStory Crafter: take turns telling a story, 60 seconds each"
+  - label: "Result for players"
+    value: "An AI-illustrated storybook, downloadable as a PDF"
+  - label: "Platform"
+    value: "Web (Unity), PHP back end"
 ---
 
-## The Objective
+![Tale Together process in four icons: two players talk, their speech is transcribed, AI processes it, and a storybook is produced.](/images/projects/process-diagram-1-1024x224.webp "From conversation to storybook")
 
-Many children have limited interaction with seniors outside their immediate family, and similarly, many elderly individuals in retirement homes have few opportunities to engage with younger generations.
-
-To address this, our platform has communication and collaboration at its core. In addition to featuring video and audio chat, it includes a game centered around these principles, and is designed with a focus of adding more games in the future.
-
-For the first game, we wanted to have the players work together to create and tell a unique story. Their story would then be processed by AI, which would be tasked with formatting it and generating book cover art.
-
-![Tale Together process in four icons: two players talk, their speech is transcribed, AI processes it, and a storybook is produced.](/images/projects/process-diagram-1-1024x224.webp)
-
-## Interface Design
-
-We aimed at creating a colourful and simple interface, ensuring it was intuitive with high accessibility for users of all ages. This design prioritises ease of use, allowing both children and seniors to navigate the platform effortlessly. The interface is divided between the two core components: video chat & games, each one taking half of the screen.
-
-![Tale Together wireframe flow from player introductions and game selection to the storytelling game, with video chat above the game.](/images/projects/wireframe-1024x177.webp)
-
-## Gameplay
-
-The game begins by providing initial prompts (such as a setting and time period) but ultimately leaves the storytelling in the hands of the players, to encourage creativity and teamwork as they craft a unique story together.
-
-Once ready, players take turns contributing to the story. As they narrate, the game uses speech-to-text to generate a real-time transcription.
-
-At the end of the game, this transcription is then processed by AI, which generates a custom book cover and formats the text into a polished story. The final result is displayed in-game and can also be downloaded as a PDF, serving as a keepsake of the shared storytelling experience.
-
-{{% carousel %}}
+{{% carousel title="Playing FlashStory Crafter" %}}
 ![Tale Together game selection screen with two players on video chat and the FlashStory Crafter game explained in four steps.](/images/projects/menu-1-1024x640.webp)
 ![Tale Together storytelling turn with countdown timers, telling the waiting player their turn comes when the hourglass is passed.](/images/projects/client-turn-1024x640.webp)
 ![Tale Together 'Time's up!' screen prompting the two players to give their finished story a title.](/images/projects/time-up-1024x640.webp)
 {{% /carousel %}}
 
-## Example Stories
-
-{{% carousel %}}
+{{% carousel title="Stories players made" %}}
 ![Jurassic Cheese Festival, an example Tale Together story with AI-generated cover art of dinosaurs at a cheese stall.](/images/projects/jurassic-cheese-festival-story.webp)
 ![Luna's Cosmic Adventure, an example Tale Together story with AI-generated art of a whale swimming through space beside a spaceship.](/images/projects/lunas-cosmic-adventure-story.webp)
 ![The Pigs & The Wolf, an example Tale Together story with AI-generated art of pigs and a wolf beside a forest cottage.](/images/projects/the-pigs-the-wolf-story.webp)
 ![Dr. Bear's Brilliant Invention, an example Tale Together story with AI-generated art of a bear scientist in a laboratory.](/images/projects/dr-bears-brilliant-invention-story.webp)
 {{% /carousel %}}
+
+![Tale Together wireframe flow from player introductions and game selection to the storytelling game, with video chat above the game.](/images/projects/wireframe-1024x177.webp "Wireframes: introductions, game choice, storytelling")
+
+<!-- writeup -->
+
+## The challenge
+
+Many children rarely spend time with older people outside their own family, and many people living in retirement homes have few chances to talk with younger generations. Loneliness is common on one side; on the other, children miss out on what older people can teach them.
+
+The University of Surrey asked us to build a way for the two groups to meet and play together online. It had to be easy for a young child and for an older person who may never have used a video call.
+
+## What we built
+
+Tale Together is a web platform with two halves on one screen: a video and audio call, so players can see and hear each other, and a game they play together. The first game is FlashStory Crafter, and the platform is designed so more games can be added.
+
+1. The game offers a starting point, such as a setting and a time period. The story itself is up to the players.
+2. Players take turns to tell the next part out loud, 60 seconds each, passing a virtual hourglass between them.
+3. Speech-to-text writes down what they say as they speak.
+4. When time is up, the players give their story a title.
+5. AI tidies the transcript into a finished story and creates a cover illustration. The book appears in the game and downloads as a PDF to keep.
+
+## Designed for both generations
+
+Neither group should feel the game was made for the other. The interface is colourful and simple, and the storytelling is all spoken, so nobody has to type or read long text. The turn timer and hourglass make it clear whose go it is and give each player an equal share, so a quieter player always gets space and an older player can encourage and guide without taking over.
+
+## Learning through storytelling
+
+Telling a story with someone else is a lesson in itself: listening, building on another person's idea, finding words under gentle time pressure. For children it practises speaking and imagination with an adult who has time to listen. For older people it is a chance to share what they know and be valued for it. The finished storybook gives both players something to show for it, and a reason to meet again.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Platform | Unity for the web, PHP back end |
+| Communication | Video and audio calling |
+| Storytelling | Real-time speech-to-text |
+| AI | Story formatting and cover illustration generation |
+| Output | Downloadable PDF storybook |
+
+## Questions
+
+**What is Tale Together?**
+An online platform where a child and an older person meet over video chat and make up a story together, which AI turns into an illustrated book.
+
+**Do players need to type or read much?**
+No. The story is told out loud, and speech-to-text and AI do the writing.
+
+**Can Unusual Technologies build accessible platforms for research projects?**
+Yes. We have built tools with university researchers for children, older people and people living with dementia. See also [Co-Cog](/projects/co-cog/) and [Co-Play](/projects/co-play/).

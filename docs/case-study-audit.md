@@ -17,11 +17,11 @@ The goal for each case study is **a video, a video description or transcript, an
 | bosco-dental-studio | Yes | Video only, no written quote | The owners' quote on the Breez page is about this tool |
 | botsworth | No | No | In-house |
 | bowling-vfx | No (4 raw videos) | No | Draft |
-| breez-dental | Yes | Yes, but it's about Bosco's reception tool | Testimonial video is the same as Bosco's |
+| breez-dental | Yes | Yes, but it's about Bosco's reception tool | Pull quote changed to a general one on 2026-11-28; the page now says the video is about the reception tool |
 | characters-animation | No YouTube (6 self-hosted loops) | No | Showcase |
 | client-portal | No | No | |
 | co-cog | Yes, plus a testimonial video | Yes (Nyangi Gityamwi, University of Surrey) | |
-| co-play | Yes | No | **No body text at all** |
+| co-play | Yes | No | Body text written 2026-11-28 |
 | dreamers-tower | Yes | No | Game jam |
 | escg-beacons | Yes | No | Unlisted |
 | f-effect | Yes | No | Says it "was received excellently" but quotes no one |

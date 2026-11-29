@@ -11,9 +11,9 @@ prominence: 70
 featured_image: "/images/projects/breez-dental.png"
 banner_image: "/images/projects/banners/breez-dental.webp"
 
-overview: "Bosco Dental Studio, an innovator in dental practice solutions, hired us to develop an AI-powered note-taking service. The objective was to significantly reduce the time dentists spend on admin tasks, allowing for a greater focus on patient care."
+overview: "For Bosco Dental Studio, a dental practice in Scotland, we designed and built Breez, a subscription service that listens to dental appointments through a dual-microphone set-up and writes the clinical notes with AI, so dentists spend less time on admin; it handles sensitive patient data to GDPR, HIPAA and GDC requirements."
 
-technologies: ["AI", "Speech to text", "Native", ".Net", "PHP"]
+technologies: ["AI", "Speech to text", "Audio processing", "Native", ".NET", "PHP", "Laravel"]
 
 client:
   name: "Bosco Dental Studio"
@@ -21,8 +21,20 @@ client:
 
 overview_video_id: "9dfGM5TgH0g"
 
+key_facts:
+  - label: "Product"
+    value: "Breez, AI clinical note-taking for dentists, sold by subscription"
+  - label: "Our role"
+    value: "Product design, audio R&D, desktop app, back end, AI integration, clinic trials"
+  - label: "Tested with"
+    value: "3 dentists and about 50 patients, then a two-week field test"
+  - label: "Platform"
+    value: "Windows desktop app (EV-signed installer), cloud back end"
+  - label: "Data protection"
+    value: "GDPR, HIPAA and GDC requirements"
+
 testimonial:
-  quote: "After Unusual Technology implemented our software here, it helped us remove 20% of all the errors and streamline the whole process."
+  quote: "They were bouncing ideas back and forth, asking us for our opinion about design features as well as functionality of the product."
   full_text: |
     Hi, I'm Agnieszka. And this is Bernard. And we're both owners of Bosco Dental Studio, which is a dental practice here in Scotland.
 
@@ -35,39 +47,60 @@ testimonial:
   video_id: "KnDEyLdO9lk"
 ---
 
-{{% carousel %}}
-![Breez marketing copy for voice-powered dental notes, describing voice recognition built for dental terminology and a supplied microphone.](/images/projects/Screenshot-2025-05-28-143229.png "Breez is a subscription-based SaaS")
-![Breez desktop app processing an exam across three appointment tabs, beside a support chat about fixing a misheard dental term.](/images/projects/Screenshot-2025-11-12-145319-768x793.png)
-![Breez admin view of AI-generated clinical notes from a ChatGPT prompt, with complaint, dental findings and treatment plan.](/images/projects/Screenshot-2025-11-12-152814-768x546.png "Dental notes and recordings are stored securely")
-![Breez desktop app showing structured exam notes, including BPE scores and recall interval, with Save & Copy and Redo buttons.](/images/projects/Screenshot-2025-11-12-145448-768x789.png)
+{{% carousel title="Breez in use" %}}
+![Breez desktop app processing an exam across three appointment tabs, beside a support chat about fixing a misheard dental term.](/images/projects/Screenshot-2025-11-12-145319-768x793.png "Three appointments processed side by side")
+![Breez desktop app showing structured exam notes, including BPE scores and recall interval, with Save & Copy and Redo buttons.](/images/projects/Screenshot-2025-11-12-145448-768x789.png "Structured notes, ready to copy into the patient record")
+![Breez admin view of AI-generated clinical notes from a ChatGPT prompt, with complaint, dental findings and treatment plan.](/images/projects/Screenshot-2025-11-12-152814-768x546.png "Prompt and model management")
+![Breez marketing copy for voice-powered dental notes, describing voice recognition built for dental terminology and a supplied microphone.](/images/projects/Screenshot-2025-05-28-143229.png "Breez is sold as a subscription, with the microphone supplied")
 {{% /carousel %}}
 
-## Secure & Compliant Medical Apps
+<!-- writeup -->
 
-Developing applications for healthcare requires more than technical skill. It demands a deep understanding of data security and regulatory compliance. Handling sensitive patient data is a core responsibility, and we architect our platforms with security as the first priority.
+## The challenge
 
-Our work on the Bosco Dental Studio AI platform is a prime example. We developed an innovative SaaS solution to automate clinical note-taking for dentists, processing highly sensitive patient information.
+Dentists spend a large part of each day writing clinical notes. Bosco Dental Studio wanted a tool that would write them during the appointment, so the dentist could look at the patient instead of the keyboard.
 
-The system was engineered for high-level security from the ground up, ensuring all patient notes and audio recordings are safely processed and stored. Our development process strictly adheres to all relevant data protection guidelines, including GDC and GDPR. We deliver the cross-platform application as a fully EV-signed and secure MSI installer, suitable for clinical environments.
+Off-the-shelf transcription couldn't do it. A dental surgery is noisy, with drills, suction and several people talking, and the notes need dental terms and a fixed clinical structure. The records are also among the most sensitive data there is.
 
-## Smart AI Integration
+## What we built
 
-The AI landscape is evolving rapidly. Relying on a single AI provider for a core business function is a significant risk, so we design our AI products to be future-proof with a modular, flexible architecture.
+- **A Windows desktop app** that records the appointment and shows the notes when it ends. Several appointments can be processed side by side, and the dentist can correct a misheard term, then save and copy the notes into the practice's records.
+- **A dual-microphone set-up** with our own audio processing, which separates the dentist's voice from the patient's.
+- **Structured clinical notes**, including the complaint, findings, BPE scores, recall interval, risk classification and treatment plan.
+- **A back end that can switch AI providers.** We benchmarked speech-to-text services (FalAI, AssemblyAI, Deepgram) and language models (OpenAI, Claude, Gemini) for speed, accuracy, cost and their rules on medical use. Breez can move to a better or cheaper model without being rebuilt.
+- **Admin tools** to manage prompts, track which model produced each note, and teach the system dental terms.
 
-The server architecture was specifically designed to readily integrate, evaluate, and switch between different AI transcription and NLP services. This multi-model strategy is essential for both performance and cost-effectiveness:
+## Built for patient data
 
-- We integrate and benchmark multiple speech-to-text services (FalAI, AssemblyAI, Deepgram) to find the optimal balance of speed, accuracy, and cost for a clinical environment.
-- We test and deploy various large language models for note generation (OpenAI, Claude, Gemini) while navigating use-case restrictions related to medical use.
+Every note and recording is processed and stored securely, and Breez was built to GDPR, HIPAA and GDC requirements. The desktop app ships as an EV-signed installer, so practice IT teams can trust where it came from.
 
-This approach ensures our clients can consistently leverage the best-performing and most cost-effective technologies without re-engineering the core product.
+## Proving it in real clinics
 
-## From Uncertainty to Innovation
+Two questions had no answer at the start. Could two microphones reliably tell a dentist from a patient in a working surgery? And could the audio be processed in real time without losing clinical accuracy?
 
-Many groundbreaking projects begin with significant technological uncertainties. The initial challenge here was clear: generic, off-the-shelf transcription tools were unsuitable for a noisy clinical setting with multiple speakers.
+We answered both with the people who would use Breez. A controlled trial with 3 dentists and about 50 patients showed the dual-microphone approach worked and gave a clear improvement. We then refined the real-time processing in the lab and took the best versions into a two-week field test in the practice. Breez went beyond the first version the client had planned, and the client funded further development.
 
-We identified two core uncertainties and resolved them systematically:
+## Working with the practice
 
-- It was uncertain if a dual-microphone system could reliably differentiate a dentist's voice from a patient's in a live clinic. We conducted a controlled trial with 3 practitioners and approximately 50 patients. By analysing this real-world data, we proved our dual-channel approach was viable and provided a significant improvement.
-- It was uncertain if we could process audio in real-time using a custom algorithm without losing clinical accuracy. We used an iterative development process, testing algorithm iterations in the lab before deploying the best options in a two-week field test.
+Bosco Dental Studio first hired us to build a [reception triage tool](/projects/bosco-dental-studio/), which the owners say removed 20% of errors at reception. Their video below is about that first project; Breez grew out of the same working relationship.
 
-This R&D process resolved fundamental uncertainties and created a secure, high-performance service that exceeded the initial MVP, leading to further client funding and platform expansion.
+## Technology
+
+| Part | Technology |
+|---|---|
+| Desktop app | .NET, Windows, EV-signed MSI installer |
+| Audio | Dual-microphone capture, custom speaker separation and real-time processing |
+| Back end | PHP (Laravel), multi-tenant web app |
+| Speech to text | FalAI, AssemblyAI, Deepgram |
+| Note writing | OpenAI, Claude, Gemini |
+
+## Questions
+
+**What does Breez do?**
+It records a dental appointment, separates the dentist's voice from the patient's, and writes structured clinical notes with AI.
+
+**How is patient data protected?**
+Notes and recordings are processed and stored securely, to GDPR, HIPAA and GDC requirements.
+
+**Can Unusual Technologies build health software that handles patient data?**
+Yes. We have built clinical tools for dental practices and the NHS, tested them with the clinicians and patients who use them, and designed them around data-protection rules. See also [Co-Cog](/projects/co-cog/).

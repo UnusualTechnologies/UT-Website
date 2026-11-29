@@ -13,15 +13,25 @@ prominence: 65
 featured_image: "/images/projects/tarot-vr.webp"
 banner_image: "/images/projects/banners/the-tarot-experience.webp"
 
-overview: "The Tarot Experience VR is an immersive story-telling experience for the Oculus Quest 2 and 3."
+overview: "For the start-up Astrolabe Immersive, we took The Tarot Experience VR, a reflective, relaxing tarot journey for Meta Quest, from a promising prototype to a polished release on Steam and the Meta Quest store, where it was runner-up for Best Lifestyle Experience in Meta's 2025 Horizon Start Developer Competition."
 
-technologies: ["VR publishing", "VFX", "True random", "360° Video"]
+technologies: ["Unity", "VR optimisation", "VFX", "Shaders", "Analytics", "VR publishing"]
 
 client:
   name: "Astrolabe Immersive"
   website: "https://www.the-tarot-experience-vr.com/"
 
 overview_video_id: "7uFcGGuciCQ"
+
+key_facts:
+  - label: "Platforms"
+    value: "Meta Quest 2 and 3, Steam"
+  - label: "Our role"
+    value: "Performance optimisation, visual effects, new features, analytics and feedback, store publishing"
+  - label: "Award"
+    value: "Runner-up, Best Lifestyle Experience, Meta Horizon Start Developer Competition 2025"
+  - label: "Also for this client"
+    value: "Store and social marketing, AI web tarot reading site"
 
 try_it:
   links:
@@ -54,31 +64,7 @@ testimonial:
   video_id: "aG8tGJbxQ6k"
 ---
 
-## The Results
-
-Early feedback has been positive with The Tarot Experience reaching the finals in the VR awards, and being the runner up in Best Lifestyle Experience in the Meta Horizon Start Developer Competition.
-
-![Meta Horizon Start Developer Competition 2025 award graphic naming The Tarot Experience VR runner-up for Best Lifestyle Experience.](/images/projects/Meta-Horizon-Start-Developer-Competition.png)
-
-## The Task
-
-Our client had designed and prototyped a VR project in Unity. The project showed great promise, but the client lacked the in-house capabilities to complete it to the level of polish that was desired. To solve this, we were brought in to debug, optimise, add functionality and ultimately publish the project on Steam and the Meta store.
-
-![Final scene of The Tarot Experience VR: concentric lotus-petal rings in red, purple and teal opening onto a starry sky.](/images/projects/STEAM-screenshot-5-768x432.jpg "The Final Scene")
-
-## The Optimisation
-
-The crux of our challenge stemmed from the constraints presented by the target hardware – successfully running a graphically intensive application on the Oculus Quest 2. This demanding procedure entailed code optimisation, decimation and streamlining of 3D models, leveraging strategies such as fixed-foveated rendering, among other sophisticated techniques.
-
-![Unity wireframe view of the standing-stone environment, used to reduce polygon counts for Quest 2 performance.](/images/projects/Screenshot-2023-06-30-122643-768x399.png "Wireframe of the Environment")
-
-## Publication
-
-Our objective involved not only the incorporation of fresh features but also the enhancement of existing mechanics. This encompassed a broad spectrum of aspects, ranging from infusing visually appealing elements such as particles and shaders to integrating pragmatic mechanics such as feedback forms and analytics. These comprehensive efforts were all directed towards prepping the application for its impending launch. Upon completion, we launched the app across two major platforms – Steam and the Meta Quest store.
-
-![In-game feedback form asking "How meaningful was the experience for you?" on a ten-point scale from not meaningful to very meaningful.](/images/projects/Screenshot-2023-06-30-123510-768x376.png "A question from the feedback form")
-
-{{% carousel %}}
+{{% carousel title="Inside the experience" %}}
 ![Rainbow path leading through a cosmic tunnel of rings towards the words "Know Thy Self" in The Tarot Experience VR.](/images/projects/Tarot_editor_2.png)
 ![Translucent green and blue diamond portal framing a spinning sun wheel above a hexagonal floor in a nebula sky.](/images/projects/Tarot_editor_7.png)
 ![Swirling tunnel of binary digits and light beams around a glowing orb with a "Push & Hold to Spin" prompt.](/images/projects/Tarot_editor_9.png)
@@ -86,3 +72,64 @@ Our objective involved not only the incorporation of fresh features but also the
 ![Golden winged caduceus rotating in front of a purple orb, wrapped by an iridescent ribbon, in The Tarot Experience VR.](/images/projects/Tarot_editor_45.png)
 ![Judgement tarot card in an ornate frame at the centre of a kaleidoscopic scene of statues, swirls and arches.](/images/projects/Tarot_editor_38.png)
 {{% /carousel %}}
+
+<div class="gallery gallery-2col">
+
+![Final scene of The Tarot Experience VR: concentric lotus-petal rings in red, purple and teal opening onto a starry sky.](/images/projects/STEAM-screenshot-5-768x432.jpg "The final scene")
+
+![Unity wireframe view of the standing-stone environment, used to reduce polygon counts for Quest 2 performance.](/images/projects/Screenshot-2023-06-30-122643-768x399.png "Cutting polygons to run on Quest 2")
+
+</div>
+
+<div class="gallery gallery-2col">
+
+![In-game feedback form asking "How meaningful was the experience for you?" on a ten-point scale from not meaningful to very meaningful.](/images/projects/Screenshot-2023-06-30-123510-768x376.png "In-headset feedback")
+
+![Meta Horizon Start Developer Competition 2025 award graphic naming The Tarot Experience VR runner-up for Best Lifestyle Experience.](/images/projects/Meta-Horizon-Start-Developer-Competition.png "Runner-up, Best Lifestyle Experience, 2025")
+
+</div>
+
+<!-- writeup -->
+
+## The brief
+
+The Tarot Experience VR is what its creators call a "second-person" experience. You don't play a character: you bring yourself. A tarot reading unfolds around you as a slow, dreamlike journey through standing stones, cosmic tunnels and glowing cards, built for reflection and calm rather than challenge.
+
+Astrolabe Immersive had spent a long time on creative development and user testing, and came to us with a well-developed alpha. It looked beautiful but was too heavy for a standalone headset, and the team didn't have the in-house skills to finish it to release quality and get it through the stores.
+
+## Making it run on Quest
+
+A relaxing experience falls apart if the frame rate drops, so performance came first. The Meta Quest 2 is a mobile chip strapped to your face, and the scenes were built for far more. We streamlined the code, cut polygon counts on the 3D models, and used techniques such as fixed foveated rendering, which spends the headset's power where the eye is looking and saves it at the edges, until the experience ran smoothly.
+
+## Adding to the visuals and the experience
+
+Once it ran well, we added to it. We built new particle effects and shaders, improved existing mechanics, and added an in-headset feedback form and analytics, so the team could learn how people felt. One question asks how meaningful the experience was, on a scale of 1 to 10.
+
+With the core work done, the project moved into a freer, creative phase. As Adam Malone, Astrolabe's director, put it, it was "a mixture of creative as well as functional work that we did together".
+
+## Launch, and beyond the launch
+
+We published the experience on the Meta Quest store, starting with App Lab, and on Steam. It reached the finals of the VR Awards and was runner-up for Best Lifestyle Experience in Meta's Horizon Start Developer Competition 2025.
+
+Our work didn't stop at the code. We then helped reposition the game's [store pages and social media](/projects/the-tarot-experience-vr-marketing/), and built an [AI tarot reading website](/projects/the-tarot-experience-web-reading/) to bring new players to it.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| Engine | Unity |
+| Headsets | Meta Quest 2 and 3; PC VR through Steam |
+| Performance | Code optimisation, mesh decimation, fixed foveated rendering |
+| Visuals | Custom particle effects and shaders |
+| Insight | In-headset feedback form, analytics |
+
+## Questions
+
+**What is The Tarot Experience VR?**
+A calm, reflective virtual-reality tarot reading for Meta Quest and Steam, made by Astrolabe Immersive.
+
+**What did Unusual Technologies do?**
+We optimised it to run on Quest, added visual effects, features, feedback and analytics, published it on both stores, and then helped market it.
+
+**Can you help finish and launch a VR project someone else started?**
+Yes. We pick up existing Unity projects, make them run well on standalone headsets, and take them through Steam and Meta Quest store submission.

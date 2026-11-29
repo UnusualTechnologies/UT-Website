@@ -16,7 +16,7 @@ prominence: 55
 featured_image: "/images/projects/friendly-fox.webp"
 banner_image: "/images/projects/banners/friendly-fox-adventures.webp"
 
-overview: "Friendly Fox Adventures is an outdoor experience that augments green spaces with inspiring characters, stories and objectives to encourage exploration and learning."
+overview: "For Friendly Fox Design, we turned their outdoor nature trails into Friendly Fox Adventures, an augmented-reality game for iOS and Android in which woodland characters on real trail signs set children tasks that get them looking, listening and learning about nature, collecting potion ingredients to defeat a wizard."
 
 try_it:
   links:
@@ -25,9 +25,24 @@ try_it:
     - label: "Get it on Apple"
       url: "https://apps.apple.com/gb/app/friendly-fox-adventures/id6456941528"
 
-technologies: ["Outdoors", "Unity", "AR", "Education", "iOS", "Android"]
+technologies: ["Unity", "AR", "iOS", "Android", "Education", "Outdoors"]
+
+client:
+  name: "Friendly Fox Design"
 
 overview_video_id: "kAzVaMOD4H8"
+
+key_facts:
+  - label: "Who it's for"
+    value: "Children and families on outdoor nature trails"
+  - label: "Our role"
+    value: "Game and learning design, UX, art direction, AR development, app store publishing"
+  - label: "Platforms"
+    value: "iOS and Android (Unity)"
+  - label: "On the trail"
+    value: "13 AR markers on trail signs, 8 potion ingredients to collect"
+  - label: "Credited on the trail signs"
+    value: "Develop Outdoors, Sussex Community Foundation, Telscombe Town Council"
 
 testimonial:
   quote: "They've got experience... they've got the same kind of values... I can tell that they're really interested in our project."
@@ -47,69 +62,87 @@ testimonial:
   video_id: "LSNciyz7gjE"
 ---
 
-## Objective
+<div class="gallery gallery-2col">
 
-We aimed to make an app targeted at kids that encourages outdoor play. The design challenge was getting kids away from the screen with the help of a screen. We aimed to use the familiarity of an app to get them outside and setup games that they would play in the real world. Additionally, we utilised AI to further ease them away from the screen and into appreciating what is around them.
+![Phone held up to a beech tree in the woods, with the cartoon Friendly Fox appearing on the trunk in augmented reality.](/images/projects/fox-on-tree-2-768x1152.png "The fox appears on the trail")
 
+![Wild Adventures interactive trail sign for the red fox, with a QR code to download the app and facts about the fox's home and food.](/images/projects/PXL_20250821_092938219-769x1024.jpg "A trail sign with fox facts and a QR code to get the app")
+
+</div>
+
+{{% carousel title="The game" %}}
 ![Friendly Fox Adventures on a phone, asking the player to drag ingredients such as an acorn and blackberries into a potion cauldron.](/images/projects/main-flip.png)
-
-## How It Plays
-
-AR action is triggered by a series of markers in the real world, forming an interactive trail that provides an exciting alternative to typical outdoor play.
-
-Players need to complete a series of tasks that immerse them in nature, learning about what they find and becoming more aware of the need to look after the environment on the way.
-
-![Phone held up to a beech tree in the woods, with the cartoon Friendly Fox appearing on the trunk in augmented reality.](/images/projects/fox-on-tree-2-768x1152.png)
-
-## Design
-
-When designing the app we kept in mind that we were targeting children. Therefore, we focussed on both keeping it educational and interactive, we also explored environmental factors. We made sure to have lots of colour and interactive objectives for the kids to work through. We gave everything a 'cartoony' and playful appearance to keep kids engaged and keen to try out more trails in the future.
-
-{{% carousel %}}
 ![Friendly Fox Adventures title screen with Start Game, Photo Album and Credits buttons and the fox standing on a woodland path.](/images/projects/Screenshot_20230707-102503_FriendlyFoxAdventures-e1688728950239.jpg)
 ![In-app camera screen telling players to find and scan the fox, with the eight potion ingredients shown along the top.](/images/projects/Screenshot_20230524-131716_FriendlyFoxAdventureswith-background-e1688728974285.png)
+{{% /carousel %}}
+
+{{% carousel title="Design: wireframes and art style" %}}
 ![UI wireframes for the app's home screen, AR video player, camera and photo album, plus pop-ups for continuing a game and missing potion items.](/images/projects/out-1024x823.webp)
 ![Mood board of eight numbered cartoon woodland backgrounds used to explore the art style for Friendly Fox Adventures.](/images/projects/FriendlyFoxAdventures_ConceptArt_v2-724x1024.webp)
 {{% /carousel %}}
 
-## Friendly Fox Adventures Objectives
-
-Friendly Fox Adventures weaves imaginative tales into our most treasured outdoor spaces, making the wilderness both a classroom and a playground. At the heart of this unique venture is the belief that learning and exploration should be interactive, enjoyable, and interwoven with the natural world around us.
-
-Through a series of creatively constructed quests, we have created an experience composed of multiple different objectives that seamlessly connect to each other in any order while remaining modular for future expansion.
-
-Current Objective types:
-
-- Scan animals
-- Watch videos
-- Take pictures
-- Timer
-- Text-based
-- Listening
-- Helping the environment
-
-{{% carousel %}}
-![AR trail marker showing the smiling cartoon fox character inside a blue geometric frame.](/images/projects/Fox_Marker-scaled-1-1024x1024.webp "Fox Marker")
-![AR trail marker showing a red hawk character wearing aviator goggles, inside a blue geometric frame.](/images/projects/Hawk_Marker-scaled-1-1024x1024.webp "Hawk Marker")
-![AR trail marker showing a squirrel character wearing an acorn-cup hat, inside a blue geometric frame.](/images/projects/Squirrel_Marker-scaled-1-1024x1024.webp "Squirrel Marker")
-![AR trail marker showing a hedgehog character with a pirate eye patch, inside a blue geometric frame.](/images/projects/Hedgehog_Marker-scaled-1-1024x1024.webp "Hedgehog Marker")
-![AR trail marker showing a waving mouse character in a pink tutu, inside a blue geometric frame.](/images/projects/Mouse_Marker-scaled-1-1024x1024.webp "Mouse Marker")
-![AR trail marker showing a badger character in a brown hat, waving, inside a blue geometric frame.](/images/projects/Badger_Marker-scaled-1-1024x1024.webp "Badger Marker")
-![AR trail marker showing a spotted deer character with antlers, inside a blue geometric frame.](/images/projects/Deer_Marker-scaled-1-1024x1024.webp "Deer Marker")
-![AR trail marker showing a magpie character in orange glasses and a gold chain, inside a blue geometric frame.](/images/projects/Magpie_Marker-scaled-1.webp "Magpie Marker")
-![AR trail marker showing a snail character with a blue spiral shell, inside a blue geometric frame.](/images/projects/Snail_Marker-1024x1024.webp "Snail Marker")
-![AR trail marker showing a robin character holding a megaphone, inside a blue geometric frame.](/images/projects/Robin_Marker-1024x1024.webp "Robin Marker")
-![AR trail marker showing a smiling green snake character, inside a blue geometric frame.](/images/projects/Snake_Marker-scaled-1-1024x1024.webp "Snake Marker")
-![AR trail marker showing the green potion cauldron over a campfire, where players combine the ingredients they collect.](/images/projects/Cauldron_Marker-scaled-1-1024x1024.webp "Cauldron Marker")
-![AR trail marker showing the villainous wizard in a red cape and purple suit, whom players must defeat.](/images/projects/Wizard_Marker-scaled-1-1024x1024.webp "Wizard Marker")
+{{% carousel title="The trail characters" %}}
+![AR trail marker showing the smiling cartoon fox character inside a blue geometric frame.](/images/projects/Fox_Marker-scaled-1-1024x1024.webp "Fox")
+![AR trail marker showing a red hawk character wearing aviator goggles, inside a blue geometric frame.](/images/projects/Hawk_Marker-scaled-1-1024x1024.webp "Hawk")
+![AR trail marker showing a squirrel character wearing an acorn-cup hat, inside a blue geometric frame.](/images/projects/Squirrel_Marker-scaled-1-1024x1024.webp "Squirrel")
+![AR trail marker showing a hedgehog character with a pirate eye patch, inside a blue geometric frame.](/images/projects/Hedgehog_Marker-scaled-1-1024x1024.webp "Hedgehog")
+![AR trail marker showing a waving mouse character in a pink tutu, inside a blue geometric frame.](/images/projects/Mouse_Marker-scaled-1-1024x1024.webp "Mouse")
+![AR trail marker showing a badger character in a brown hat, waving, inside a blue geometric frame.](/images/projects/Badger_Marker-scaled-1-1024x1024.webp "Badger")
+![AR trail marker showing a spotted deer character with antlers, inside a blue geometric frame.](/images/projects/Deer_Marker-scaled-1-1024x1024.webp "Deer")
+![AR trail marker showing a magpie character in orange glasses and a gold chain, inside a blue geometric frame.](/images/projects/Magpie_Marker-scaled-1.webp "Magpie")
+![AR trail marker showing a snail character with a blue spiral shell, inside a blue geometric frame.](/images/projects/Snail_Marker-1024x1024.webp "Snail")
+![AR trail marker showing a robin character holding a megaphone, inside a blue geometric frame.](/images/projects/Robin_Marker-1024x1024.webp "Robin")
+![AR trail marker showing a smiling green snake character, inside a blue geometric frame.](/images/projects/Snake_Marker-scaled-1-1024x1024.webp "Snake")
+![AR trail marker showing the green potion cauldron over a campfire, where players combine the ingredients they collect.](/images/projects/Cauldron_Marker-scaled-1-1024x1024.webp "Cauldron")
+![AR trail marker showing the villainous wizard in a red cape and purple suit, whom players must defeat.](/images/projects/Wizard_Marker-scaled-1-1024x1024.webp "Wizard")
 {{% /carousel %}}
 
-## Expandability
+<!-- writeup -->
 
-We have joined up with a number of different nature trail organisations and private farmers to create unique individual apps for various locations with their own set of unique animals and quest objectives using our quest system.
+## The challenge
 
-![Wild Adventures interactive trail sign for the red fox, with a QR code to download the app and facts about the fox's home and food.](/images/projects/PXL_20250821_092938219-769x1024.jpg)
+Friendly Fox Design creates interactive nature trails. Their trail signs already used augmented reality, but through a third-party app that did nothing except play a video. They wanted a real game: characters who give children things to do out in the wild, so the trail becomes an adventure.
 
-## Our Take
+The design problem was a paradox: getting children away from screens with the help of a screen. The phone had to be the reason to go outside, then get out of the way.
 
-The creation of Friendly Fox Adventures has opened us up to the possibilities of how technology, education, and the environment can all be combined to make an enjoyable and playful experience for people of all ages. It provides significant benefits by encouraging them to go out on nature trails and help the environment more.
+## What we built
+
+Children scan the animal characters on the trail signs. Each one appears in augmented reality and sets a task that sends the child back into the real woods. Completing tasks earns potion ingredients, such as an acorn or blackberries. With all eight, the cauldron brews a potion strong enough to defeat the wizard.
+
+The tasks are built from reusable types, which connect in any order:
+
+- scan an animal
+- watch a short video
+- take a photo
+- beat a timer
+- read and answer
+- listen
+- do something to help the environment
+
+## Learning outdoors
+
+Each task is a small lesson that happens away from the screen. Children look for real things, listen, photograph what they find and learn about the animals that live there, such as where the fox makes its home and what it eats. The tasks that ask children to help the environment turn what they learn into action. The art is bright and cartoonish, so the game feels like play rather than a lesson, and keeps children keen to try the next trail.
+
+## Built to grow
+
+Because tasks are modular, a new trail is mostly new characters and content rather than new code. Using the same quest system, we have gone on to make location-specific apps for other nature trail organisations and private farms, each with its own animals and quests. The app is published on Google Play and the App Store.
+
+## Technology
+
+| Part | Technology |
+|---|---|
+| App | Unity, for iOS and Android |
+| AR | Image tracking of illustrated trail markers |
+| Game design | Modular quest system of reusable task types |
+| Design | UI wireframes, art-style mood boards, 13 character markers |
+
+## Questions
+
+**What is Friendly Fox Adventures?**
+An augmented-reality game for children, played on real nature trails, where woodland characters set outdoor tasks.
+
+**Does it keep children on their phones?**
+No. The phone starts each task; the task itself happens on the trail: finding, listening, photographing and helping.
+
+**Can Unusual Technologies build learning games for children?**
+Yes. We design the learning as well as the technology. See also [Tale Together](/projects/tale-together/) and [Seaweeds' Scrambled Spell](/projects/seaweeds-scrambled-spell/).
