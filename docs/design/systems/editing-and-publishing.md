@@ -23,7 +23,7 @@ Cloudflare builds the `dev` branch as the review version of the site at https://
 
 **Editing (Sveltia CMS at `/admin/`)**
 - Editors sign in with GitHub; every save is a commit straight to `main`, which goes live.
-- Editable collections: projects, job listings, team members, legal pages, and site data (team, clients, awards, testimonials, values, leaderboard, contact cards, Careers page text).
+- Editable collections: projects, services (each service's summary, body and chosen case studies; not Concept and Design), job listings, team members, legal pages, and site data (team, clients, awards, testimonials, values, leaderboard, contact cards, Careers page text).
 - Not editable in the CMS: `hugo.toml` (contact details, links, menus, booking URLs) and the copy of Home, About, Contact, Concept and Design and Health Tech, which is in templates.
 
 **Publishing**

@@ -41,7 +41,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 - A quote from OceanX; who we work with there.
 - Digital Twin: start date, number of sites or datasets, who uses it, is it public?
 
-**RAF Museum Debate Table**: strong. No questions.
+**RAF Museum Debate Table**: now framed as repeat funding until the whole original build was replaced (2026-11-30). Confirm: did "replaced all of it" include hardware, or the software only?
 
 **Co-Cog**: strong. No questions.
 
@@ -73,7 +73,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 ## In-house pages
 
-**AI Tools**: Were the illustrations for Co-Cog? Is this 2023 write-up still worth showing, or should it cover current AI work?
+**AI Tools** — FLAGGED FOR RETIREMENT (Douglas Kelly, 2026-11-30): old and no longer impressive. Plan: retire the case study; its useful points may feed the AI tools and web platforms service page. Not changed yet. Previous questions: Were the illustrations for Co-Cog? Is this 2023 write-up still worth showing, or should it cover current AI work?
 
 **Aquamarina**: Who built it, when, is it playable, was it reused in client work?
 

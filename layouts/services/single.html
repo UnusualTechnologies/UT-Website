@@ -1,0 +1,44 @@
+{{ define "main" }}
+<div class="page-gradient">
+
+  {{ partial "hero-text.html" (dict
+    "title" .Title
+    "body" (printf `<p class="body-large">%s</p>` .Params.summary)
+  ) }}
+
+  <section class="section project-content service-body">
+    {{ .Content }}
+  </section>
+
+  {{ with .Params.projects }}
+  <section class="section">
+    <h2 class="section-heading">Case studies</h2>
+    <div class="project-grid service-grid">
+      {{ range . }}
+      {{ with site.GetPage (printf "/projects/%s" .) }}
+      {{ if not (in (slice "draft" "unlisted") .Params.status) }}
+      <div class="project-card-container service-card">
+        <a href="{{ .RelPermalink }}" class="project-card">
+          <div class="project-image" style="background-image: url('{{ .Params.featured_image | relURL }}')">
+            <div class="project-info">
+              <div class="project-name">{{ .Title }}</div>
+            </div>
+          </div>
+        </a>
+        <p class="service-card-summary">{{ .Params.overview | plainify | truncate 220 }}</p>
+      </div>
+      {{ end }}
+      {{ end }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  <section class="section cta-center">
+    <p>Have a project in this area?</p>
+    <a href="/contact/" class="btn">Get in touch</a>
+    <p class="service-back"><a href="/services/">All services</a></p>
+  </section>
+
+</div>
+{{ end }}

@@ -32,7 +32,7 @@ Deliberate choices carry a decision stamp: (<who>, <YYYY-MM-DD>[, <why>]).
 
 **Team profile** (`/team/<name>/`): back to About, photo, role, LinkedIn and website buttons, bio, expertise, games worked on.
 
-**Concept and Design** (`/concept-and-design/`): hero, then four illustrated steps: Design Docs, Planning, Schematics, Development. No calls to action. Planned: moves under Services (see [service-pages](service-pages.md)).
+**Concept and Design** (`/services/concept-and-design/`, old `/concept-and-design/` redirects): a sub-page of Services (see [service-pages](service-pages.md)). Hero, then four illustrated steps: Design Docs, Planning, Schematics, Development. No calls to action.
 
 **Privacy Policy and Terms**: title and Markdown body.
 
@@ -43,7 +43,7 @@ Deliberate choices carry a decision stamp: (<who>, <YYYY-MM-DD>[, <why>]).
 | Value | Current | Lives in | Notes |
 |-------|---------|----------|-------|
 | Showreel video | Remote WebM on `website-media.unusualtechnologies.com` | `hugo.toml` `params.showreelVideo` | No poster image |
-| Concept and Design steps | 4 | `layouts/concept-and-design/list.html` | Hard-coded |
+| Concept and Design steps | 4 | `layouts/concept-and-design/single.html` | Hard-coded |
 
 ## Tried & rejected
 

@@ -9,8 +9,8 @@ enableRobotsTXT = true
     url = '/projects/'
     weight = 20
   [[menus.main]]
-    name = 'Concept and Design'
-    url = '/concept-and-design/'
+    name = 'Services'
+    url = '/services/'
     weight = 30
   [[menus.main]]
     name = 'About'

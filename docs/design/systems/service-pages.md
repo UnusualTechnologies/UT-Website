@@ -1,7 +1,7 @@
 # Service pages
 
 Serves: Show, then tell; Facts over adjectives
-Code: `layouts/health-tech/`, `static/css/health-tech.css`, `content/health-tech/`
+Code: `layouts/services/`, `content/services/`, `layouts/health-tech/`, `static/css/health-tech.css`, `content/health-tech/`
 Owner: Douglas Kelly
 
 <!--
@@ -15,16 +15,23 @@ Deliberate choices carry a decision stamp: (<who>, <YYYY-MM-DD>[, <why>]).
 
 A service page is a mini homepage for one kind of client, which staff send to a prospect of that kind (Douglas Kelly, 2026-11-26).
 
-Planned, agreed and not built yet:
+Agreed and built on `dev` (2026-11-30):
 - A **Services** item replaces "Concept and Design" in the main menu; Concept and Design becomes a sub-page of Services (Douglas Kelly, 2026-11-26).
 - `/services/` lists every service; each service has its own page with a curated list of case studies (Douglas Kelly, 2026-11-26).
 - Services: Health and research apps; Museums and visitor attractions; Real-time 3D, digital twins and visuals; Games and playable experiences; VR and AR; AI tools and web platforms (Douglas Kelly, 2026-11-26).
 - Each service page pulls its case studies from the projects automatically (title, image and summary come from the project), and which projects appear is chosen in the CMS, not in code (Douglas Kelly, 2026-11-26, so cards stay up to date when a project changes).
-- The health-tech page is the model for the other service pages.
+
+Still planned: the health-tech page is the model the other service pages grow towards (logos, quotes, process, contact form).
 
 ## Design
 
 > Draft, needs review by Douglas Kelly
+
+**Services** (`/services/`, `layouts/services/list.html`): hero with a one-line summary, a short intro (the section's Markdown body), then a card per service sorted by `weight`, each with an image (its `featured_image`, else its first case study's) and its `summary`, and a contact button. A service with `link` set (Health and research → `/health-tech/`) links there and has no page of its own (`build: render: never`).
+
+**Service page** (`/services/<slug>/`, `layouts/services/single.html`): dark site theme; hero with the summary; Markdown body ("What we do", "How we work" or "Beyond the build"); "Case studies" cards from the `projects` slugs, in the order listed, each with the project's image, title and overview (draft and unlisted projects skipped); contact button and an "All services" link. Copy uses only facts from the case studies.
+
+**Concept and Design** is `content/services/concept-and-design/` with `type: concept-and-design`, so it keeps its own layout and shows as a Services card.
 
 The only service page today is **Health Tech** (`/health-tech/`, also reached at `/health/` and `/co-design/`). It is not in any menu.
 
@@ -50,6 +57,7 @@ The only service page today is **Health Tech** (`/health-tech/`, also reached at
 | URL and aliases | `/health-tech/`, `/health/`, `/co-design/` | `content/health-tech/_index.md` | |
 | Meta description | "Accessible, gamified technology co-designed with researchers…" | `content/health-tech/_index.md` | |
 | Featured case studies | co-cog, co-play, breez-dental, tale-together | `layouts/health-tech/list.html` | Hard-coded |
+| Services order | Health 10, Museums 20, Real-time 3D 30, Games 40, VR and AR 50, AI and web 60, Concept and Design 70 | `weight` in `content/services/*/index.md` | |
 | Theme | Light | `layouts/_default/baseof.html`, `static/css/health-tech.css` | |
 
 ## Tried & rejected

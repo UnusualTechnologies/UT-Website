@@ -33,7 +33,8 @@ We develop creative digital products including games, apps, VR/AR experiences, i
 
 - [About Us](https://unusualtechnologies.com/about/): Team, clients, testimonials, awards, and values
 - [Projects](https://unusualtechnologies.com/projects/): Portfolio of case studies across all disciplines
-- [Concept & Design](https://unusualtechnologies.com/concept-and-design/): Our process from ideas to delivery
+- [Services](https://unusualtechnologies.com/services/): What we do: health and research apps, museums and visitor attractions, real-time 3D and digital twins, games, VR and AR, AI tools and web platforms, and concept and design
+- [Concept & Design](https://unusualtechnologies.com/services/concept-and-design/): Our process from ideas to delivery
 - [Contact](https://unusualtechnologies.com/contact/): Get in touch
 - [Careers](https://unusualtechnologies.com/careers/): Open positions
 

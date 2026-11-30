@@ -2844,3 +2844,35 @@ textarea.ideas-input {
 .project-key-fact .project-client-name {
   font-size: inherit;
 }
+
+/* ==========================================================================
+   Services
+   ========================================================================== */
+
+.service-intro,
+.service-body {
+  max-width: 820px;
+  padding-top: 0;
+}
+
+.service-body ul {
+  color: var(--color-white);
+  line-height: 1.7;
+  padding-left: 1.2em;
+}
+
+.service-card-summary {
+  margin: 12px 4px 0;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-white);
+  opacity: 0.85;
+}
+
+.service-back {
+  margin-top: 24px;
+}
+
+.service-back a {
+  color: var(--color-primary);
+}

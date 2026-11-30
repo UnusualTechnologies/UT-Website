@@ -138,6 +138,33 @@ collections:
           - { name: video_id, label: Video ID, widget: string, required: false, hint: "YouTube video ID" }
       - { name: body, label: Body, widget: markdown, required: false }
 
+  # ── Services (page bundles) ──────────────────────────────────────────
+  - name: services
+    label: Services
+    folder: content/services
+    create: true
+    path: "{{slug}}/index"
+    filter: { field: title, pattern: "^(?!Concept)" }
+    sortable_fields: [title, weight]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: weight, label: Order, widget: number, default: 50, hint: "Lower = earlier on the Services page" }
+      - { name: summary, label: One-line summary, widget: text, hint: "Shown under the title and on the Services card" }
+      - { name: description, label: Meta description, widget: text, required: false }
+      - { name: link, label: Link instead of a page, widget: string, required: false, hint: "Only for a service with its own separate page, e.g. /health-tech/" }
+      - { name: featured_image, label: Card image, widget: image, required: false, hint: "Defaults to the first case study's image" }
+      - name: projects
+        label: Case studies
+        widget: relation
+        collection: projects
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+        hint: "Chosen and ordered here; titles, images and summaries come from each project"
+      - { name: body, label: Body, widget: markdown, required: false }
+
   # ── Job Listings (page bundles) ──────────────────────────────────────
   - name: job-listings
     label: Job Listings
