@@ -39,4 +39,4 @@ These are old WordPress thumbnails that look blurry at the sizes the site now sh
 | Where | What's needed |
 |---|---|
 | co-play | The page has no text and only gameplay stills. Photos of people playing would help. |
-| the-tarot-experience-vr-marketing, client-portal, blaze-the-maze, bowling-vfx | No images in the page body |
+| client-portal, blaze-the-maze, bowling-vfx | No images in the page body |

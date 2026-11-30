@@ -12,6 +12,8 @@ tags:
 prominence: 65
 featured_image: "/images/projects/tarot-vr.webp"
 banner_image: "/images/projects/banners/the-tarot-experience.webp"
+aliases:
+  - /projects/the-tarot-experience-vr-marketing/
 
 overview: "For the start-up Astrolabe Immersive, we took The Tarot Experience VR, a reflective, relaxing tarot journey for Meta Quest, from a promising prototype to a polished release on Steam and the Meta Quest store, where it was runner-up for Best Lifestyle Experience in Meta's 2025 Horizon Start Developer Competition."
 
@@ -27,11 +29,13 @@ key_facts:
   - label: "Platforms"
     value: "Meta Quest 2 and 3, Steam"
   - label: "Our role"
-    value: "Performance optimisation, visual effects, new features, analytics and feedback, store publishing"
+    value: "Performance optimisation, visual effects, new features, analytics and feedback, store publishing, then marketing"
   - label: "Award"
     value: "Runner-up, Best Lifestyle Experience, Meta Horizon Start Developer Competition 2025"
+  - label: "Marketing result"
+    value: "Number one search result for \"Surreal Tarot Experience\"; higher store click-through"
   - label: "Also for this client"
-    value: "Store and social marketing, AI web tarot reading site"
+    value: "AI web tarot reading site"
 
 try_it:
   links:
@@ -89,6 +93,8 @@ testimonial:
 
 </div>
 
+![The Tarot Experience VR logo over a glowing blue orb ringed with astrological dials, floating in a starry sky.](/images/projects/META_landscape-v4.jpg "Store artwork")
+
 <!-- writeup -->
 
 ## The brief
@@ -107,11 +113,46 @@ Once it ran well, we added to it. We built new particle effects and shaders, imp
 
 With the core work done, the project moved into a freer, creative phase. As Adam Malone, Astrolabe's director, put it, it was "a mixture of creative as well as functional work that we did together".
 
-## Launch, and beyond the launch
+## Launch
 
 We published the experience on the Meta Quest store, starting with App Lab, and on Steam. It reached the finals of the VR Awards and was runner-up for Best Lifestyle Experience in Meta's Horizon Start Developer Competition 2025.
 
-Our work didn't stop at the code. We then helped reposition the game's [store pages and social media](/projects/the-tarot-experience-vr-marketing/), and built an [AI tarot reading website](/projects/the-tarot-experience-web-reading/) to bring new players to it.
+Our work didn't stop at the code.
+
+## After launch: marketing
+
+After launch, sales plateaued, so our work moved from code to marketing. The first marketing had aimed at the spiritual tarot community, and our research showed why that stalled:
+
+- **The audience was too small.** Only about 4% of the population owns a VR headset, and people who both own one and practise tarot are a sliver of that.
+- **The store pages put off everyone else.** A high price ($14.99) and long, jargon-heavy descriptions turned away the wider VR audience looking for relaxation and novelty.
+- **Players couldn't tell what they were buying.** The store art was so surreal that people could not tell gameplay from concept art.
+
+### Repositioning
+
+We moved the game away from being a "spiritual tool" and towards being an "immersive tech experience", aimed at a new segment: VR early adopters.
+
+- **Who they are:** aged 18 to 50, comfortable with technology, middle class.
+- **What they want:** escapism, novelty and relaxation.
+- **The hook:** a low-commitment journey of 20 to 45 minutes, a psychedelic narrative journey powered by "true random" hardware.
+
+### Rebuilding the store pages
+
+- **Visuals.** We replaced surreal-only images with captures that balance the art with real gameplay, showing the interface and six-degrees-of-freedom (6DOF) interaction. This raised click-through rates.
+- **Language.** We cut niche jargon in favour of clear, benefit-led copy, such as "Experience true randomness" and "Relaxing 30-minute sessions".
+- **Algorithms.** We corrected the Meta genres and Steam tags so the stores would show the game to the right people. The Tarot Experience is now the number one result for the search "Surreal Tarot Experience".
+
+### Social media and outreach
+
+We ran a "local to global" campaign to build the game's reputation step by step.
+
+- **Influencers.** We secured a dedicated stream with the streamer Zimtok5, who has 11,000 followers.
+- **Reddit.** We started subreddit discussions with video prompts, which brought thousands of organic views and active community threads.
+- **Local partners.** We pitched the game to Brighton venues, including The World's End pub and VGolf, as a ready-to-run location-based entertainment (LBE) attraction for their customers.
+- **Press.** We made a central press kit so that journalists at outlets such as UploadVR, Road to VR and The Guardian could cover the game with little effort.
+
+## Beyond the build
+
+For Astrolabe Immersive we optimised and finished the VR experience, published it on two stores, added in-headset feedback and analytics, marketed it, and built an [AI tarot reading website](/projects/the-tarot-experience-web-reading/) that brings in new players and collects leads. The same team worked on the product from its code to its store page.
 
 ## Technology
 
@@ -122,6 +163,7 @@ Our work didn't stop at the code. We then helped reposition the game's [store pa
 | Performance | Code optimisation, mesh decimation, fixed foveated rendering |
 | Visuals | Custom particle effects and shaders |
 | Insight | In-headset feedback form, analytics |
+| Marketing | Market and audience research, Steam and Meta store pages, genres and tags, Reddit, influencer streams, venue partnerships, press kit |
 
 ## Questions
 
@@ -129,7 +171,10 @@ Our work didn't stop at the code. We then helped reposition the game's [store pa
 A calm, reflective virtual-reality tarot reading for Meta Quest and Steam, made by Astrolabe Immersive.
 
 **What did Unusual Technologies do?**
-We optimised it to run on Quest, added visual effects, features, feedback and analytics, published it on both stores, and then helped market it.
+We optimised it to run on Quest, added visual effects, features, feedback and analytics, published it on both stores, then repositioned and marketed it.
+
+**Why did sales plateau after launch, and what changed?**
+The marketing targeted only people who own a VR headset and practise tarot, a group too small to keep sales growing. We repositioned it for VR early adopters, rebuilt the store pages, and it became the number one result for "Surreal Tarot Experience".
 
 **Can you help finish and launch a VR project someone else started?**
 Yes. We pick up existing Unity projects, make them run well on standalone headsets, and take them through Steam and Meta Quest store submission.

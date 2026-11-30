@@ -65,7 +65,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Popup View**: Still live? Creators, campaigns, users, dates? How many interns, from which university?
 
-**Tarot VR Marketing**: Sales or wishlist figures before and after; dates; year of the Zimtok5 stream; any venue or press take-up; screenshots of the before and after store pages.
+**Tarot VR marketing** (now a section of the Tarot VR page): Sales or wishlist figures before and after; dates; year of the Zimtok5 stream; any venue or press take-up; screenshots of the before and after store pages.
 
 **Tarot Web Reading**: Period the figures (2,500 questions, 3,000+ sessions, 800–900 returning users) cover; email sign-ups; launch date.
 

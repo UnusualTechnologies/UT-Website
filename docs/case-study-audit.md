@@ -41,7 +41,6 @@ The goal for each case study is **a video, a video description or transcript, an
 | tale-together | Yes | No | |
 | the-north-pole-escape | No (only a link to the old Flash game) | No | |
 | the-tarot-experience | Yes, plus a testimonial video | Yes (Adam Malone, Astrolabe Immersive) | |
-| the-tarot-experience-vr-marketing | No | No | |
 | the-tarot-experience-web-reading | No | No | |
 | visual-effects | No YouTube (4 self-hosted loops) | No | Showcase |
 | vr-home-builder | Yes | No | |

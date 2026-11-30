@@ -81,7 +81,7 @@ The page was designed as a marketing tool as much as a product. Every emailed re
 
 Sharing needed care. Some platforms, such as X and Facebook, make sharing from a web browser easy; others, such as Instagram and TikTok, do not. We kept the images simple so they work on every platform.
 
-This page was one of several things we did for Astrolabe beyond building the VR experience, alongside [store and social media marketing](/projects/the-tarot-experience-vr-marketing/) and in-headset analytics.
+This page was one of several things we did for Astrolabe beyond building the VR experience, alongside [store and social media marketing](/projects/the-tarot-experience/) and in-headset analytics.
 
 ## Writing the readings with GPT-4
 
@@ -111,4 +111,4 @@ You type a question, a card is drawn, and GPT-4 writes a reading for your questi
 To give anyone a free sample of the VR experience online, raise its profile and collect contacts for future marketing.
 
 **Can Unusual Technologies build AI tools that grow a client's audience?**
-Yes. We build generative-AI features and the marketing around them. See [The Tarot Experience VR Marketing](/projects/the-tarot-experience-vr-marketing/).
+Yes. We build generative-AI features and the marketing around them. See [The Tarot Experience VR](/projects/the-tarot-experience/), including its marketing.
