@@ -20,6 +20,7 @@ Planned, agreed and not built yet:
 - Top of page: a one-sentence summary (who, what, result) and a key-facts strip (client, sector, role, platform, year, headline result) (Douglas Kelly, 2026-11-26, opening text carries most weight for search and AI).
 - Every case study has a video, a video description or transcript next to it, and a client quote (Douglas Kelly, 2026-11-26).
 - One page per project, with sections, not separate pages per aspect (Douglas Kelly, 2026-11-26, separate thin pages compete with each other).
+- OceanX is one page at `/projects/oceanx/` about the Digital Twin (shown at OceanX's Singapore summit), with the earlier dive-replay video prototype (made for the UN Ocean Conference) lower down and explained; `/projects/oceanx-digital-twin/` redirects to it (Douglas Kelly, 2026-11-30, the Digital Twin is the main work and the prototype is how it started).
 - Facts that only appear inside images are written into the page text; they are listed in `docs/case-study-audit.md` (Douglas Kelly, 2026-11-26).
 - The exact page format, copy and look are provisional and will be finalised with an artist; drafts go straight into the project pages on `dev` for review there (Douglas Kelly, 2026-11-26).
 
@@ -82,7 +83,7 @@ Planned, agreed and not built yet:
 | Hero overlay | rgba(0,0,0,0.75) | `layouts/projects/single.html` | |
 | Carousel items visible | 3 | `static/js/carousel.js` | Buttons hide with 3 or fewer items |
 | Lazy video margin | 200px | `static/js/main.js` | Videos start loading this far before they scroll into view |
-| Projects | 37 (35 live, 1 unlisted, 1 draft) | `content/projects/` | As of 2026-11-26 |
+| Projects | 36 (34 live, 1 unlisted, 1 draft) | `content/projects/` | As of 2026-11-30 |
 
 ## Tried & rejected
 

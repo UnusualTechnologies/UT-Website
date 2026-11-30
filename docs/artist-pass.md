@@ -31,7 +31,7 @@ These are old WordPress thumbnails that look blurry at the sizes the site now sh
 | escg-beacons | `escg-beacons-beacon.jpg` | 3072×4080, far larger than needed |
 | characters-animation | `Front-Render_01.webp` | Used as the overview image and again as the first body image |
 | ai-tools | `ai-tools.webp`, `AI_ProjectCard.webp` | Featured and overview images are identical |
-| oceanx-digital-twin | overview image (`vlcsnap…png`) | 5.7 MB PNG; needs a compressed version |
+| oceanx | overview image (`vlcsnap…png`) | No longer shown since the OceanX pages merged (2026-11-30); compress only if reused |
 | tale-together | example story image | The title in the artwork is misspelt "Brillant" |
 
 ## Missing images

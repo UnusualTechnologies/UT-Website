@@ -35,7 +35,8 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 **Seaweeds' Scrambled Spell**
 - Can we name Haven publicly? (Done: Haven named, Business Creative as client.) A quote, player numbers?
 
-**OceanX and OceanX Digital Twin**
+**OceanX Digital Twin** (merged with the prototype page, 2026-11-30)
+- Years for the UN Ocean Conference (prototype) and the OceanX Singapore summit (Digital Twin): left out of the page for now.
 - Weak in: "big charitable organisation" (no figures on OceanX's scale), client voice.
 - A quote from OceanX; who we work with there.
 - Digital Twin: start date, number of sites or datasets, who uses it, is it public?
