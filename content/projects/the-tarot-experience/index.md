@@ -18,7 +18,7 @@ aliases:
   - /projects/the-tarot-experience-vr-marketing/
   - /projects/the-tarot-experience-web-reading/
 
-overview: "For the start-up Astrolabe Immersive, we took The Tarot Experience VR, a reflective, relaxing tarot journey for Meta Quest, from a promising prototype to a polished release on Steam and the Meta Quest store, where it was runner-up for Best Lifestyle Experience in Meta's 2025 Horizon Start Developer Competition."
+overview: "For the start-up Astrolabe Immersive, we took The Tarot Experience VR, a reflective, relaxing tarot journey for Meta Quest, from a promising prototype to a polished release on Steam and the Meta Quest store, where it was runner-up for Best Lifestyle Experience in Meta's 2025 Horizon Start Developer Competition; pleased with the results, Astrolabe kept hiring us for more, from new creative features to its marketing and a free AI reading website."
 
 technologies: ["Unity", "VR optimisation", "VFX", "Shaders", "Analytics", "VR publishing", "GPT-4", "Web"]
 
@@ -33,6 +33,8 @@ key_facts:
     value: "Meta Quest 2 and 3, Steam"
   - label: "Our role"
     value: "Performance optimisation, visual effects, new features, analytics and feedback, store publishing, then marketing and an AI reading website"
+  - label: "Working together"
+    value: "Hired again and again: each job that went well led to the next"
   - label: "Award"
     value: "Runner-up, Best Lifestyle Experience, Meta Horizon Start Developer Competition 2025"
   - label: "Marketing result"
@@ -50,7 +52,7 @@ try_it:
       url: "https://www.the-tarot-experience-vr.com/free-reading"
 
 testimonial:
-  quote: "It was really nice to be able to experience the, 'What about if we added this?'... It was a mixture of creative as well as functional work that we did together."
+  quote: "I would definitely be approaching Unusual Technologies again for the next job that emerges out of Astrolabe Immersive."
   full_text: |
     My name is Adam Malone. The name of my company is Astrolabe Immersive, of which I'm the director. We're a startup and we're bringing our first VR project to market in summer of 2024.
 
@@ -134,17 +136,17 @@ A relaxing experience falls apart if the frame rate drops, so performance came f
 
 Once it ran well, we added to it. We built new particle effects and shaders, improved existing mechanics, and added an in-headset feedback form and analytics, so the team could learn how people felt. One question asks how meaningful the experience was, on a scale of 1 to 10.
 
-With the core work done, the project moved into a freer, creative phase. As Adam Malone, Astrolabe's director, put it, it was "a mixture of creative as well as functional work that we did together".
+With the core work done, Astrolabe extended our work into a freer, creative phase. As Adam Malone, Astrolabe's director, put it, it was "a mixture of creative as well as functional work that we did together".
 
 ## Launch
 
 We published the experience on the Meta Quest store, starting with App Lab, and on Steam. It reached the finals of the VR Awards and was runner-up for Best Lifestyle Experience in Meta's Horizon Start Developer Competition 2025.
 
-Our work didn't stop at the code.
+Astrolabe was happy with the launch, and that led to more work.
 
 ## After launch: marketing
 
-After launch, sales plateaued, so our work moved from code to marketing. The first marketing had aimed at the spiritual tarot community, and our research showed why that stalled:
+After launch, sales plateaued, and Astrolabe asked us to take on the marketing too. The first marketing had aimed at the spiritual tarot community, and our research showed why that stalled:
 
 - **The audience was too small.** Only about 4% of the population owns a VR headset, and people who both own one and practise tarot are a sliver of that.
 - **The store pages put off everyone else.** A high price ($14.99) and long, jargon-heavy descriptions turned away the wider VR audience looking for relaxation and novelty.
@@ -175,7 +177,7 @@ We ran a "local to global" campaign to build the game's reputation step by step.
 
 ## A free AI reading website
 
-To bring new players to the game, we built Astrolabe a free tarot reading page on its website, giving visitors a taste of the VR experience. Using AI, each reading is written for the visitor's own question.
+Astrolabe also hired us to bring new players to the game with a free tarot reading page on its website, giving visitors a taste of the VR experience. Using AI, each reading is written for the visitor's own question.
 
 A free reading page added to the client's existing site. The visitor types a question, a card is drawn, and a reading tailored to their question appears on screen, streamed in as it is written.
 
@@ -201,9 +203,11 @@ We compared other large language models, including Claude and Gemini. At the tim
 
 The page was built as a new page on the client's existing WiX website rather than as a separate app, which brought limits to work around. We programmed it in JavaScript, using a mix of WiX's built-in APIs and NPM modules. The card images are created procedurally with an HTML canvas.
 
-## Beyond the build
+## One client, many jobs
 
-For Astrolabe Immersive we optimised and finished the VR experience, published it on two stores, added in-headset feedback and analytics, marketed it, and built an AI tarot reading website that brings in new players and collects leads. The same team worked on the product from its code to its store page.
+This wasn't one big contract. Astrolabe Immersive first hired us to optimise and publish the game, and each piece of work that went well led to the next: new creative features, in-headset feedback and analytics, the marketing, and the AI reading website. The same team worked on the product from its code to its store page.
+
+As Adam Malone, Astrolabe's director, said, he would "definitely be approaching Unusual Technologies again for the next job that emerges out of Astrolabe Immersive". He did, more than once.
 
 ## Technology
 
@@ -223,7 +227,7 @@ For Astrolabe Immersive we optimised and finished the VR experience, published i
 A calm, reflective virtual-reality tarot reading for Meta Quest and Steam, made by Astrolabe Immersive.
 
 **What did Unusual Technologies do?**
-We optimised it to run on Quest, added visual effects, features, feedback and analytics, published it on both stores, then repositioned and marketed it and built a free AI reading website.
+Over several jobs, each following on from the last, we optimised it to run on Quest, added visual effects, features, feedback and analytics, published it on both stores, then repositioned and marketed it and built a free AI reading website.
 
 **Why did sales plateau after launch, and what changed?**
 The marketing targeted only people who own a VR headset and practise tarot, a group too small to keep sales growing. We repositioned it for VR early adopters, rebuilt the store pages, and it became the number one result for "Surreal Tarot Experience".
