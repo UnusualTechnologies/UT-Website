@@ -27,9 +27,9 @@ Still planned: the health-tech page is the model the other service pages grow to
 
 > Draft, needs review by Douglas Kelly
 
-**Services** (`/services/`, `layouts/services/list.html`): hero with a one-line summary, a short intro (the section's Markdown body), then a card per service sorted by `weight`, each with an image (its `featured_image`, else its first case study's) and its `summary`, and a contact button. A service with `link` set (Health and research → `/health-tech/`) links there and has no page of its own (`build: render: never`).
+**Services** (`/services/`, `layouts/services/list.html`): hero with a one-line summary, a short intro (the section's Markdown body), then a card per service sorted by `weight`, each with an image (its `featured_image`, else its first case study's) and its `summary`, and a contact button. A service with `link` set (Health and research → `/health-tech/`) links there and has no page of its own (`build: render: never`) (Douglas Kelly, 2026-11-30, so Health Tech isn't duplicated). Editing that entry in the CMS may drop the `build` setting; check it still has no page after a CMS edit.
 
-**Service page** (`/services/<slug>/`, `layouts/services/single.html`): dark site theme; hero with the summary; Markdown body ("What we do", "How we work" or "Beyond the build"); "Case studies" cards from the `projects` slugs, in the order listed, each with the project's image, title and overview (draft and unlisted projects skipped); contact button and an "All services" link. Copy uses only facts from the case studies.
+**Service page** (`/services/<slug>/`, `layouts/services/single.html`): dark site theme (Douglas Kelly, 2026-11-30, provisional: matches the rest of the site until the light-theme question below is settled); hero with the summary; Markdown body ("What we do", "How we work" or "Beyond the build"); "Case studies" cards from the `projects` slugs, in the order listed, each with the project's image, title and overview (draft and unlisted projects skipped); contact button and an "All services" link. Copy uses only facts from the case studies.
 
 **Concept and Design** is `content/services/concept-and-design/` with `type: concept-and-design`, so it keeps its own layout and shows as a Services card.
 
@@ -64,5 +64,5 @@ The only service page today is **Health Tech** (`/health-tech/`, also reached at
 
 ## Open questions
 
-- Do other service pages keep Health Tech's light theme, or follow the dark site theme? (bootstrap, 2026-11-26)
+- Do other service pages keep Health Tech's light theme, or follow the dark site theme? They use the dark theme for now. (bootstrap, 2026-11-26)
 - Should the service pages' copy be editable in the CMS? (bootstrap, 2026-11-26)
