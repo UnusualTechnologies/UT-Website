@@ -207,7 +207,7 @@ The page was built as a new page on the client's existing WiX website rather tha
 
 This wasn't one big contract. Astrolabe Immersive first hired us to optimise and publish the game, and each piece of work that went well led to the next: new creative features, in-headset feedback and analytics, the marketing, and the AI reading website. The same team worked on the product from its code to its store page.
 
-As Adam Malone, Astrolabe's director, said, he would "definitely be approaching Unusual Technologies again for the next job that emerges out of Astrolabe Immersive". He did, more than once.
+As Adam Malone, Astrolabe's director, said, he would "definitely be approaching Unusual Technologies again for the next job that emerges out of Astrolabe Immersive". And he did.
 
 ## Technology
 
