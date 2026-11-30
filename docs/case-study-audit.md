@@ -19,7 +19,6 @@ The goal for each case study is **a video, a video description or transcript, an
 | bowling-vfx | No (4 raw videos) | No | Draft |
 | breez-dental | Yes | Yes, but it's about Bosco's reception tool | Pull quote changed to a general one on 2026-11-28; the page now says the video is about the reception tool |
 | characters-animation | No YouTube (6 self-hosted loops) | No | Showcase |
-| client-portal | No | No | |
 | co-cog | Yes, plus a testimonial video | Yes (Nyangi Gityamwi, University of Surrey) | |
 | co-play | Yes | No | Body text written 2026-11-28 |
 | dreamers-tower | Yes | No | Game jam |
@@ -35,7 +34,7 @@ The goal for each case study is **a video, a video description or transcript, an
 | oceanx-digital-twin | Yes | No | |
 | popup-view | Yes | No | |
 | raf-museum | Yes, plus a second video and a testimonial video | Yes (Karen, Digital Interpretation Manager) | |
-| scheduler | Yes | No | In-house |
+| ut-hub | Yes | No | In-house; merged from scheduler and client-portal 2026-11-30 |
 | seaweeds-scrambled-spell | Yes | No | Client field empty; the text names "Business Creative" |
 | synergy | Yes (shown twice), plus a second video | No | |
 | tale-together | Yes | No | |
@@ -57,7 +56,7 @@ These could mislead a reader or cost credibility.
 - **lovemore:** the client website for Simgirls points to the-tarot-experience-vr.com, which looks like a copy-paste error.
 - **abstract-painters:** the "Ultimate Ears (UE)" section most likely means Unreal Engine.
 
-Reviewed and accepted as they are (2026-11-26): the stock-site watermarks on the friendly-fox-adventures mood board, the "Camera Kit Staging" watermark on augmented-reality-business-card, the DEBUG banner on escg-beacons, the staff names in the scheduler screenshot, and the webcam faces in tale-together.
+Reviewed and accepted as they are (2026-11-26): the stock-site watermarks on the friendly-fox-adventures mood board, the "Camera Kit Staging" watermark on augmented-reality-business-card, the DEBUG banner on escg-beacons, the staff names in the UT Hub screenshots, and the webcam faces in tale-together.
 
 ## Facts that only appear inside images
 

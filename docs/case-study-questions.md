@@ -87,13 +87,11 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Characters and Animation**: Which client projects used this work? Tools (a file name suggests Unreal Engine 5)? Who made it, when?
 
-**Client Portal**: A client quote; release date; numbers of clients or tickets?
-
 **Dreamers Tower**: Who made it, art and music credits, number of jam entries, free to play?
 
 **Isles of Generation**: Is the WebGL link still live? Date; later use?
 
-**Scheduler / UT Hub**: Release date of the current platform; usage figures; add the unused `scheduler-navbar.png` and `scheduler-projects.png`?
+**UT Hub** (Scheduler and Client Portal merged 2026-11-30): Dates for each stage (Laravel rebuild, client portal, UT Hub); usage figures (projects, hours tracked, clients on portals); a client quote about using the portal. The navbar and projects screenshots are now on the page.
 
 **Synergy**: Year (old page 2012, repo 2016, company 2018); any player or teacher feedback; ever used in education?
 

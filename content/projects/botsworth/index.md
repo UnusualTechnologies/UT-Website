@@ -81,4 +81,4 @@ It handled routine admin inside the company Discord server: annual leave, meetin
 No. It was retired when we moved from Discord to Google Chat; its holiday features now live in a Google Chat app.
 
 **Can Unusual Technologies build AI tools for a team's own workflow?**
-Yes. We build assistants and internal platforms that fit the way a team already works. See our [Client Portal](/projects/client-portal/), part of the platform we use to run our own studio.
+Yes. We build assistants and internal platforms that fit the way a team already works. See [UT Hub](/projects/ut-hub/), the platform we use to run our own studio.
