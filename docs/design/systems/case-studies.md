@@ -21,7 +21,7 @@ Planned, agreed and not built yet:
 - Every case study has a video, a video description or transcript next to it, and a client quote (Douglas Kelly, 2026-11-26).
 - One page per project, with sections, not separate pages per aspect (Douglas Kelly, 2026-11-26, separate thin pages compete with each other).
 - OceanX is one page at `/projects/oceanx/` about the Digital Twin (shown at OceanX's Singapore summit), with the earlier dive-replay video prototype (made for the UN Ocean Conference) lower down and explained; `/projects/oceanx-digital-twin/` redirects to it (Douglas Kelly, 2026-11-30, the Digital Twin is the main work and the prototype is how it started).
-- The Tarot Experience VR marketing work is a section of the main Tarot page, not its own page; `/projects/the-tarot-experience-vr-marketing/` redirects there. The AI web reading page stays separate (Douglas Kelly, 2026-11-30, marketing is additional information about the same project).
+- The Tarot Experience VR marketing work and the free AI reading website are sections of the main Tarot page, not their own pages; `/projects/the-tarot-experience-vr-marketing/` and `/projects/the-tarot-experience-web-reading/` redirect there (Douglas Kelly, 2026-11-30, they are additional information about the same project).
 - Facts that only appear inside images are written into the page text; they are listed in `docs/case-study-audit.md` (Douglas Kelly, 2026-11-26).
 - The exact page format, copy and look are provisional and will be finalised with an artist; drafts go straight into the project pages on `dev` for review there (Douglas Kelly, 2026-11-26).
 
@@ -84,7 +84,7 @@ Planned, agreed and not built yet:
 | Hero overlay | rgba(0,0,0,0.75) | `layouts/projects/single.html` | |
 | Carousel items visible | 3 | `static/js/carousel.js` | Buttons hide with 3 or fewer items |
 | Lazy video margin | 200px | `static/js/main.js` | Videos start loading this far before they scroll into view |
-| Projects | 35 (33 live, 1 unlisted, 1 draft) | `content/projects/` | As of 2026-11-30 |
+| Projects | 34 (32 live, 1 unlisted, 1 draft) | `content/projects/` | As of 2026-11-30 |
 
 ## Tried & rejected
 

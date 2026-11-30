@@ -67,7 +67,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Tarot VR marketing** (now a section of the Tarot VR page): Sales or wishlist figures before and after; dates; year of the Zimtok5 stream; any venue or press take-up; screenshots of the before and after store pages.
 
-**Tarot Web Reading**: Period the figures (2,500 questions, 3,000+ sessions, 800–900 returning users) cover; email sign-ups; launch date.
+**Tarot web reading** (now a section of the Tarot VR page): Period the figures (2,500 questions, 3,000+ sessions, 800–900 returning users) cover; email sign-ups; launch date.
 
 **VR Home Builder**: Who was the client, or was it a prototype? Year, headset, user testing?
 
