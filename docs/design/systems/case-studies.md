@@ -25,7 +25,7 @@ Planned, agreed and not built yet:
 - Scheduler and Client Portal are one page, UT Hub (`/projects/ut-hub/`), which tells how each component was added; the old URLs redirect there (Douglas Kelly, 2026-11-30, they are one platform covering all project management, from scheduling to client management).
 - In-house pages with no client or result that no longer impress are retired, not kept: AI Tools, Blockchain Lottery, Visual Effects, and Characters and Animation. Their visuals and points moved into the Services pages, and their URLs redirect there (Douglas Kelly, 2026-12-03).
 - LEGO Playtables does not name its hardware partner; it says "a creative technology studio" (Douglas Kelly, 2026-12-03).
-- Claims about a client's live product (compliance, stats, hardware) match what the client's own site says, and go no further. Breez follows bree-z.com: UK GDPR and GDC, no HIPAA (Douglas Kelly, 2026-12-03).
+- We may state facts about our work that the client's or partner's own site doesn't make (Douglas Kelly, 2026-12-03). Where the client's site does state something, such as compliance, our page doesn't contradict it. Breez's compliance wording follows bree-z.com: UK GDPR and GDC, no HIPAA (Douglas Kelly, 2026-12-03).
 - Facts that only appear inside images are written into the page text; they are listed in `docs/case-study-audit.md` (Douglas Kelly, 2026-11-26).
 - The exact page format, copy and look are provisional and will be finalised with an artist; drafts go straight into the project pages on `dev` for review there (Douglas Kelly, 2026-11-26).
 
