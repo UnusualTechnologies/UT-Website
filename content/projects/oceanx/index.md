@@ -14,7 +14,7 @@ banner_image: "/images/projects/OXDigitalTwin_Banner.webp"
 aliases:
   - /projects/oceanx-digital-twin/
 
-overview: "For OceanX, the ocean exploration non-profit, we are building the Digital Twin, a realistically rendered globe in Unity that brings OceanX's ocean data into one place, so a scientist, a decision-maker or a student can move from the whole planet down to the seafloor at a single dive site and see every dataset in position; it was shown at OceanX's Singapore summit."
+overview: "For OceanX, the ocean exploration non-profit, we are building the Digital Twin, a realistically rendered globe in Unity that brings OceanX's ocean data into one place, so a scientist, a decision-maker or a student can move from the whole planet down to the seafloor at a single dive site and see every dataset in position; it was shown at OceanX's Singapore summit in 2026."
 
 technologies: ["Unity", "Digital Twin", "Data Visualisation", "GIS data", "VFX", "Laravel", "Video Processing"]
 
@@ -33,7 +33,7 @@ key_facts:
   - label: "Data shown"
     value: "Ocean datasets on the globe, seafloor terrain, ROV dive tracks and video, CTD water-column casts, AI species detections"
   - label: "Shown at"
-    value: "OceanX's Singapore summit (the Digital Twin); the UN Ocean Conference (our first prototype)"
+    value: "OceanX Singapore summit 2026 (the Digital Twin); UN Ocean Conference 2025 (our first prototype)"
   - label: "Status"
     value: "Ongoing"
 ---
@@ -124,7 +124,7 @@ Ocean datasets are large. We built a server that lets the globe load each locati
 
 ## Where it started: the prototype
 
-Our work with OceanX began with a video prototype, made so OceanX had something to show at the United Nations Ocean Conference and so we could decide together what to build next. It is a real-time 3D replay of a single ROV dive, built in Unity:
+Our work with OceanX began with a video prototype, made so OceanX had something to show at the United Nations Ocean Conference in 2025 and so we could decide together what to build next. It is a real-time 3D replay of a single ROV dive, built in Unity:
 
 - **The seabed** is rebuilt from sonar topography data, so the terrain matches the real seamount.
 - **The ROV** follows its recorded path. We modelled it from OceanX's blueprints and labelled its sensors (altimeter, depth sensors, multibeam sonar, RBR sensor, fluxgate compass, rate gyro and hydrophones), eight electric thrusters, and its Schilling grabber and manipulator arms.
@@ -153,7 +153,7 @@ We work with OceanX's experts, the people who collect the data, and exchanged da
 A digital copy of the ocean built from real measurements. Here, it is a 3D globe where each of OceanX's datasets is shown where and how deep it was collected.
 
 **What was the first OceanX video?**
-A prototype: a 3D replay of a single deep-sea dive, made for the United Nations Ocean Conference to show what was possible and to shape what OceanX wanted to build with us. The Digital Twin grew from it.
+A prototype: a 3D replay of a single deep-sea dive, made for the 2025 United Nations Ocean Conference to show what was possible and to shape what OceanX wanted to build with us. The Digital Twin grew from it.
 
 **Who owns the species-detection AI?**
 OceanX. We are building the AI for OceanX, and it belongs to them.

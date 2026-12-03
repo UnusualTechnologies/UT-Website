@@ -13,23 +13,23 @@ prominence: 100
 featured_image: "/images/projects/lego-playtables.webp"
 banner_image: "/images/projects/banners/lego-playtables.webp"
 
-overview: "With the creative studio seeper, we wrote the Unity software for five projection-mapped LEGO play tables now installed in LEGO Discovery Centres around the world: depth cameras track children's hands, so touching the real LEGO scene sets off animations and sound projected onto it."
+overview: "With the creative studio seeper, we wrote the software for projection-mapped LEGO play tables installed in six LEGOLAND Discovery Centres around the world: depth cameras track children's hands, so touching the real LEGO scene sets off animations and sound projected onto it."
 
 technologies: ["Unity", "Projection Mapping", "Depth Sensors", "Hand Tracking", "Audio FX", "3D Mapping"]
 
 client:
-  name: "LEGO Discovery Centre"
+  name: "LEGOLAND Discovery Centre"
   logo: "/images/projects/LegoDiscoveryCenter_Logo-300x300.webp"
 
 overview_video_id: "LUEJi22K6Co"
 key_facts:
   - label: "Partner"
-    value: "seeper, creative technology studio"
+    value: "seeper, creative technology studio, who designed and built the hardware"
   - label: "Installed"
-    value: "5 tables at LEGO Discovery Centres worldwide"
+    value: "Six LEGOLAND Discovery Centres worldwide"
   - label: "Our role"
-    value: "Unity software, depth-camera hand tracking, projector calibration, sensor and operating-system R&D"
-  - label: "Hardware per table"
+    value: "All the software: Unity, depth-camera hand tracking, projector calibration, sensor and operating-system R&D"
+  - label: "Hardware per table (by seeper)"
     value: "PC, two projectors, depth camera, speakers, over 70 kg of LEGO"
   - label: "Themes"
     value: "Underwater, Dinosaur, Arctic"
@@ -41,7 +41,7 @@ key_facts:
 
 ![The dinosaur LEGO Playtable modelled in Unity, with its volcano, island scenery and an on-table instruction screen.](/images/projects/LegoPlaytable_Image_2-768x373.webp "The table rebuilt in Unity")
 
-![Entrance to a LEGO Discovery Centre with Chinese and English signage and a LEGO lion sculpture.](/images/projects/LegoPlaytable_Image_3-768x768.webp "One of the Discovery Centre sites")
+![Entrance to a LEGOLAND Discovery Centre with Chinese and English signage and a LEGO lion sculpture.](/images/projects/LegoPlaytable_Image_3-768x768.webp "One of the Discovery Centre sites")
 
 </div>
 
@@ -49,7 +49,7 @@ key_facts:
 
 ## The brief
 
-seeper asked us to write the software that would bring a physical LEGO table to life. Children build at the table with help from digital instructions; above them, a raised box holds the projectors, speakers and a depth camera. Our software had to turn the camera's view of children's hands into touch interactions, and play projected animations and sound that line up exactly with the LEGO underneath.
+seeper designed and built the tables and their hardware, and asked us to write the software that would bring them to life. Children build at the table with help from digital instructions; above them, a raised box holds the projectors, speakers and a depth camera. Our software had to turn the camera's view of children's hands into touch interactions, and play projected animations and sound that line up exactly with the LEGO underneath.
 
 It was also an R&D project. The Microsoft Kinect, the usual depth camera for this kind of work, was nearing end of life, so seeper wanted to know whether the Zed stereo camera could replace it, and whether Linux would run the installation more reliably than Windows.
 
@@ -83,7 +83,7 @@ Being able to tell a client which hardware to buy, and why, is part of the job w
 A physical table, here built from LEGO, with projectors above it that paint animation onto the exact shapes below. Add a depth camera and the projections react when people touch the table.
 
 **Did the tables reach real visitors?**
-Yes. Five tables were installed at LEGO Discovery Centres in several countries.
+Yes. The tables were installed at six LEGOLAND Discovery Centres around the world.
 
 **Can Unusual Technologies build installations that combine hardware and software?**
-Yes. We choose and test sensors, projectors and computers, write the real-time software, and calibrate it all on site. See also our [RAF Museum Debate Table](/projects/raf-museum/).
+Yes. Here seeper built the hardware and we wrote all the software, tested the sensors and calibrated the projectors. On the [RAF Museum Debate Table](/projects/raf-museum/) we replaced the hardware as well as the software.

@@ -31,6 +31,8 @@ Still planned: the health-tech page is the model the other service pages grow to
 
 **Service page** (`/services/<slug>/`, `layouts/services/single.html`): dark site theme (Douglas Kelly, 2026-11-30, provisional: matches the rest of the site until the light-theme question below is settled); hero with the summary; Markdown body ("What we do", "How we work" or "Beyond the build"); "Case studies" cards from the `projects` slugs, in the order listed, each with the project's image, title and overview (draft and unlisted projects skipped); contact button and an "All services" link. Copy uses only facts from the case studies.
 
+Service pages can carry their own visuals in the Markdown body: Real-time 3D holds the lighting, effects and character work from the retired Visual Effects and Characters and Animation case studies (Douglas Kelly, 2026-12-03).
+
 **Concept and Design** is `content/services/concept-and-design/` with `type: concept-and-design`, so it keeps its own layout and shows as a Services card.
 
 The only service page today is **Health Tech** (`/health-tech/`, also reached at `/health/` and `/co-design/`). It is not in any menu.

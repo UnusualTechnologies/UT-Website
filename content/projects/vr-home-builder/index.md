@@ -14,7 +14,7 @@ prominence: 28
 featured_image: "/images/projects/vr-home-builder.png"
 banner_image: "/images/projects/banners/vr-home-builder.webp"
 
-overview: "For a client, we built VR Home Builder, a Unity app for Oculus headsets that uses passthrough AR to let people trace the walls of their real surroundings, turn them into a true-to-scale 3D model, walk through it in VR and decorate it with their own NFT artworks."
+overview: "For a private client, we built VR Home Builder, a Unity app for Oculus headsets that uses passthrough AR to let people trace the walls of their real surroundings, turn them into a true-to-scale 3D model, walk through it in VR and decorate it with their own NFT artworks."
 
 technologies: ["Unity", "VR", "Passthrough AR", "Oculus", "Architectural visualisation", "NFT"]
 

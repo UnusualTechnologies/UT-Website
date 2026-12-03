@@ -13,12 +13,12 @@ prominence: 52
 featured_image: "/images/projects/abstract-painters.webp"
 banner_image: "/images/projects/banners/abstract-painters.webp"
 
-overview: "For a University of Hamburg Music and Theater research project led by Dr Konstantina Orlandatou on painting with sound, we took over a buggy student-built VR prototype in Unreal Engine and turned it into a stable VR artwork that talks to external sound systems over Open Sound Control (OSC), so the university could meet its research goals."
+overview: "For a Hamburg University of Music and Theatre (HfMT) research project led by Dr Konstantina Orlandatou on painting with sound, we took over a buggy student-built VR prototype in Unreal Engine and turned it into a stable VR artwork that talks to external sound systems over Open Sound Control (OSC), so the university could meet its research goals."
 
 technologies: ["Unreal Engine", "C++", "Blueprints", "VR", "HTC Vive Pro", "OSC", "Pure Data", "MIDI"]
 
 client:
-  name: "University of Hamburg"
+  name: "Hamburg University of Music and Theatre (HfMT)"
   logo: "/images/projects/HFMT_Logo-300x300.webp"
 
 overview_video_id: "y_7zK5KtHg0"
@@ -61,7 +61,7 @@ testimonial:
 
 ## The brief
 
-Researchers in music and theatre at the University of Hamburg, led by Dr Konstantina Orlandatou, were exploring the idea of painting with sound: a visitor in virtual reality (VR) shapes an abstract painting, and the shapes they handle make sound.
+Researchers at the Hamburg University of Music and Theatre (HfMT), led by Dr Konstantina Orlandatou, were exploring the idea of painting with sound: a visitor in virtual reality (VR) shapes an abstract painting, and the shapes they handle make sound.
 
 Students had built a first version in Unreal Engine using Blueprints, the engine's visual scripting system. It was basic and had bugs. The university needed it to become a stable program that could connect to the sound systems used in the research, so that the project could meet its wider research goals.
 

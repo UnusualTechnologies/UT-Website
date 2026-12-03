@@ -11,7 +11,7 @@ prominence: 22
 featured_image: "/images/projects/lovemore.webp"
 banner_image: "/images/projects/banners/lovemore.webp"
 
-overview: "For the creator of the dating sim Simgirls, we ported Lovemore, a relationship role-playing game, from the deprecated Adobe Flash to Adobe AIR, so it runs as a standalone executable and is available on itch.io, with new payments and analytics and long-standing bugs fixed."
+overview: "For The Victorians Investment Company, makers of the Simgirls series, we ported Lovemore, a relationship role-playing game, from the deprecated Adobe Flash to Adobe AIR, so it runs as a standalone executable and is available on itch.io, with new payments and analytics and long-standing bugs fixed."
 
 try_it:
   links:
@@ -23,7 +23,8 @@ technologies: ["Adobe Flash", "Adobe AIR", "ActionScript", "Game Porting", "Anal
 overview_video_id: "GgRT3KiTTsE"
 
 client:
-  name: "Simgirls"
+  name: "The Victorians Investment Company (Simgirls)"
+  website: "https://simgirls.itch.io/"
 
 key_facts:
   - label: "Who it's for"

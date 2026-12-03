@@ -14,7 +14,7 @@ prominence: 62
 featured_image: "/images/projects/co-play.jpg"
 banner_image: "/images/projects/banners/co-play.jpg"
 
-overview: "With researchers at the University of Sussex, we built Co-Play, an exercise game for people living with dementia that needs nothing but a webcam: players steer a kite by moving their arms, alone or with a partner, and every round ends in praise, whatever their physical or cognitive ability."
+overview: "With researchers at the University of Sussex, we built Co-Play, an exercise game for people living with dementia that needs nothing but an ordinary webcam, such as a laptop's built-in camera, and no setup: players steer a kite by moving their arms, alone or with a partner, and every round ends in praise, whatever their physical or cognitive ability."
 
 technologies: ["Unity", "Computer Vision", "Pose Detection", "Health & Wellbeing", "Research"]
 
@@ -29,7 +29,7 @@ key_facts:
   - label: "Our role"
     value: "Game design, accessible UX, computer-vision movement tracking, development"
   - label: "Equipment"
-    value: "A computer and a webcam; no wearables or controllers"
+    value: "Any ordinary webcam with default settings; no Kinect, wearables or controllers"
   - label: "Players"
     value: "One or two"
 ---
@@ -47,12 +47,13 @@ key_facts:
 
 ## The challenge
 
-Physical activity helps people living with dementia stay well, but many exercise games are built for fit, confident players, with scores that punish mistakes, complicated controls or wearable sensors. Researchers at the University of Sussex wanted a game that people living with dementia could pick up straight away and enjoy, whatever their mobility or memory, and that would give them a reason to move.
+Physical activity helps people living with dementia stay well, but many exercise games are built for fit, confident players, with scores that punish mistakes, complicated controls or wearable sensors. Researchers at the University of Sussex, working with an entrepreneur, wanted a game that people living with dementia could pick up straight away and enjoy, whatever their mobility or memory, and that would give them a reason to move. Strong studies suggest exercise can help people living with dementia; games aimed at a range of physical and mental abilities can get people moving who otherwise might not.
 
 ## What we built
 
 Co-Play is a kite game played with your body. The player stands in front of a webcam and moves their arms to steer a kite across the sky, collecting stars in a timed round.
 
+- **No special hardware.** Movement games usually need a Kinect or another motion-sensing camera. We prototyped Co-Play to work with any ordinary webcam, including a laptop's built-in camera, on default settings, so overworked carers and people living with dementia can start playing with as little fuss as possible.
 - **No equipment to wear.** Computer vision finds the player's body in the webcam image, separates it from the background and tracks the pose of their arms and shoulders. A small window shows players what the game can see.
 - **One or two players.** A partner, carer or grandchild can play alongside, which makes the session social as well as physical.
 - **Instructions in a single line:** "move your arms to steer the kite".
@@ -78,7 +79,7 @@ This builds on our wider work with people living with dementia, including [Co-Co
 A game you play by moving your body, designed so the exercise feels like play.
 
 **Does Co-Play need special hardware?**
-No. It runs on a computer with an ordinary webcam. There are no wearables, controllers or depth cameras.
+No. It works with any ordinary webcam, such as a laptop's built-in camera, with default settings. There is no Kinect, depth camera, wearable or controller, and no setup.
 
 **Can Unusual Technologies design games for people with health conditions?**
 Yes. We design with researchers and end users so that games and apps work for people with dementia, limited mobility or little experience of technology. See also [Co-Cog](/projects/co-cog/).

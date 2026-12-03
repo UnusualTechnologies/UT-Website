@@ -32,6 +32,8 @@ key_facts:
     value: "An AI-illustrated storybook, downloadable as a PDF"
   - label: "Platform"
     value: "Web (Unity), PHP back end"
+  - label: "Status"
+    value: "Built; user testing by the University of Surrey still to come"
 ---
 
 ![Tale Together process in four icons: two players talk, their speech is transcribed, AI processes it, and a storybook is produced.](/images/projects/process-diagram-1-1024x224.webp "From conversation to storybook")
@@ -76,6 +78,10 @@ Neither group should feel the game was made for the other. The interface is colo
 ## Learning through storytelling
 
 Telling a story with someone else is a lesson in itself: listening, building on another person's idea, finding words under gentle time pressure. For children it practises speaking and imagination with an adult who has time to listen. For older people it is a chance to share what they know and be valued for it. The finished storybook gives both players something to show for it, and a reason to meet again.
+
+## Where it stands
+
+We have built the platform and the first game. The University of Surrey is yet to test it with children and older people, so there are no results to report yet.
 
 ## Technology
 

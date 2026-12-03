@@ -11,25 +11,27 @@ prominence: 70
 featured_image: "/images/projects/breez-dental.png"
 banner_image: "/images/projects/banners/breez-dental.webp"
 
-overview: "For Bosco Dental Studio, a dental practice in Scotland, we designed and built Breez, a subscription service that listens to dental appointments through a dual-microphone set-up and writes the clinical notes with AI, so dentists spend less time on admin; it handles sensitive patient data to GDPR, HIPAA and GDC requirements."
+overview: "For Bosco Dental Studio, a dental practice in Scotland, we designed and built Breez, an AI note-taking service now on sale to dental practices, which listens to appointments through a dual-microphone set-up and, using an audio algorithm we invented, has structured clinical notes ready in under a minute, while handling patient data to GDPR, HIPAA and GDC requirements."
 
 technologies: ["AI", "Speech to text", "Audio processing", "Native", ".NET", "PHP", "Laravel"]
 
 client:
   name: "Bosco Dental Studio"
-  website: "https://www.breez-dental.com/"
+  website: "https://bree-z.com/"
 
 overview_video_id: "9dfGM5TgH0g"
 
 key_facts:
   - label: "Product"
-    value: "Breez, AI clinical note-taking for dentists, sold by subscription"
+    value: "Breez, AI clinical note-taking for dentists, on the market at bree-z.com"
   - label: "Our role"
     value: "Product design, audio R&D, desktop app, back end, AI integration, clinic trials"
+  - label: "Speed"
+    value: "Notes ready in under a minute on average, faster than competing services"
   - label: "Tested with"
     value: "3 dentists and about 50 patients, then a two-week field test"
   - label: "Platform"
-    value: "Windows desktop app (EV-signed installer), cloud back end"
+    value: "Cross-platform desktop app (Avalonia), shipped as an EV-signed Windows installer; Laravel back end"
   - label: "Data protection"
     value: "GDPR, HIPAA and GDC requirements"
 
@@ -64,7 +66,7 @@ Off-the-shelf transcription couldn't do it. A dental surgery is noisy, with dril
 
 ## What we built
 
-- **A Windows desktop app** that records the appointment and shows the notes when it ends. Several appointments can be processed side by side, and the dentist can correct a misheard term, then save and copy the notes into the practice's records.
+- **A desktop app**, built cross-platform with Avalonia and shipped to practices as an EV-signed Windows installer. It records the appointment, and the structured note is ready seconds after the dentist presses Stop. Several appointments can be processed side by side, and the dentist can correct a misheard term, then save and copy the notes into the practice's records.
 - **A dual-microphone set-up** with our own audio processing, which separates the dentist's voice from the patient's.
 - **Structured clinical notes**, including the complaint, findings, BPE scores, recall interval, risk classification and treatment plan.
 - **A back end that can switch AI providers.** We benchmarked speech-to-text services (FalAI, AssemblyAI, Deepgram) and language models (OpenAI, Claude, Gemini) for speed, accuracy, cost and their rules on medical use. Breez can move to a better or cheaper model without being rebuilt.
@@ -76,9 +78,15 @@ Every note and recording is processed and stored securely, and Breez was built t
 
 ## Proving it in real clinics
 
-Two questions had no answer at the start. Could two microphones reliably tell a dentist from a patient in a working surgery? And could the audio be processed in real time without losing clinical accuracy?
+Two questions had no answer at the start. Could two microphones reliably tell a dentist from a patient in a working surgery, even when both voices reach both microphones? And could the audio be processed fast enough to be useful without losing the context needed for accurate notes?
 
-We answered both with the people who would use Breez. A controlled trial with 3 dentists and about 50 patients showed the dual-microphone approach worked and gave a clear improvement. We then refined the real-time processing in the lab and took the best versions into a two-week field test in the practice. Breez went beyond the first version the client had planned, and the client funded further development.
+We answered both with the people who would use Breez. A controlled trial with several microphone types, 3 dentists and about 50 patients showed that two channels plus our own software logic told speakers apart far better than a single microphone.
+
+For speed, we invented a new audio processing algorithm. We tested each version in the lab against a benchmark dataset, measuring how fast it was and how accurate the notes were, then took the best versions into a two-week field test in the practice. The result: notes ready in under a minute on average, faster than competing services.
+
+## From trial to market
+
+Breez went from active development in the autumn to a full service rollout the following summer. It went beyond the first version the client had planned, and the client funded further work with us: quality-of-life improvements and more dental topics in the admin system. Breez is now sold to dental practices at [bree-z.com](https://bree-z.com/), with wireless microphones supplied, and works alongside practice software such as Open Dental, Dentrix, Eaglesoft and Dentally.
 
 ## Working with the practice
 
@@ -88,9 +96,9 @@ Bosco Dental Studio first hired us to build a [reception triage tool](/projects/
 
 | Part | Technology |
 |---|---|
-| Desktop app | .NET, Windows, EV-signed MSI installer |
-| Audio | Dual-microphone capture, custom speaker separation and real-time processing |
-| Back end | PHP (Laravel), multi-tenant web app |
+| Desktop app | .NET with Avalonia (cross-platform), EV-signed Windows MSI installer |
+| Audio | Dual-microphone capture, custom speaker separation, our own audio processing algorithm |
+| Back end | PHP (Laravel), Filament admin, multi-tenant web app |
 | Speech to text | FalAI, AssemblyAI, Deepgram |
 | Note writing | OpenAI, Claude, Gemini |
 

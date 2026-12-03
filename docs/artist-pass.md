@@ -13,7 +13,6 @@ These are old WordPress thumbnails that look blurry at the sizes the site now sh
 | dreamers-tower | the 5 boss carousel images | 150×150 px, and no larger versions on disk |
 | co-cog | app screenshots | about 147×300 px |
 | f-effect | all 5 images | 300 px |
-| characters-animation | `Side-300x300.webp`, `Back-300x300.webp` | 300 px |
 | isles-of-generation | "Generation Example", "A Large world" | about 17 KB each, against 1.4–2 MB for the others |
 | popup-view | the two 2022 screenshots | low-resolution video stills |
 
@@ -29,8 +28,6 @@ These are old WordPress thumbnails that look blurry at the sizes the site now sh
 | vr-home-builder | image captioned "VR Home Builder" | The caption says nothing about the image |
 | escg-beacons | `escg-beacons-2` | Lower-resolution near-duplicate of `escg-beacons-3` |
 | escg-beacons | `escg-beacons-beacon.jpg` | 3072×4080, far larger than needed |
-| characters-animation | `Front-Render_01.webp` | Used as the overview image and again as the first body image |
-| ai-tools | `ai-tools.webp`, `AI_ProjectCard.webp` | Featured and overview images are identical |
 | oceanx | overview image (`vlcsnap…png`) | No longer shown since the OceanX pages merged (2026-11-30); compress only if reused |
 | tale-together | example story image | The title in the artwork is misspelt "Brillant" |
 

@@ -1,5 +1,7 @@
 # Case study audit
 
+> Retired on 2026-12-03 and folded into the Services pages: ai-tools, blockchain-lottery, characters-animation, visual-effects. Notes about them below are history.
+
 Done on 2026-11-26 while every case-study image was given a description (alt text). Use it as the to-do list for the case-study rewrite.
 
 The goal for each case study is **a video, a video description or transcript, and a client quote**. No page has a video description or transcript yet, so that column is left out of the table.
@@ -9,16 +11,13 @@ The goal for each case study is **a video, a video description or transcript, an
 | Project | Video | Client quote | Notes |
 |---|---|---|---|
 | abstract-painters | Yes, plus a testimonial video | Video only, no written quote | |
-| ai-tools | No (has 4 audio clips) | No | In-house |
 | aquamarina | Yes | No | In-house |
 | augmented-reality-business-card | Yes, plus an extra raw embed | No | In-house |
 | blaze-the-maze | Yes | No | |
-| blockchain-lottery | No | No | In-house |
 | bosco-dental-studio | Yes | Video only, no written quote | The owners' quote on the Breez page is about this tool |
 | botsworth | No | No | In-house |
 | bowling-vfx | No (4 raw videos) | No | Draft |
 | breez-dental | Yes | Yes, but it's about Bosco's reception tool | Pull quote changed to a general one on 2026-11-28; the page now says the video is about the reception tool |
-| characters-animation | No YouTube (6 self-hosted loops) | No | Showcase |
 | co-cog | Yes, plus a testimonial video | Yes (Nyangi Gityamwi, University of Surrey) | |
 | co-play | Yes | No | Body text written 2026-11-28 |
 | dreamers-tower | Yes | No | Game jam |
@@ -40,7 +39,6 @@ The goal for each case study is **a video, a video description or transcript, an
 | tale-together | Yes | No | |
 | the-north-pole-escape | No (only a link to the old Flash game) | No | |
 | the-tarot-experience | Yes, plus a testimonial video | Yes (Adam Malone, Astrolabe Immersive) | |
-| visual-effects | No YouTube (4 self-hosted loops) | No | Showcase |
 | vr-home-builder | Yes | No | |
 
 **Summary:** 27 of 37 have a YouTube video, and 7 have a written client quote (one of them is on the wrong page). None has a video description or transcript.

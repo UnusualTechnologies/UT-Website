@@ -6,50 +6,40 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 ## Priority pages
 
-**Breez Dental**
-- Weak in: regulation (MHRA), market success.
-- What did we work out about the MHRA (e.g. whether Breez is a medical device)?
-- What is the custom audio algorithm faster than, and by how much? A measured comparison.
-- Is Breez still on the market? Cortex says the project is stopping. Subscriber or practice numbers?
+**Breez Dental** (answered 2026-12-03: on the market at bree-z.com; our own algorithm, notes in under a minute, faster than competitors; Avalonia desktop app)
+- Weak in: regulation (MHRA) — skipped for now.
+- A measured speed comparison with named competitors would make the "faster" claim checkable.
+- Subscriber or practice numbers?
 
-**Co-Play**
-- Weak in: co-design and end-user work, results. No quote.
-- What does "prototype new movement" mean?
-- Was it tested with people living with dementia? Workshops like Co-Cog's?
+**Co-Play** (answered 2026-12-03: prototyped to work with any ordinary webcam, no Kinect; University of Sussex with an entrepreneur)
+- Weak in: user testing results. No quote (none coming).
 
-**Tale Together**
-- Weak in: results, end-user work. No quote.
-- Was it piloted with care homes and schools? Feedback or a quote from Surrey?
+**Tale Together** (answered 2026-12-03: built; Surrey yet to test it; no feedback yet)
+- Update the page once Surrey has tested it.
 
-**LEGO Playtables**
-- Weak in: results. No quote.
-- Did we do any hardware work, or was the build all seeper's? Can we name the sites and countries?
+**LEGO Playtables** (answered 2026-12-03: seeper did all hardware, we did all software; six LEGOLAND Discovery Centres)
+- Countries not known. No quote (none coming).
 
-**Friendly Fox Adventures**
-- Where was AI used? The old page mentioned it without saying how.
+**Friendly Fox Adventures** (answered 2026-12-03: AR, no AI; the page doesn't mention AI)
 - Downloads, trail numbers, names of later partner trails?
 
-**The Tarot Experience VR**
-- Which "VR Awards", and what year?
+**The Tarot Experience VR** (answered 2026-12-03: finalist, VR Experience of the Year, VR Awards 2023 by AIXR, found online)
 
-**Seaweeds' Scrambled Spell**
-- Can we name Haven publicly? (Done: Haven named, Business Creative as client.) A quote, player numbers?
+**Seaweeds' Scrambled Spell**: Haven named, Business Creative as client. Player numbers? No quote (none coming).
 
-**OceanX Digital Twin** (merged with the prototype page, 2026-11-30)
-- Years for the UN Ocean Conference (prototype) and the OceanX Singapore summit (Digital Twin): left out of the page for now.
-- Weak in: "big charitable organisation" (no figures on OceanX's scale), client voice.
-- A quote from OceanX; who we work with there.
-- Digital Twin: start date, number of sites or datasets, who uses it, is it public?
+**OceanX Digital Twin** (answered 2026-12-03: UN Ocean Conference 2025, Singapore summit 2026)
+- Client quote: awaited from OceanX; add it when it arrives.
+- Figures on OceanX's scale; Digital Twin start date, number of sites or datasets, who uses it, is it public?
 
-**RAF Museum Debate Table**: now framed as repeat funding until the whole original build was replaced (2026-11-30). Confirm: did "replaced all of it" include hardware, or the software only?
+**RAF Museum Debate Table**: answered 2026-12-03: we replaced both hardware and software. No questions.
 
 **Co-Cog**: strong. No questions.
 
 ## Other client pages
 
-**Abstract Painters**: Is the client the University of Hamburg or the Hamburg University of Music and Theatre (logo file `HFMT_Logo`)? Written quote or transcript of the testimonial video? Was the work exhibited?
+**Abstract Painters**: client is the Hamburg University of Music and Theatre (HfMT), probable (2026-12-03). Written quote or transcript of the testimonial video? Was the work exhibited?
 
-**Bosco Dental Studio**: Dates; is the tool still in use (Cortex marks the repo dormant)? Overview video and testimonial video are the same (KnDEyLdO9lk): drop one?
+**Bosco Dental Studio**: Dates; is the tool still in use (Cortex marks the repo dormant)? Duplicate video (KnDEyLdO9lk): Douglas will fix it.
 
 **Bowling VFX** (draft): What exactly did we make, when, did it open, a quote from Teq4?
 
@@ -59,7 +49,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Lost Horizon**: What does the 4.36 million figure measure, and did we build that festival? Did the twin launch after beta? Headsets, motion tech, avatar designers?
 
-**Lovemore**: Did it ship on Steam? Client's real name and website (the wrong Tarot URL was removed)? Which payment and analytics services?
+**Lovemore**: client is The Victorians Investment Company Inc. (Simgirls series); the game is on itch.io (simgirls.itch.io/lovemore), not Steam; the Steam app 1082860 is a different Simgirls game (2026-12-03). Which payment and analytics services? Dates, sales?
 
 **Mere Mortals**: (pilot, not re-reviewed.)
 
@@ -69,11 +59,9 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Tarot web reading** (now a section of the Tarot VR page): Period the figures (2,500 questions, 3,000+ sessions, 800–900 returning users) cover; email sign-ups; launch date.
 
-**VR Home Builder**: Who was the client, or was it a prototype? Year, headset, user testing?
+**VR Home Builder**: client was a private individual, not a business; don't name him (2026-12-03). Year, headset, user testing?
 
 ## In-house pages
-
-**AI Tools** — FLAGGED FOR RETIREMENT (Douglas Kelly, 2026-11-30): old and no longer impressive. Plan: retire the case study; its useful points may feed the AI tools and web platforms service page. Not changed yet. Previous questions: Were the illustrations for Co-Cog? Is this 2023 write-up still worth showing, or should it cover current AI work?
 
 **Aquamarina**: Who built it, when, is it playable, was it reused in client work?
 
@@ -81,11 +69,7 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **Blaze The Maze**: Steam release date, store links for "try it", player numbers?
 
-**Blockchain Lottery**: Date; any Web3 client work since; should the page stay live? Cortex wrongly says the winner is picked automatically (the page says the owner picks).
-
 **Botsworth**: When built and retired; time saved; which GPT model; Python and Node.js or JavaScript (Cortex)?
-
-**Characters and Animation**: Which client projects used this work? Tools (a file name suggests Unreal Engine 5)? Who made it, when?
 
 **Dreamers Tower**: Who made it, art and music credits, number of jam entries, free to play?
 
@@ -97,10 +81,10 @@ Working list for iterating the case studies on `dev` (started 2026-11-29). Each 
 
 **The North Pole Escape**: Was it released (page says "Coming Soon")? Year, art credits, framework reused?
 
-**Visual Effects**: Which projects were the scenes made for? Videos made in Unity? Any example behind the "AAA games" tag?
+## Retired 2026-12-03
+
+AI Tools, Blockchain Lottery, Visual Effects, and Characters and Animation are no longer case studies. Their content moved to the Services pages (visuals and characters to Real-time 3D; AI and Web3 points to AI tools and web platforms), and their URLs redirect there.
 
 ## Cortex corrections to make
 
-- Blockchain Lottery: owner picks the winner, not automatic.
-- Seaweeds' Scrambled Spell: venue is Haven holiday parks, through Business Creative.
-- Breez: is it still on the market (Cortex says stopping)?
+- Sent to Cortex on 2026-12-03 with all the answers above.

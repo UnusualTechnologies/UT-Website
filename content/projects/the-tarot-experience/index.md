@@ -35,8 +35,8 @@ key_facts:
     value: "Performance optimisation, visual effects, new features, analytics and feedback, store publishing, then an AI reading website, then marketing"
   - label: "Working together"
     value: "Hired again and again: each job that went well led to the next"
-  - label: "Award"
-    value: "Runner-up, Best Lifestyle Experience, Meta Horizon Start Developer Competition 2025"
+  - label: "Awards"
+    value: "Finalist, VR Experience of the Year, VR Awards 2023; runner-up, Best Lifestyle Experience, Meta Horizon Start Developer Competition 2025"
   - label: "Free AI reading site"
     value: "2,500 questions asked, over 3,000 sessions, 800 to 900 returning users"
   - label: "Marketing result"
@@ -140,7 +140,7 @@ With the core work done, Astrolabe extended our work into a freer, creative phas
 
 ## Launch
 
-We published the experience on the Meta Quest store, starting with App Lab, and on Steam. It reached the finals of the VR Awards and was runner-up for Best Lifestyle Experience in Meta's Horizon Start Developer Competition 2025.
+We published the experience on the Meta Quest store, starting with App Lab, and on Steam. It was a finalist for VR Experience of the Year at the VR Awards 2023 and was runner-up for Best Lifestyle Experience in Meta's Horizon Start Developer Competition 2025.
 
 Astrolabe was happy with the work, and that led to more.
 

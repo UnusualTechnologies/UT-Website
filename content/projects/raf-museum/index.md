@@ -12,7 +12,7 @@ prominence: 90
 featured_image: "/images/projects/raf-museum.webp"
 banner_image: "/images/projects/banners/raf-museum.webp"
 
-overview: "The RAF Museum's interactive Debate Table, a large octagonal touchscreen run by nine projectors and eight touch foils, had lagged and crashed since it was installed in 2018; we found the fault deep in a third-party touch library and fixed it, and the museum, impressed, kept funding further jobs until we had replaced all of the original build."
+overview: "The RAF Museum's interactive Debate Table, a large octagonal touchscreen run by nine projectors and eight touch foils, had lagged and crashed since it was installed in 2018; we found the fault deep in a third-party touch library and fixed it, and the museum, impressed, kept funding further jobs until we had replaced all of the original build, hardware and software."
 
 technologies: ["Unity", "Multi-touch", "Projection Mapping", "Multi-Screen", "Concurrency", "AV hardware"]
 
@@ -32,7 +32,7 @@ key_facts:
   - label: "Load"
     value: "Over 120 simultaneous touches across 8 displays"
   - label: "Working together"
-    value: "Repeat funding: several jobs, mid 2024 to March 2026, until all of the original build was replaced"
+    value: "Repeat funding: several jobs, mid 2024 to March 2026, until all of the original hardware and software was replaced"
 
 testimonial:
   quote: "They just know their stuff and I was really impressed. We will definitely work with Unusual Technologies again."
@@ -86,7 +86,7 @@ We went through the library's source, found the unsafe sections and rewrote them
 
 This wasn't one big contract. The museum first brought us in with a budget to make the table stable. Fixing the software was the priority, but it also had a list of improvements it wanted. We were open about what each budget could cover, advised on the hardware and the wider system, and planned the work around access to the gallery.
 
-The museum was impressed with the first fix, so it found further funding and brought us back, and then again. Each job tackled more of the original system, until, job by job, we had replaced all of the original build. In one of those jobs we replaced a failing AV server on site: we moved the existing graphics card into the new machine, reused the power, AV and network cabling, and returned the old chassis to the museum rather than scrapping it. The visit followed a written risk assessment and method statement.
+The museum was impressed with the first fix, so it found further funding and brought us back, and then again. Each job tackled more of the original system, until, job by job, we had replaced all of the original build, both hardware and software. In one of those jobs we replaced a failing AV server on site: we moved the existing graphics card into the new machine, reused the power, AV and network cabling, and returned the old chassis to the museum rather than scrapping it. The visit followed a written risk assessment and method statement.
 
 As the museum's Digital Interpretation Manager put it, "they just know their stuff and I was really impressed".
 
@@ -108,7 +108,7 @@ Yes. The RAF Museum's Debate Table had defeated its original developers for year
 A thread-safety flaw in the open-source TouchScript library. With over 120 touches arriving from eight devices, its data became corrupted and the game crashed.
 
 **Was this one project?**
-No. It was several separately funded jobs from mid 2024 to March 2026. The museum kept bringing us back because each one worked, until we had replaced all of the original build.
+No. It was several separately funded jobs from mid 2024 to March 2026. The museum kept bringing us back because each one worked, until we had replaced all of the original hardware and software.
 
 **Do you work with museum hardware on site?**
 Yes. We advise on hardware, replace failing machines and reuse what is already installed where we can, under a written risk assessment.

@@ -84,4 +84,4 @@ The moving patterns of light on surfaces under or near water, made by sunlight p
 Ray-tracing is physically accurate but costly. Animated textures, light cookies and particles gave a convincing look without that computing cost.
 
 **Can Unusual Technologies create realistic visual effects for games?**
-Yes. We write custom shaders and effects in Unity and other engines. See also our [visual effects](/projects/visual-effects/) work.
+Yes. We write custom shaders and effects in Unity and other engines. See also our [real-time 3D and visual effects](/services/real-time-3d-and-digital-twins/) work.

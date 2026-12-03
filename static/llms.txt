@@ -40,10 +40,11 @@ We develop creative digital products including games, apps, VR/AR experiences, i
 
 ## Selected Projects
 
-- Co-Cog: Cognitive monitoring app for early-stage dementia, developed with NHS and university researchers
-- LEGO Playtables: Interactive play experiences for LEGO
-- RAF Museum: Digital experience for the Royal Air Force Museum
-- OceanX: Marine exploration interactive experience
-- Lost Horizon: Virtual festival experience
-- The Tarot Experience: VR tarot reading experience
-- Botsworth: AI-powered conversational bot
+- [Co-Cog](https://unusualtechnologies.com/projects/co-cog/): accessible memory and wellbeing app for people living with early-stage dementia, co-developed with the Universities of Kent, Surrey and Sussex and NHS clinicians
+- [Breez](https://unusualtechnologies.com/projects/breez-dental/): AI clinical note-taking for dentists, now on the market at bree-z.com
+- [OceanX Digital Twin](https://unusualtechnologies.com/projects/oceanx/): real-time 3D globe of OceanX's ocean data, shown at the OceanX Singapore summit 2026
+- [LEGO Playtables](https://unusualtechnologies.com/projects/lego-playtables/): software for projection-mapped LEGO play tables at six LEGOLAND Discovery Centres
+- [RAF Museum Debate Table](https://unusualtechnologies.com/projects/raf-museum/): rescued and progressively replaced a multi-touch museum exhibit
+- [The Tarot Experience VR](https://unusualtechnologies.com/projects/the-tarot-experience/): VR optimisation, publishing, AI reading site and marketing for Astrolabe Immersive
+- [Co-Play](https://unusualtechnologies.com/projects/co-play/): webcam-only exercise game for people living with dementia
+- [UT Hub](https://unusualtechnologies.com/projects/ut-hub/): our own project management and client portal platform

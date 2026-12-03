@@ -79,4 +79,4 @@ We provided technical art and visual effects in Unity, using shaders to create t
 Teq4, who built the Cyber Bowling experience in Saudi Arabia.
 
 **Can Unusual Technologies create visual effects for attractions?**
-Yes. We write shaders and real-time effects for games and physical attractions. See our [Visual Effects](/projects/visual-effects/) work and the [LEGO Playtables](/projects/lego-playtables/).
+Yes. We write shaders and real-time effects for games and physical attractions. See our [real-time 3D and visual effects](/services/real-time-3d-and-digital-twins/) work and the [LEGO Playtables](/projects/lego-playtables/).
