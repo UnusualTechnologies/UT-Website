@@ -13,7 +13,7 @@ prominence: 100
 featured_image: "/images/projects/lego-playtables.webp"
 banner_image: "/images/projects/banners/lego-playtables.webp"
 
-overview: "With the creative studio seeper, we wrote the software for projection-mapped LEGO play tables installed in six LEGOLAND Discovery Centres around the world: depth cameras track children's hands, so touching the real LEGO scene sets off animations and sound projected onto it."
+overview: "Working with a creative technology studio, we wrote the software for projection-mapped LEGO play tables installed in six LEGOLAND Discovery Centres around the world: depth cameras track children's hands, so touching the real LEGO scene sets off animations and sound projected onto it."
 
 technologies: ["Unity", "Projection Mapping", "Depth Sensors", "Hand Tracking", "Audio FX", "3D Mapping"]
 
@@ -24,12 +24,12 @@ client:
 overview_video_id: "LUEJi22K6Co"
 key_facts:
   - label: "Partner"
-    value: "seeper, creative technology studio, who designed and built the hardware"
+    value: "A creative technology studio, who designed and built the hardware"
   - label: "Installed"
     value: "Six LEGOLAND Discovery Centres worldwide"
   - label: "Our role"
     value: "All the software: Unity, depth-camera hand tracking, projector calibration, sensor and operating-system R&D"
-  - label: "Hardware per table (by seeper)"
+  - label: "Hardware per table (by our partner studio)"
     value: "PC, two projectors, depth camera, speakers, over 70 kg of LEGO"
   - label: "Themes"
     value: "Underwater, Dinosaur, Arctic"
@@ -49,9 +49,9 @@ key_facts:
 
 ## The brief
 
-seeper designed and built the tables and their hardware, and asked us to write the software that would bring them to life. Children build at the table with help from digital instructions; above them, a raised box holds the projectors, speakers and a depth camera. Our software had to turn the camera's view of children's hands into touch interactions, and play projected animations and sound that line up exactly with the LEGO underneath.
+A creative technology studio designed and built the tables and their hardware, and asked us to write the software that would bring them to life. Children build at the table with help from digital instructions; above them, a raised box holds the projectors, speakers and a depth camera. Our software had to turn the camera's view of children's hands into touch interactions, and play projected animations and sound that line up exactly with the LEGO underneath.
 
-It was also an R&D project. The Microsoft Kinect, the usual depth camera for this kind of work, was nearing end of life, so seeper wanted to know whether the Zed stereo camera could replace it, and whether Linux would run the installation more reliably than Windows.
+It was also an R&D project. The Microsoft Kinect, the usual depth camera for this kind of work, was nearing end of life, so the studio wanted to know whether the Zed stereo camera could replace it, and whether Linux would run the installation more reliably than Windows.
 
 ## What we built
 
@@ -86,4 +86,4 @@ A physical table, here built from LEGO, with projectors above it that paint anim
 Yes. The tables were installed at six LEGOLAND Discovery Centres around the world.
 
 **Can Unusual Technologies build installations that combine hardware and software?**
-Yes. Here seeper built the hardware and we wrote all the software, tested the sensors and calibrated the projectors. On the [RAF Museum Debate Table](/projects/raf-museum/) we replaced the hardware as well as the software.
+Yes. Here our partner studio built the hardware and we wrote all the software, tested the sensors and calibrated the projectors. On the [RAF Museum Debate Table](/projects/raf-museum/) we replaced the hardware as well as the software.

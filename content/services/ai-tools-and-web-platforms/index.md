@@ -11,7 +11,7 @@ aliases:
 
 ## What we do
 
-- **AI products for professionals.** Breez listens to dental appointments through a dual-microphone set-up and writes structured clinical notes, built to GDPR, HIPAA and GDC requirements.
+- **AI products for professionals.** Breez listens to dental appointments through a dual-microphone set-up and has structured clinical notes ready in under a minute on average. It is designed to help practices meet their UK GDPR duties and the GDC Standards.
 - **Choosing and switching AI providers.** We benchmark speech-to-text services and language models (OpenAI, Claude, Gemini and others) for accuracy, speed, cost and rules on medical use, and build back ends that can switch between them.
 - **Generative AI for audiences.** A free GPT-4 tarot reading site for The Tarot Experience VR drew 2,500 questions and over 3,000 sessions while collecting leads.
 - **AI agents with a person in charge.** In UT Hub, our own platform, AI agents edit documents and review bug reports, and nothing changes until a person approves it.

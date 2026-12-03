@@ -11,7 +11,7 @@ prominence: 70
 featured_image: "/images/projects/breez-dental.png"
 banner_image: "/images/projects/banners/breez-dental.webp"
 
-overview: "For Bosco Dental Studio, a dental practice in Scotland, we designed and built Breez, an AI note-taking service now on sale to dental practices, which listens to appointments through a dual-microphone set-up and, using an audio algorithm we invented, has structured clinical notes ready in under a minute, while handling patient data to GDPR, HIPAA and GDC requirements."
+overview: "For Bosco Dental Studio, a dental practice in Scotland, we designed and built Breez, an AI note-taking service now on sale to dental practices, which listens to appointments through a dual-microphone set-up and, using an audio algorithm we invented, has structured clinical notes ready in under a minute on average. It is designed to help practices meet their UK GDPR duties and the GDC Standards."
 
 technologies: ["AI", "Speech to text", "Audio processing", "Native", ".NET", "PHP", "Laravel"]
 
@@ -32,8 +32,10 @@ key_facts:
     value: "3 dentists and about 50 patients, then a two-week field test"
   - label: "Platform"
     value: "Cross-platform desktop app (Avalonia), shipped as an EV-signed Windows installer; Laravel back end"
+  - label: "Hardware"
+    value: "Two 17 g wireless microphones, 200 m range, six hours per charge, plug-and-play USB-C receiver"
   - label: "Data protection"
-    value: "GDPR, HIPAA and GDC requirements"
+    value: "Designed for UK GDPR duties and the GDC Standards; data stored in the UK and EU, encrypted in transit and at rest"
 
 testimonial:
   quote: "They were bouncing ideas back and forth, asking us for our opinion about design features as well as functionality of the product."
@@ -74,7 +76,7 @@ Off-the-shelf transcription couldn't do it. A dental surgery is noisy, with dril
 
 ## Built for patient data
 
-Every note and recording is processed and stored securely, and Breez was built to GDPR, HIPAA and GDC requirements. The desktop app ships as an EV-signed installer, so practice IT teams can trust where it came from.
+Breez is designed to help practices meet their UK GDPR duties and the GDC Standards. Data is stored and processed in the UK and the EU, encrypted in transit and at rest, and staff access to recordings, transcripts and notes is logged. Patients' names and other identifying details are removed from transcripts and notes, audio recordings are deleted 30 days after recording, and data is never used for marketing or to train AI models. Clinicians confirm once a day in the app that patients have been told and asked for permission, as the GDC requires. The desktop app ships as an EV-signed installer, so practice IT teams can trust where it came from.
 
 ## Proving it in real clinics
 
@@ -86,7 +88,7 @@ For speed, we invented a new audio processing algorithm. We tested each version 
 
 ## From trial to market
 
-Breez went from active development in the autumn to a full service rollout the following summer. It went beyond the first version the client had planned, and the client funded further work with us: quality-of-life improvements and more dental topics in the admin system. Breez is now sold to dental practices at [bree-z.com](https://bree-z.com/), with wireless microphones supplied, and works alongside practice software such as Open Dental, Dentrix, Eaglesoft and Dentally.
+Breez went from active development in the autumn to a full service rollout the following summer. It went beyond the first version the client had planned, and the client funded further work with us: quality-of-life improvements and more dental topics in the admin system. Breez is now sold to dental practices at [bree-z.com](https://bree-z.com/) as a subscription with a 30-day free trial. Each practice gets two 17 g wireless microphones, one for the dentist and one by the patient's chair, with a 200 m range and six hours of recording per charge, plus a plug-and-play USB-C receiver for any Windows PC. Drill and suction noise is filtered out in real time. Notes are copied into the practice's own software, and Breez works alongside Open Dental, Software of Excellence, Dentally, Carestream Dental, Systems for Dentists, Dentrix and Eaglesoft. The aim is to save each dental professional more than five hours a week.
 
 ## Working with the practice
 
@@ -108,7 +110,7 @@ Bosco Dental Studio first hired us to build a [reception triage tool](/projects/
 It records a dental appointment, separates the dentist's voice from the patient's, and writes structured clinical notes with AI.
 
 **How is patient data protected?**
-Notes and recordings are processed and stored securely, to GDPR, HIPAA and GDC requirements.
+Breez is designed to help practices meet their UK GDPR duties and the GDC Standards. Data is stored in the UK and the EU, encrypted in transit and at rest, identifying details are removed from transcripts and notes, audio is deleted after 30 days, and nothing is used to train AI models.
 
 **Can Unusual Technologies build health software that handles patient data?**
 Yes. We have built clinical tools for dental practices and the NHS, tested them with the clinicians and patients who use them, and designed them around data-protection rules. See also [Co-Cog](/projects/co-cog/).

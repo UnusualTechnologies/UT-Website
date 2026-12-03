@@ -106,4 +106,4 @@ It guides a receptionist through a patient's phone call and gives the urgency, a
 The finished tool was delivered within 8 days.
 
 **Can Unusual Technologies build software for health practices?**
-Yes. For the same practice we went on to build [Breez](/projects/breez-dental/), which writes clinical notes with AI and handles patient data to GDPR, HIPAA and GDC requirements.
+Yes. For the same practice we went on to build [Breez](/projects/breez-dental/), which writes clinical notes with AI and is designed to help practices meet their UK GDPR duties and the GDC Standards.
