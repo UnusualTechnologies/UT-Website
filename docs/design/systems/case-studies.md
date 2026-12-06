@@ -58,6 +58,17 @@ Planned, agreed and not built yet:
 - Shared messages every case study carries where the facts allow (Douglas Kelly, 2026-11-28): strong for search and AI; UT as design specialists who learn complex fields in science, technology, medicine, engineering and industry; skilled in UX/UI, visualisation, gamification and pedagogy, including sensitive health apps and data; a highly specialised expert team; a personal touch that goes beyond the build (marketing, analytics, interviewing end users and client teams). Each page stresses what fits its project, e.g. end-user work and regulation for health. Shown through facts, not adjectives like "elite". Where a page can't show one, it is flagged to Douglas rather than claimed.
 - Every claim comes from the page, Cortex or the images; anything unconfirmed is left out.
 
+**Writing rules** (Douglas Kelly, 2026-12-06, collected from the 2026-11 rewrite)
+- UK English; plain, concrete sentences. No marketing words ("cutting-edge", "seamless", "revolutionary", "prime example") and no rhetorical questions.
+- In-house work: the overview starts "As an in-house R&D project, we built…".
+- Questions section: 2–3 short bold Q&As; the last is usually "Can Unusual Technologies …?" with a link to a related project.
+- Keep every existing image and its alt text, and any client testimonial word for word. Keep useful technical detail, shortened. Remove empty sections.
+- Where sources disagree, prefer Cortex and note the conflict in `docs/case-study-questions.md`.
+- Repeat work is told as the client choosing to come back because the work was good (e.g. Tarot, RAF), not as one big project.
+- Don't publish details of a client's own infrastructure (server, storage or hosting names).
+- Private individuals are not named or described; say "a private client".
+- We don't ask clients for quotes; use what we have or wait for one already promised.
+
 **Status**
 
 | `status` | Grid | Page |
