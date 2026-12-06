@@ -57,9 +57,16 @@
         </ul>
         {{ end }}
         {{ with .note }}<p class="starting-point-note">{{ . }}</p>{{ end }}
-        {{ with $bookingURL }}
-        <a href="{{ . }}" class="btn starting-point-book" target="_blank" rel="noopener">Book a call</a>
-        {{ end }}
+        {{/* "Pay now" shows only when the offer has a pay_url (a Stripe Payment Link); "Book a call" then becomes the secondary button */}}
+        {{ $payURL := .pay_url }}
+        <div class="starting-point-actions">
+          {{ with $payURL }}
+          <a href="{{ . }}" class="btn" target="_blank" rel="noopener">Pay now</a>
+          {{ end }}
+          {{ with $bookingURL }}
+          <a href="{{ . }}" class="btn{{ if $payURL }} btn-secondary{{ end }}" target="_blank" rel="noopener">Book a call</a>
+          {{ end }}
+        </div>
       </div>
       {{ end }}
     </div>
