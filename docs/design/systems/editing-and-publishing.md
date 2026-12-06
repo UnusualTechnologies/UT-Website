@@ -51,4 +51,4 @@ Cloudflare builds the `dev` branch as the review version of the site at https://
 ## Open questions
 
 - CMS edits commit straight to `main`, so they skip review on `dev` and `dev` falls behind. Point the CMS at `dev` instead? (bootstrap, 2026-11-26)
-- Cloudflare builds with Hugo 0.157.0, older than local machines (0.163). Raise it so local and live builds match? (2026-11-27)
+- Cloudflare builds with Hugo 0.157.0, older than local machines (0.163). Raise it so local and live builds match? (2026-11-27) Templates now use `hugo.Data`, which builds on 0.157.0 and on current Hugo, where `.Site.Data` no longer exists. What remains is raising `HUGO_VERSION` in Cloudflare (preview first), then moving `languageCode` / `.Site.LanguageCode` to `locale` / `.Site.Language.Locale`, which needs Hugo 0.158 or later. (Douglas, 2026-12-06)

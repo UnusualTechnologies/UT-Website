@@ -19,7 +19,7 @@ Hugo static site for [Unusual Technologies](https://unusualtechnologies.com/). N
 **Content flows from three sources into HTML:**
 
 1. `content/` — Markdown files with YAML front matter. Projects live in `content/projects/<slug>/index.md` (page bundles). Each project front matter drives the case study page and the projects grid card.
-2. `data/*.yaml` — Shared structured data (team, clients, awards, testimonials, values, contact CTAs). Each file has a top-level `items` list. Templates access these via `.Site.Data.<filename>.items`.
+2. `data/*.yaml` — Shared structured data (team, clients, awards, testimonials, values, contact CTAs). Each file has a top-level `items` list. Templates access these via `hugo.Data.<filename>.items` (`.Site.Data` was removed in Hugo after 0.157).
 3. `hugo.toml` — Site-wide settings: title, email, phone, social URLs, booking URLs, nav menus. Not editable through the CMS.
 
 **Templates (`layouts/`):**

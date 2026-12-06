@@ -13,7 +13,7 @@
     </div>
 
     <div class="flip-boxes">
-      {{ range .Site.Data.contact_ctas.items }}
+      {{ range hugo.Data.contact_ctas.items }}
         {{ $url := .url }}
         {{ if and .url_param (not .url) }}
           {{ $url = index $.Site.Params (lower .url_param) }}

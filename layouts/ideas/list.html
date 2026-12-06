@@ -21,7 +21,7 @@
           </tr>
         </thead>
         <tbody>
-          {{ range .Site.Data.leaderboard.items }}
+          {{ range hugo.Data.leaderboard.items }}
           <tr data-name="{{ lower .name }}">
             <td>{{ .rank }}</td>
             <td>{{ .name }}</td>
