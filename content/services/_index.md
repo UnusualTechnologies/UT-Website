@@ -6,7 +6,7 @@ starting_points_intro: "Every project starts with a free call. After that, these
 # pay_url: paste the offer's Stripe Payment Link to show a "Pay now" button; leave empty to show only "Book a call".
 starting_points:
   - name: "UT Blueprint"
-    pay_url: ""
+    pay_url: "https://buy.stripe.com/8x2dR99yqcJO0sHfe0cfK00"
     price: "£3,500 + VAT"
     for: "A new app, platform, game or installation, from a rough idea or a written brief."
     includes:
@@ -17,7 +17,7 @@ starting_points:
       - "Notes on data protection, safeguarding and accessibility where they apply"
     note: "Delivered within two weeks of kick-off. If we build it within 60 days, half the fee comes off your first development cycle."
   - name: "UT Blueprint Plus"
-    pay_url: ""
+    pay_url: "https://buy.stripe.com/aFa9ATfWOh04a3hfe0cfK01"
     price: "£6,500 + VAT"
     for: "Complex, regulated or multi-stakeholder projects, such as health and care apps."
     includes:
