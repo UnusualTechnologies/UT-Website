@@ -29,6 +29,8 @@ Still planned: the health-tech page is the model the other service pages grow to
 
 **Services** (`/services/`, `layouts/services/list.html`): hero with a one-line summary, a short intro (the section's Markdown body), then a card per service sorted by `weight`, each with an image (its `featured_image`, else its first case study's) and its `summary`, and a contact button. A service with `link` set (Health and research → `/health-tech/`) links there and has no page of its own (`build: render: never`) (Douglas Kelly, 2026-11-30, so Health Tech isn't duplicated). Editing that entry in the CMS may drop the `build` setting; check it still has no page after a CMS edit.
 
+**Ways to start** (`/services/#ways-to-start`): below the service cards and above the contact button, an intro line and one card per fixed-price diagnostic product, each with name, price, who it is for, what it includes and a note on timing, credit and travel. The products come from `starting_points` in `content/services/_index.md` (not editable in the CMS). Prices are published so AI assistants quote ours instead of guessing from third parties (Douglas, 2026-12-06, from the AI and software services research). `static/llms.txt` repeats the products and prices; update both together.
+
 **Service page** (`/services/<slug>/`, `layouts/services/single.html`): dark site theme (Douglas Kelly, 2026-11-30, provisional: matches the rest of the site until the light-theme question below is settled); hero with the summary; Markdown body ("What we do", "How we work" or "Beyond the build"); "Case studies" cards from the `projects` slugs, in the order listed, each with the project's image, title and overview (draft and unlisted projects skipped); contact button and an "All services" link. Copy uses only facts from the case studies.
 
 Service pages can carry their own visuals in the Markdown body: Real-time 3D holds the lighting, effects and character work from the retired Visual Effects and Characters and Animation case studies (Douglas Kelly, 2026-12-03).
@@ -61,6 +63,9 @@ The only service page today is **Health Tech** (`/health-tech/`, also reached at
 | Featured case studies | co-cog, co-play, breez-dental, tale-together | `layouts/health-tech/list.html` | Hard-coded |
 | Services order | Health 10, Museums 20, Real-time 3D 30, Games 40, VR and AR 50, AI and web 60, Concept and Design 70 | `weight` in `content/services/*/index.md` | |
 | Theme | Light | `layouts/_default/baseof.html`, `static/css/health-tech.css` | |
+| UT Blueprint | £3,500 + VAT; delivered within 2 weeks; half the fee credited against the first development cycle if UT builds within 60 days | `content/services/_index.md`, `static/llms.txt` | Price set from the £12–15k four-week cycle rate (Douglas, 2026-12-06) |
+| UT Blueprint Plus | £6,500 + VAT plus workshop travel; delivered within 4 weeks; same credit | `content/services/_index.md`, `static/llms.txt` | Adds DBS-checked user workshops and a prototype (Douglas, 2026-12-06) |
+| Exhibit Rescue Audit | From £2,950 + VAT remote, from £4,500 + VAT on site, plus travel | `content/services/_index.md`, `static/llms.txt` | Priced low as the way into museum work (Douglas, 2026-12-06) |
 
 ## Tried & rejected
 
@@ -68,3 +73,5 @@ The only service page today is **Health Tech** (`/health-tech/`, also reached at
 
 - Do other service pages keep Health Tech's light theme, or follow the dark site theme? They use the dark theme for now. (bootstrap, 2026-11-26)
 - Should the service pages' copy be editable in the CMS? (bootstrap, 2026-11-26)
+- Should the Ways to start products and prices be editable in the CMS? They live only in `content/services/_index.md` front matter for now. (Douglas, 2026-12-06)
+- Before `dev` goes live: are the Ways to start prices confirmed against what recent brief analyses actually cost? (Douglas, 2026-12-06)

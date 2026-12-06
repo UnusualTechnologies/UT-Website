@@ -2873,6 +2873,62 @@ textarea.ideas-input {
   margin-top: 24px;
 }
 
+.starting-points-intro {
+  max-width: 820px;
+  color: var(--color-text-primary);
+  line-height: 1.7;
+}
+
+.starting-points-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.starting-point {
+  background: var(--color-accent-bg);
+  border: 1px solid var(--color-accent-border);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.starting-point h3 {
+  margin: 0 0 8px;
+}
+
+.starting-point-price {
+  margin: 0 0 12px;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.starting-point-for,
+.starting-point-note {
+  margin: 0 0 12px;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.starting-point-note {
+  margin: 12px 0 0;
+}
+
+.starting-point ul {
+  margin: 0;
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  padding-left: 1.2em;
+  list-style: disc;
+}
+
+.starting-point li {
+  list-style: disc;
+  margin-bottom: 4px;
+}
+
 .service-back a {
   color: var(--color-primary);
 }

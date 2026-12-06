@@ -36,6 +36,28 @@
     </div>
   </section>
 
+  {{ with .Params.starting_points }}
+  <section class="section starting-points" id="ways-to-start">
+    <h2>Ways to start</h2>
+    {{ with $.Params.starting_points_intro }}<p class="starting-points-intro">{{ . }}</p>{{ end }}
+    <div class="starting-points-grid">
+      {{ range . }}
+      <div class="starting-point">
+        <h3>{{ .name }}</h3>
+        <p class="starting-point-price">{{ .price }}</p>
+        <p class="starting-point-for">{{ .for }}</p>
+        {{ with .includes }}
+        <ul>
+          {{ range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
+        {{ with .note }}<p class="starting-point-note">{{ . }}</p>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
   <section class="section cta-center">
     <a href="/contact/" class="btn">Talk to us about your project</a>
   </section>
