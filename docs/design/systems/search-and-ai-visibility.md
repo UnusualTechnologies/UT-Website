@@ -67,7 +67,8 @@ Planned, agreed and not built yet:
 
 ## Open questions
 
-- `llms.txt` is maintained by hand and lists 7 projects. Generate it from content instead? (bootstrap, 2026-11-26)
+- `llms.txt` is maintained by hand and lists 7 projects. Generate it from content instead? (bootstrap, 2026-11-26) Research in December 2026 found that having an llms.txt makes no measured difference to AI citations: SE Ranking studied about 300k domains, and Ahrefs found 97% of llms.txt files are never requested. So keep it accurate but put no more effort into it. Two things do correlate with AI assistants naming a firm: mentions on other sites, and client reviews. (2026-12-06)
+- The Leadership list in `llms.txt` needs checking against current roles in Cortex (`people/roles.md`). Its opening line, and the `hugo.toml` site description, still describe UT as a generalist studio rather than leading with museums and health. Update both? (2026-12-06)
 - The Markdown copies show shortcodes such as `{{% carousel %}}` as raw text. Strip them? (2026-11-26)
 - JSON-LD values are not escaped, so a quote mark in an overview could break it. (bootstrap, 2026-11-26)
 - 35 of 37 projects have no `description`; they rely on `overview`. (bootstrap, 2026-11-26)

@@ -51,3 +51,4 @@ Deliberate choices carry a decision stamp: (<who>, <YYYY-MM-DD>[, <why>]).
 ## Open questions
 
 - Should `params.koalendarURL` and `params.questionnaireURL` be removed, since nothing uses them? (bootstrap, 2026-11-26)
+- Nothing records where enquiries come from. Should the booking page and the project questionnaire each get a required "How did you first hear about us?" free-text field? Both are hosted outside this repo. The marketing plan depends on that data. (2026-12-06)
