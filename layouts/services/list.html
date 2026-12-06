@@ -37,6 +37,11 @@
   </section>
 
   {{ with .Params.starting_points }}
+  {{/* Booking link: the contact page's "Book a meeting" entry (url_param koalendarURL) */}}
+  {{ $bookingURL := "" }}
+  {{ range where hugo.Data.contact_ctas.items "url_param" "koalendarURL" }}
+    {{ $bookingURL = .url | default (index site.Params "koalendarurl") }}
+  {{ end }}
   <section class="section starting-points" id="ways-to-start">
     <h2>Ways to start</h2>
     {{ with $.Params.starting_points_intro }}<p class="starting-points-intro">{{ . }}</p>{{ end }}
@@ -52,6 +57,9 @@
         </ul>
         {{ end }}
         {{ with .note }}<p class="starting-point-note">{{ . }}</p>{{ end }}
+        {{ with $bookingURL }}
+        <a href="{{ . }}" class="btn starting-point-book" target="_blank" rel="noopener">Book a call</a>
+        {{ end }}
       </div>
       {{ end }}
     </div>

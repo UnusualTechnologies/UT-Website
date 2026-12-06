@@ -2881,16 +2881,30 @@ textarea.ideas-input {
 
 .starting-points-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 24px;
 }
 
+/* One card per row on phones and tablets, so no card is squeezed beside another */
+@media (max-width: 921px) {
+  .starting-points-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .starting-point {
+  display: flex;
+  flex-direction: column;
   background: var(--color-accent-bg);
   border: 1px solid var(--color-accent-border);
   border-radius: 8px;
   padding: 24px;
+}
+
+.starting-point-book {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .starting-point h3 {
@@ -2912,7 +2926,7 @@ textarea.ideas-input {
 }
 
 .starting-point-note {
-  margin: 12px 0 0;
+  margin: 12px 0 20px;
 }
 
 .starting-point ul {
