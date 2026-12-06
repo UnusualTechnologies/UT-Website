@@ -82,11 +82,14 @@ The only service page today is **Health Tech** (`/health-tech/`, also reached at
 
 ## Tried & rejected
 
+- Paddle (Merchant of Record) for the Ways to start "Pay now" payments: Paddle doesn't accept human services such as consulting and design, these are mostly UK B2B sales where 20% VAT is simple, and its 5% + $0.50 costs about £210 on a £4,200 sale against about £63 with Stripe. Stripe Payment Links kept (Douglas, 2026-12-06). A Merchant of Record may still suit a future self-serve SaaS product.
+
 ## Open questions
 
 - Do other service pages keep Health Tech's light theme, or follow the dark site theme? They use the dark theme for now. (bootstrap, 2026-11-26)
 - Should the service pages' copy be editable in the CMS? (bootstrap, 2026-11-26)
 - Should the Ways to start products and prices be editable in the CMS? They live only in `content/services/_index.md` front matter for now. (Douglas, 2026-12-06)
+- Exhibit Rescue Audit is priced "from", so a fixed-price Payment Link doesn't fit it: leave it as Book a call only, or link the remote audit alone? (Douglas, 2026-12-06)
 - Before `dev` goes live: are the Ways to start prices confirmed against what recent brief analyses actually cost? (Douglas, 2026-12-06)
 - The Exhibit Rescue Audit card shows both the remote and on-site prices, but its pay link covers the remote audit only. Should its button read "Pay now (remote)"? That needs an optional `pay_label` field in the template. (Douglas, 2026-12-06)
 - Museums and universities usually pay against a purchase order rather than by card. Should Ways to start say "We also invoice against purchase orders"? (2026-12-06, from the marketing research)
